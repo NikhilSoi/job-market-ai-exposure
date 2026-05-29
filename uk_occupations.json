@@ -1,0 +1,1134 @@
+{
+  "metadata": {
+    "title": "UK Occupations Dataset - Job Exposure Visualizer",
+    "description": "Comprehensive UK labor market data for 110 major occupations across all sectors of the UK economy. Includes employment numbers, median pay, education requirements, and growth projections.",
+    "version": "1.0.0",
+    "dateCreated": "2025-01-15",
+    "totalOccupations": 110,
+    "sources": [
+      "ONS Annual Survey of Hours and Earnings (ASHE) 2025",
+      "ONS SOC 2020 (Standard Occupational Classification)",
+      "ONS Labour Market Statistics December 2025",
+      "NHS Digital Workforce Statistics 2024-2025",
+      "NFER UK Labour Market Projections 2025-2035",
+      "UK Parliament Research Briefings (CBP-9366)",
+      "Department for Education - Occupations in Demand 2024",
+      "Skills England - Assessment of Priority Skills to 2030",
+      "NOMIS Official Labour Market Statistics",
+      "UnionLearn Average Pay Database"
+    ],
+    "ukLabourMarketContext": {
+      "totalEmploymentUK": 34230000,
+      "employmentRate16to64": "74.9%",
+      "medianAnnualPayFullTime2025": 39039,
+      "medianWeeklyPayFullTime2025": 766.6,
+      "publicSectorEmployment": 5940000,
+      "privateSectorEmployment": 28290000,
+      "selfEmployed": 4370000,
+      "employees": 29670000,
+      "referencePeriod": "August-October 2025"
+    }
+  },
+  "occupations": [
+    {
+      "id": "registered_nurse",
+      "title": "Registered Nurse",
+      "category": "healthcare",
+      "employment": 518000,
+      "medianPayGBP": 37000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 7.2,
+      "description": "Registered nurses provide medical care, administer medications, monitor patient conditions, and support recovery in hospitals, GP surgeries, and community settings. They work across various specialties including adult, children's, mental health, and learning disability nursing."
+    },
+    {
+      "id": "care_worker",
+      "title": "Care Worker / Home Carer",
+      "category": "healthcare",
+      "employment": 985000,
+      "medianPayGBP": 24960,
+      "educationRequired": "No formal educational credential",
+      "growthProjection": 9.1,
+      "description": "Care workers and home carers provide personal and practical support to elderly, disabled, or vulnerable individuals in residential care homes, day centres, or clients' own homes. They assist with daily living activities, personal care, and medication support."
+    },
+    {
+      "id": "gp_doctor",
+      "title": "General Practitioner (GP)",
+      "category": "healthcare",
+      "employment": 52000,
+      "medianPayGBP": 95000,
+      "educationRequired": "Doctoral or professional degree",
+      "growthProjection": 5.8,
+      "description": "General practitioners diagnose and treat a wide range of medical conditions in the community, referring patients to specialists when necessary. They provide primary healthcare services in GP surgeries, conducting consultations, prescribing medication, and managing ongoing patient care."
+    },
+    {
+      "id": "hospital_doctor",
+      "title": "Hospital Doctor (Consultant)",
+      "category": "healthcare",
+      "employment": 63200,
+      "medianPayGBP": 105000,
+      "educationRequired": "Doctoral or professional degree",
+      "growthProjection": 6.5,
+      "description": "Hospital consultants are senior doctors who specialise in a particular area of medicine or surgery. They lead clinical teams, diagnose complex conditions, perform procedures, and oversee patient treatment plans within NHS trusts and private hospitals."
+    },
+    {
+      "id": "pharmacist",
+      "title": "Pharmacist",
+      "category": "healthcare",
+      "employment": 62000,
+      "medianPayGBP": 45240,
+      "educationRequired": "Master's degree",
+      "growthProjection": 5.2,
+      "description": "Pharmacists dispense medications, advise patients on the safe use of medicines, and provide health consultations in community pharmacies, hospitals, and GP practices. They ensure prescriptions are accurate and monitor for drug interactions."
+    },
+    {
+      "id": "physiotherapist",
+      "title": "Physiotherapist",
+      "category": "healthcare",
+      "employment": 58000,
+      "medianPayGBP": 38000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 7.8,
+      "description": "Physiotherapists help patients recover movement and function after injury, illness, or disability through exercise, manual therapy, and rehabilitation programmes. They work in NHS hospitals, private clinics, sports organisations, and community health settings."
+    },
+    {
+      "id": "healthcare_assistant",
+      "title": "Healthcare Assistant (HCA)",
+      "category": "healthcare",
+      "employment": 342000,
+      "medianPayGBP": 23000,
+      "educationRequired": "No formal educational credential",
+      "growthProjection": 6.8,
+      "description": "Healthcare assistants support nurses and other healthcare professionals by helping with patient care tasks including washing, dressing, feeding, and monitoring vital signs. They work in hospitals, care homes, and community settings."
+    },
+    {
+      "id": "social_worker",
+      "title": "Social Worker",
+      "category": "healthcare",
+      "employment": 105000,
+      "medianPayGBP": 36000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 6.2,
+      "description": "Social workers support vulnerable individuals, families, and communities to improve their wellbeing and protect them from harm. They assess needs, develop care plans, and coordinate services in children's services, adult social care, and mental health teams."
+    },
+    {
+      "id": "paramedic",
+      "title": "Paramedic",
+      "category": "healthcare",
+      "employment": 38000,
+      "medianPayGBP": 47840,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 8.5,
+      "description": "Paramedics provide emergency medical care at the scene of accidents or medical emergencies, stabilise patients, and transport them to hospital when necessary. They make rapid clinical decisions in high-pressure environments and administer life-saving treatments."
+    },
+    {
+      "id": "occupational_therapist",
+      "title": "Occupational Therapist",
+      "category": "healthcare",
+      "employment": 42000,
+      "medianPayGBP": 36000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 7.1,
+      "description": "Occupational therapists help people of all ages overcome physical, mental, or social barriers that affect their ability to carry out everyday activities. They work in hospitals, social services, schools, and community rehabilitation settings."
+    },
+    {
+      "id": "midwife",
+      "title": "Midwife",
+      "category": "healthcare",
+      "employment": 36000,
+      "medianPayGBP": 39000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 4.8,
+      "description": "Midwives provide care and support to women during pregnancy, labour, and the postnatal period. They monitor the health of mother and baby, assist during childbirth, and provide advice on infant feeding and early parenthood."
+    },
+    {
+      "id": "dental_practitioner",
+      "title": "Dental Practitioner",
+      "category": "healthcare",
+      "employment": 42000,
+      "medianPayGBP": 54080,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 5.5,
+      "description": "Dental practitioners diagnose and treat conditions affecting the teeth, gums, and mouth. They perform examinations, fillings, extractions, and other dental procedures in NHS and private dental practices across the UK."
+    },
+    {
+      "id": "psychologist",
+      "title": "Clinical Psychologist",
+      "category": "healthcare",
+      "employment": 25000,
+      "medianPayGBP": 44200,
+      "educationRequired": "Doctoral or professional degree",
+      "growthProjection": 9.2,
+      "description": "Clinical psychologists assess and treat clients with mental health conditions, learning disabilities, and behavioural problems using psychological therapies and interventions. They work in NHS mental health services, hospitals, and private practice."
+    },
+    {
+      "id": "software_developer",
+      "title": "Software Developer",
+      "category": "technology",
+      "employment": 455000,
+      "medianPayGBP": 58000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 19.1,
+      "description": "Software developers design, build, test, and maintain software applications and systems. They write code in various programming languages, collaborate with stakeholders to understand requirements, and create solutions for web, mobile, and desktop platforms."
+    },
+    {
+      "id": "it_project_manager",
+      "title": "IT Project Manager",
+      "category": "technology",
+      "employment": 85000,
+      "medianPayGBP": 61880,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 12.3,
+      "description": "IT project managers plan, execute, and deliver technology projects on time and within budget. They coordinate teams of developers, analysts, and stakeholders, manage project risks, and ensure that technology solutions meet business requirements."
+    },
+    {
+      "id": "cybersecurity_specialist",
+      "title": "Cyber Security Professional",
+      "category": "technology",
+      "employment": 65000,
+      "medianPayGBP": 62000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 22.5,
+      "description": "Cyber security professionals protect organisations' computer systems, networks, and data from cyber attacks, unauthorised access, and security breaches. They implement security measures, monitor for threats, and respond to incidents."
+    },
+    {
+      "id": "data_scientist",
+      "title": "Data Scientist",
+      "category": "technology",
+      "employment": 72000,
+      "medianPayGBP": 55000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 24.8,
+      "description": "Data scientists analyse large datasets using statistical techniques and machine learning to uncover patterns, build predictive models, and generate actionable insights. They work across finance, healthcare, retail, and technology sectors."
+    },
+    {
+      "id": "it_support_technician",
+      "title": "IT Support Technician",
+      "category": "technology",
+      "employment": 215000,
+      "medianPayGBP": 31000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 8.2,
+      "description": "IT support technicians help users resolve hardware and software problems, install and configure computer systems, and maintain IT infrastructure. They provide technical assistance in person, by phone, or via remote access tools."
+    },
+    {
+      "id": "it_director",
+      "title": "IT Director / CIO",
+      "category": "technology",
+      "employment": 25000,
+      "medianPayGBP": 81588,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 10.5,
+      "description": "IT directors (Chief Information Officers) lead an organisation's technology strategy, oversee IT operations and budgets, and ensure that technology investments align with business goals. They manage IT teams and report to senior leadership or the board."
+    },
+    {
+      "id": "web_designer",
+      "title": "Web Design Professional",
+      "category": "technology",
+      "employment": 58000,
+      "medianPayGBP": 34000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 11.8,
+      "description": "Web design professionals create the visual design, layout, and user experience of websites and web applications. They combine creative design skills with technical knowledge of HTML, CSS, and design software to produce engaging online experiences."
+    },
+    {
+      "id": "network_engineer",
+      "title": "IT Network Professional",
+      "category": "technology",
+      "employment": 62000,
+      "medianPayGBP": 42000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 9.5,
+      "description": "IT network professionals design, implement, and maintain computer networks including local area networks (LANs), wide area networks (WANs), and cloud infrastructure. They ensure network security, performance, and reliability."
+    },
+    {
+      "id": "business_analyst",
+      "title": "IT Business Analyst",
+      "category": "technology",
+      "employment": 78000,
+      "medianPayGBP": 52000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 13.2,
+      "description": "IT business analysts bridge the gap between business needs and technology solutions. They analyse business processes, gather requirements, and recommend technology improvements to help organisations achieve their strategic objectives."
+    },
+    {
+      "id": "database_admin",
+      "title": "Database Administrator",
+      "category": "technology",
+      "employment": 28000,
+      "medianPayGBP": 48000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 10.8,
+      "description": "Database administrators manage and maintain an organisation's databases, ensuring data is secure, backed up, and accessible. They optimise database performance, troubleshoot issues, and implement data management policies."
+    },
+    {
+      "id": "accountant",
+      "title": "Chartered / Certified Accountant",
+      "category": "finance",
+      "employment": 215000,
+      "medianPayGBP": 46800,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 7.5,
+      "description": "Accountants prepare and examine financial records, ensure compliance with tax regulations, and provide financial advice to individuals and organisations. They work in accountancy firms, corporate finance departments, and public sector bodies."
+    },
+    {
+      "id": "financial_manager",
+      "title": "Financial Manager / Director",
+      "category": "finance",
+      "employment": 95000,
+      "medianPayGBP": 68744,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 9.8,
+      "description": "Financial managers and directors oversee an organisation's financial strategy, manage budgets, produce financial reports, and advise senior leadership on investment and financial planning decisions. They ensure regulatory compliance and financial health."
+    },
+    {
+      "id": "solicitor",
+      "title": "Solicitor / Lawyer",
+      "category": "finance",
+      "employment": 155000,
+      "medianPayGBP": 57200,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 6.8,
+      "description": "Solicitors provide legal advice, draft contracts and documents, and represent clients in legal matters. They work in law firms, corporate legal departments, and government agencies, specialising in areas such as commercial, family, criminal, or property law."
+    },
+    {
+      "id": "investment_analyst",
+      "title": "Finance and Investment Analyst",
+      "category": "finance",
+      "employment": 48000,
+      "medianPayGBP": 47840,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 8.9,
+      "description": "Finance and investment analysts research market trends, evaluate investment opportunities, and provide recommendations to help individuals and organisations make informed financial decisions. They work in banks, investment firms, and corporate finance teams."
+    },
+    {
+      "id": "management_consultant",
+      "title": "Management Consultant / Business Analyst",
+      "category": "finance",
+      "employment": 92000,
+      "medianPayGBP": 48880,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 12.5,
+      "description": "Management consultants advise organisations on strategy, operations, and efficiency improvements. They analyse business problems, develop solutions, and support implementation of change programmes across various industries."
+    },
+    {
+      "id": "tax_expert",
+      "title": "Taxation Expert / Tax Advisor",
+      "category": "finance",
+      "employment": 38000,
+      "medianPayGBP": 52000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 6.0,
+      "description": "Taxation experts advise individuals and businesses on tax planning, prepare tax returns, and ensure compliance with HMRC regulations. They help clients minimise tax liabilities while staying within legal frameworks."
+    },
+    {
+      "id": "auditor",
+      "title": "Auditor (Internal / External)",
+      "category": "finance",
+      "employment": 52000,
+      "medianPayGBP": 44000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 5.5,
+      "description": "Auditors examine an organisation's financial records and processes to ensure accuracy, compliance with regulations, and effective internal controls. External auditors provide independent assessments, while internal auditors work within organisations."
+    },
+    {
+      "id": "bookkeeper",
+      "title": "Bookkeeper / Payroll Manager",
+      "category": "finance",
+      "employment": 155000,
+      "medianPayGBP": 28000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 3.8,
+      "description": "Bookkeepers maintain financial records, process invoices, reconcile accounts, and manage day-to-day transactions. Payroll managers oversee employee payment processes, ensuring accurate and timely salary payments and tax deductions."
+    },
+    {
+      "id": "actuary",
+      "title": "Actuary",
+      "category": "finance",
+      "employment": 12000,
+      "medianPayGBP": 68000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 7.8,
+      "description": "Actuaries analyse statistical data to assess risk and uncertainty, primarily in insurance, pensions, and investment. They use mathematical models to forecast future financial outcomes and advise on pricing, reserves, and long-term financial planning."
+    },
+    {
+      "id": "secondary_teacher",
+      "title": "Secondary School Teacher",
+      "category": "education",
+      "employment": 258000,
+      "medianPayGBP": 44720,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 6.5,
+      "description": "Secondary school teachers educate students aged 11-16 (or 18 in sixth forms) in specific subjects. They plan lessons, assess student progress, manage classroom behaviour, and prepare pupils for GCSE and A-level examinations."
+    },
+    {
+      "id": "primary_teacher",
+      "title": "Primary School Teacher",
+      "category": "education",
+      "employment": 232000,
+      "medianPayGBP": 42000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 5.8,
+      "description": "Primary school teachers educate children aged 5-11 across all national curriculum subjects. They create engaging lessons, monitor child development, and build foundational skills in literacy, numeracy, and social development."
+    },
+    {
+      "id": "teaching_assistant",
+      "title": "Teaching Assistant",
+      "category": "education",
+      "employment": 286000,
+      "medianPayGBP": 21239,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 4.2,
+      "description": "Teaching assistants support classroom teachers by helping students with learning activities, providing one-on-one support, preparing resources, and assisting with behaviour management. They work closely with pupils who have special educational needs."
+    },
+    {
+      "id": "head_teacher",
+      "title": "Head Teacher / School Principal",
+      "category": "education",
+      "employment": 25000,
+      "medianPayGBP": 71656,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 4.5,
+      "description": "Head teachers provide leadership and strategic direction for schools, managing staff, budgets, and resources. They ensure educational standards are met, represent the school to parents and the community, and create a positive learning environment."
+    },
+    {
+      "id": "university_lecturer",
+      "title": "University Lecturer / Academic",
+      "category": "education",
+      "employment": 195000,
+      "medianPayGBP": 48000,
+      "educationRequired": "Doctoral or professional degree",
+      "growthProjection": 8.2,
+      "description": "University lecturers teach undergraduate and postgraduate students, conduct research in their field of expertise, and publish academic papers. They also supervise student projects, contribute to curriculum development, and participate in academic administration."
+    },
+    {
+      "id": "early_years_educator",
+      "title": "Early Years Educator / Childcare Practitioner",
+      "category": "education",
+      "employment": 345000,
+      "medianPayGBP": 24000,
+      "educationRequired": "A-Level/Level 3",
+      "growthProjection": 8.8,
+      "description": "Early years educators support the learning and development of children from birth to age five in nurseries, pre-schools, and early years settings. They plan activities that promote physical, social, emotional, and intellectual development."
+    },
+    {
+      "id": "further_education_teacher",
+      "title": "Further Education Teacher / Lecturer",
+      "category": "education",
+      "employment": 128000,
+      "medianPayGBP": 42120,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 5.5,
+      "description": "Further education teachers deliver vocational and academic courses to students aged 16 and over in colleges and training centres. They prepare students for qualifications ranging from entry-level certificates to Higher National Diplomas."
+    },
+    {
+      "id": "special_educational_needs_coordinator",
+      "title": "SEN Coordinator / Specialist Teacher",
+      "category": "education",
+      "employment": 32000,
+      "medianPayGBP": 42000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 9.5,
+      "description": "Special educational needs coordinators identify, assess, and support pupils with learning difficulties and disabilities. They develop individual education plans, work with parents and specialists, and ensure schools meet their legal obligations for SEN provision."
+    },
+    {
+      "id": "higher_level_teaching_assistant",
+      "title": "Higher Level Teaching Assistant (HLTA)",
+      "category": "education",
+      "employment": 85000,
+      "medianPayGBP": 26000,
+      "educationRequired": "A-Level/Level 3",
+      "growthProjection": 5.2,
+      "description": "Higher level teaching assistants take on greater teaching responsibilities than standard TAs, including planning and delivering lessons under teacher supervision, assessing student work, and leading small group interventions."
+    },
+    {
+      "id": "childminder",
+      "title": "Childminder",
+      "category": "education",
+      "employment": 45000,
+      "medianPayGBP": 22000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 3.5,
+      "description": "Childminders care for children in their own homes, providing a safe and nurturing environment for play, learning, and development. They are self-employed and must be registered with Ofsted in England or equivalent bodies in Scotland, Wales, and Northern Ireland."
+    },
+    {
+      "id": "builder_construction",
+      "title": "Construction Builder",
+      "category": "construction",
+      "employment": 285000,
+      "medianPayGBP": 32000,
+      "educationRequired": "Apprenticeship",
+      "growthProjection": 6.8,
+      "description": "Construction builders carry out building work on residential, commercial, and infrastructure projects. They interpret technical drawings, use various tools and materials, and work collaboratively with other trades to construct and repair buildings."
+    },
+    {
+      "id": "electrician",
+      "title": "Electrician",
+      "category": "construction",
+      "employment": 265000,
+      "medianPayGBP": 36000,
+      "educationRequired": "Apprenticeship",
+      "growthProjection": 7.2,
+      "description": "Electricians install, maintain, and repair electrical wiring, equipment, and systems in homes, businesses, and industrial sites. They ensure all electrical work complies with safety regulations and building standards."
+    },
+    {
+      "id": "plumber",
+      "title": "Plumber / Heating Engineer",
+      "category": "construction",
+      "employment": 165000,
+      "medianPayGBP": 35000,
+      "educationRequired": "Apprenticeship",
+      "growthProjection": 6.5,
+      "description": "Plumbers and heating engineers install and repair water supply, drainage, heating, and sanitation systems in residential and commercial properties. They fit pipes, fixtures, boilers, and central heating systems."
+    },
+    {
+      "id": "carpenter_joiner",
+      "title": "Carpenter / Joiner",
+      "category": "construction",
+      "employment": 142000,
+      "medianPayGBP": 31000,
+      "educationRequired": "Apprenticeship",
+      "growthProjection": 5.8,
+      "description": "Carpenters and joiners construct, install, and repair wooden structures, fittings, and furniture. They work on construction sites and in workshops, using hand and power tools to create everything from roof trusses to bespoke fitted furniture."
+    },
+    {
+      "id": "quantity_surveyor",
+      "title": "Quantity Surveyor / Construction Professional",
+      "category": "construction",
+      "employment": 52000,
+      "medianPayGBP": 45000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 8.5,
+      "description": "Quantity surveyors manage the costs and financial aspects of construction projects, from initial estimates to final accounts. They prepare tender documents, value work completed, and advise on contractual matters."
+    },
+    {
+      "id": "civil_engineer",
+      "title": "Civil Engineer",
+      "category": "construction",
+      "employment": 58000,
+      "medianPayGBP": 42000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 9.2,
+      "description": "Civil engineers design, plan, and oversee the construction and maintenance of infrastructure projects including roads, bridges, tunnels, water supply systems, and buildings. They ensure structures are safe, sustainable, and cost-effective."
+    },
+    {
+      "id": "bricklayer",
+      "title": "Bricklayer",
+      "category": "construction",
+      "employment": 75000,
+      "medianPayGBP": 31000,
+      "educationRequired": "Apprenticeship",
+      "growthProjection": 5.2,
+      "description": "Bricklayers build and repair walls, chimneys, foundations, and other structures using bricks, concrete blocks, and mortar. They read construction plans, lay bricks to precise specifications, and ensure structural integrity."
+    },
+    {
+      "id": "construction_project_manager",
+      "title": "Construction Project Manager",
+      "category": "construction",
+      "employment": 48000,
+      "medianPayGBP": 52000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 8.8,
+      "description": "Construction project managers plan and coordinate all aspects of building projects from start to finish. They manage budgets, timelines, subcontractors, health and safety compliance, and stakeholder relationships."
+    },
+    {
+      "id": "architect",
+      "title": "Architect",
+      "category": "construction",
+      "employment": 42000,
+      "medianPayGBP": 48880,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 5.5,
+      "description": "Architectures design buildings and oversee their construction, balancing aesthetic, functional, and environmental considerations. They prepare drawings and specifications, obtain planning permission, and liaise with clients, engineers, and builders."
+    },
+    {
+      "id": "painter_decorator",
+      "title": "Painter / Decorator",
+      "category": "construction",
+      "employment": 112000,
+      "medianPayGBP": 28000,
+      "educationRequired": "Apprenticeship",
+      "growthProjection": 3.8,
+      "description": "Painters and decorators apply paint, wallpaper, and other finishes to interior and exterior surfaces of buildings. They prepare surfaces, mix paints, and apply decorative treatments to enhance and protect properties."
+    },
+    {
+      "id": "retail_manager",
+      "title": "Retail Manager",
+      "category": "retail",
+      "employment": 195000,
+      "medianPayGBP": 32000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 2.5,
+      "description": "Retail managers oversee the day-to-day operations of shops and stores, managing staff, stock levels, customer service, and sales targets. They ensure stores run efficiently and profitably while delivering a positive customer experience."
+    },
+    {
+      "id": "retail_assistant",
+      "title": "Retail / Sales Assistant",
+      "category": "retail",
+      "employment": 985000,
+      "medianPayGBP": 22880,
+      "educationRequired": "No formal educational credential",
+      "growthProjection": -2.8,
+      "description": "Retail and sales assistants help customers find products, process payments, restock shelves, and maintain shop floor presentation. They are the frontline of customer service in shops, supermarkets, and department stores."
+    },
+    {
+      "id": "chef",
+      "title": "Chef / Cook",
+      "category": "retail",
+      "employment": 380000,
+      "medianPayGBP": 25480,
+      "educationRequired": "Apprenticeship",
+      "growthProjection": 8.5,
+      "description": "Chefs prepare and cook food in restaurants, hotels, pubs, and catering establishments. They create menus, manage kitchen staff, order ingredients, and ensure food safety and hygiene standards are maintained."
+    },
+    {
+      "id": "hotel_manager",
+      "title": "Hotel / Accommodation Manager",
+      "category": "retail",
+      "employment": 68000,
+      "medianPayGBP": 32000,
+      "educationRequired": "A-Level/Level 3",
+      "growthProjection": 6.2,
+      "description": "Hotel managers oversee the running of hotels and accommodation establishments, ensuring guests have a pleasant stay. They manage staff, budgets, bookings, and facilities while maintaining high service standards."
+    },
+    {
+      "id": "restaurant_manager",
+      "title": "Restaurant / Catering Manager",
+      "category": "retail",
+      "employment": 125000,
+      "medianPayGBP": 27040,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 7.8,
+      "description": "Restaurant and catering managers oversee food service operations, managing staff, ordering supplies, handling customer complaints, and ensuring compliance with food hygiene regulations. They work in restaurants, pubs, cafés, and contract catering."
+    },
+    {
+      "id": "bar_staff",
+      "title": "Bar Staff",
+      "category": "retail",
+      "employment": 365000,
+      "medianPayGBP": 22500,
+      "educationRequired": "No formal educational credential",
+      "growthProjection": 5.5,
+      "description": "Bar staff serve drinks and food to customers in pubs, bars, restaurants, and hotels. They take orders, prepare beverages, handle payments, and ensure the bar area is clean and well-stocked."
+    },
+    {
+      "id": "kitchen_assistant",
+      "title": "Kitchen / Catering Assistant",
+      "category": "retail",
+      "employment": 465000,
+      "medianPayGBP": 20500,
+      "educationRequired": "No formal educational credential",
+      "growthProjection": 4.5,
+      "description": "Kitchen and catering assistants support chefs by preparing ingredients, washing up, cleaning kitchen equipment, and helping with basic food preparation. They work in restaurants, hospitals, schools, and other catering establishments."
+    },
+    {
+      "id": "waiter_waitress",
+      "title": "Waiter / Waitress",
+      "category": "retail",
+      "employment": 285000,
+      "medianPayGBP": 21000,
+      "educationRequired": "No formal educational credential",
+      "growthProjection": 6.5,
+      "description": "Waiters and waitresses take food and drink orders from customers, serve meals and beverages, and ensure diners have a pleasant experience. They work in restaurants, cafés, hotels, and event venues."
+    },
+    {
+      "id": "shopkeeper",
+      "title": "Shopkeeper / Retail Proprietor",
+      "category": "retail",
+      "employment": 180000,
+      "medianPayGBP": 28000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": -3.5,
+      "description": "Shopkeepers and retail proprietors manage their own retail businesses, overseeing stock purchasing, pricing, staff management, and customer service. They are responsible for the profitability and day-to-day running of independent shops."
+    },
+    {
+      "id": "customer_service",
+      "title": "Customer Service Representative",
+      "category": "retail",
+      "employment": 625000,
+      "medianPayGBP": 24960,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 3.2,
+      "description": "Customer service representatives handle enquiries, complaints, and requests from customers via phone, email, or in person. They work in call centres, retail stores, and offices across all sectors, helping to resolve issues and maintain customer satisfaction."
+    },
+    {
+      "id": "mechanical_engineer",
+      "title": "Mechanical Engineer",
+      "category": "manufacturing",
+      "employment": 72000,
+      "medianPayGBP": 42000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 6.8,
+      "description": "Mechanical engineers design, develop, and maintain mechanical systems and components including engines, machines, and manufacturing equipment. They work across automotive, aerospace, energy, and manufacturing sectors."
+    },
+    {
+      "id": "production_operative",
+      "title": "Production / Factory Operative",
+      "category": "manufacturing",
+      "employment": 485000,
+      "medianPayGBP": 26000,
+      "educationRequired": "No formal educational credential",
+      "growthProjection": -1.2,
+      "description": "Production operatives work on manufacturing assembly lines and in factories, operating machinery, assembling products, conducting quality checks, and packing goods for distribution. They work in food processing, automotive, electronics, and other industries."
+    },
+    {
+      "id": "electrical_engineer",
+      "title": "Electrical Engineer",
+      "category": "manufacturing",
+      "employment": 42000,
+      "medianPayGBP": 45000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 8.5,
+      "description": "Electrical engineers design, develop, and maintain electrical systems, components, and equipment. They work in power generation, electronics, telecommunications, and manufacturing, ensuring electrical systems are safe and efficient."
+    },
+    {
+      "id": " welder",
+      "title": "Welder / Metal Worker",
+      "category": "manufacturing",
+      "employment": 68000,
+      "medianPayGBP": 30000,
+      "educationRequired": "Apprenticeship",
+      "growthProjection": 3.5,
+      "description": "Welders and metal workers join metal parts using welding techniques, cut and shape metal components, and fabricate structures for construction, manufacturing, and engineering applications. They work in fabrication shops, factories, and construction sites."
+    },
+    {
+      "id": "hgv_driver",
+      "title": "HGV / Lorry Driver",
+      "category": "transport",
+      "employment": 320000,
+      "medianPayGBP": 32000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 5.8,
+      "description": "Heavy goods vehicle (HGV) drivers transport goods across the UK and internationally using large lorries and articulated vehicles. They plan delivery routes, secure loads, ensure vehicle safety, and comply with driving hours regulations."
+    },
+    {
+      "id": "warehouse_operative",
+      "title": "Warehouse Operative",
+      "category": "transport",
+      "employment": 420000,
+      "medianPayGBP": 24800,
+      "educationRequired": "No formal educational credential",
+      "growthProjection": 4.5,
+      "description": "Warehouse operatives receive, store, pick, pack, and dispatch goods in distribution centres and warehouses. They use manual handling and forklift trucks to move stock, maintain inventory records, and ensure orders are fulfilled accurately."
+    },
+    {
+      "id": "delivery_driver",
+      "title": "Delivery Driver / Courier",
+      "category": "transport",
+      "employment": 195000,
+      "medianPayGBP": 26000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 8.2,
+      "description": "Delivery drivers and couriers transport parcels, documents, and goods to homes and businesses. They plan efficient routes, ensure timely deliveries, obtain signatures, and use handheld devices to track and record deliveries."
+    },
+    {
+      "id": "bus_driver",
+      "title": "Bus / Coach Driver",
+      "category": "transport",
+      "employment": 165000,
+      "medianPayGBP": 28000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 4.2,
+      "description": "Bus and coach drivers transport passengers on scheduled routes, school runs, and private hire services. They ensure passenger safety, collect fares, maintain schedules, and perform vehicle safety checks."
+    },
+    {
+      "id": "taxi_driver",
+      "title": "Taxi / Private Hire Driver",
+      "category": "transport",
+      "employment": 285000,
+      "medianPayGBP": 24000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 3.5,
+      "description": "Taxi and private hire drivers transport passengers to their requested destinations, calculating fares, planning routes, and providing customer service. They must be licensed by their local authority and pass relevant checks."
+    },
+    {
+      "id": "logistics_manager",
+      "title": "Logistics / Supply Chain Manager",
+      "category": "transport",
+      "employment": 78000,
+      "medianPayGBP": 45000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 8.8,
+      "description": "Logistics and supply chain managers plan and coordinate the movement of goods from suppliers to customers. They oversee warehousing, transportation, inventory management, and distribution to ensure efficient and cost-effective supply chain operations."
+    },
+    {
+      "id": "police_officer",
+      "title": "Police Officer",
+      "category": "public-sector",
+      "employment": 145000,
+      "medianPayGBP": 39000,
+      "educationRequired": "A-Level/Level 3",
+      "growthProjection": 3.8,
+      "description": "Police officers maintain law and order, protect the public, prevent crime, and bring offenders to justice. They patrol neighbourhoods, respond to emergencies, conduct investigations, and support victims of crime."
+    },
+    {
+      "id": "firefighter",
+      "title": "Firefighter",
+      "category": "public-sector",
+      "employment": 36000,
+      "medianPayGBP": 35000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 4.2,
+      "description": "Firefighters respond to fires, road traffic collisions, floods, and other emergencies to protect life and property. They also conduct fire prevention inspections, educate the public on fire safety, and carry out rescue operations."
+    },
+    {
+      "id": "local_government_officer",
+      "title": "Local Government Officer",
+      "category": "public-sector",
+      "employment": 185000,
+      "medianPayGBP": 28000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 2.8,
+      "description": "Local government officers deliver council services including housing, planning, environmental health, and social care administration. They work directly with the public, process applications, and support the delivery of local services."
+    },
+    {
+      "id": "prison_officer",
+      "title": "Prison Officer",
+      "category": "public-sector",
+      "employment": 33000,
+      "medianPayGBP": 34000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 5.5,
+      "description": "Prison officers supervise inmates in prisons, maintain safety and security, and support prisoner rehabilitation. They manage daily routines, resolve conflicts, and help prisoners prepare for release back into the community."
+    },
+    {
+      "id": "armed_forces",
+      "title": "Armed Forces Personnel",
+      "category": "public-sector",
+      "employment": 148000,
+      "medianPayGBP": 32000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 2.2,
+      "description": "Armed forces personnel serve in the British Army, Royal Navy, or Royal Air Force, defending UK interests at home and abroad. They undergo military training and specialise in areas such as combat, engineering, logistics, medicine, or communications."
+    },
+    {
+      "id": "graphic_designer",
+      "title": "Graphic / Multimedia Designer",
+      "category": "creative",
+      "employment": 82000,
+      "medianPayGBP": 32000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 6.5,
+      "description": "Graphic and multimedia designers create visual concepts, illustrations, and designs for print, digital media, and advertising. They use design software to produce layouts, logos, websites, and marketing materials for clients."
+    },
+    {
+      "id": "marketing_manager",
+      "title": "Marketing / Commercial Manager",
+      "category": "creative",
+      "employment": 128000,
+      "medianPayGBP": 52000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 11.5,
+      "description": "Marketing and commercial managers develop strategies to promote products and services, manage marketing campaigns, analyse market trends, and drive business growth. They oversee branding, digital marketing, and customer engagement."
+    },
+    {
+      "id": "journalist",
+      "title": "Journalist / Newspaper Editor",
+      "category": "creative",
+      "employment": 58000,
+      "medianPayGBP": 36000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": -4.2,
+      "description": "Journalists research, write, and report news stories for newspapers, magazines, websites, and broadcast media. They conduct interviews, attend events, verify facts, and produce content under tight deadlines."
+    },
+    {
+      "id": "public_relations",
+      "title": "PR / Communications Professional",
+      "category": "creative",
+      "employment": 62000,
+      "medianPayGBP": 38000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 8.8,
+      "description": "Public relations professionals manage an organisation's public image and communications. They write press releases, organise events, manage social media, and build relationships with journalists and stakeholders."
+    },
+    {
+      "id": "digital_marketer",
+      "title": "Digital Marketing Professional",
+      "category": "creative",
+      "employment": 92000,
+      "medianPayGBP": 35000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 14.5,
+      "description": "Digital marketing professionals plan and execute online marketing campaigns using search engines, social media, email, and websites. They analyse campaign performance, manage online advertising budgets, and drive customer acquisition."
+    },
+    {
+      "id": " UX_designer",
+      "title": "UX / UI Designer",
+      "category": "creative",
+      "employment": 45000,
+      "medianPayGBP": 42000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 16.8,
+      "description": "UX and UI designers create intuitive and visually appealing digital interfaces for websites and applications. They conduct user research, design wireframes and prototypes, and ensure digital products are easy and enjoyable to use."
+    },
+    {
+      "id": "office_manager",
+      "title": "Office / Facilities Manager",
+      "category": "professional-services",
+      "employment": 165000,
+      "medianPayGBP": 34000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 4.2,
+      "description": "Office managers oversee the smooth running of office environments, managing administrative staff, facilities, supplies, and office systems. They ensure workplaces are efficient, safe, and well-maintained."
+    },
+    {
+      "id": "personal_assistant",
+      "title": "Personal / Executive Assistant",
+      "category": "professional-services",
+      "employment": 225000,
+      "medianPayGBP": 30000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 2.5,
+      "description": "Personal assistants provide administrative support to senior managers and executives, managing diaries, arranging meetings, handling correspondence, and coordinating travel. They act as a first point of contact for their manager."
+    },
+    {
+      "id": "human_resources_manager",
+      "title": "HR Manager / Director",
+      "category": "professional-services",
+      "employment": 88000,
+      "medianPayGBP": 52000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 8.2,
+      "description": "HR managers oversee recruitment, employee relations, training, and organisational development. They ensure compliance with employment law, manage payroll and benefits, and develop policies to support a productive workforce."
+    },
+    {
+      "id": "receptionist",
+      "title": "Receptionist",
+      "category": "professional-services",
+      "employment": 285000,
+      "medianPayGBP": 23000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 2.8,
+      "description": "Receptionists greet visitors, answer phone calls, handle enquiries, and perform administrative tasks at the front desk of offices, hotels, medical practices, and other organisations."
+    },
+    {
+      "id": "call_centre_operator",
+      "title": "Call Centre Operator",
+      "category": "professional-services",
+      "employment": 385000,
+      "medianPayGBP": 22000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": -3.2,
+      "description": "Call centre operators handle incoming and outgoing telephone calls, assisting customers with enquiries, sales, complaints, and support requests. They use computer systems to log interactions and access information."
+    },
+    {
+      "id": "cleaner",
+      "title": "Cleaner / Domestic Worker",
+      "category": "professional-services",
+      "employment": 582000,
+      "medianPayGBP": 21852,
+      "educationRequired": "No formal educational credential",
+      "growthProjection": 4.5,
+      "description": "Cleaners and domestic workers clean offices, homes, hospitals, schools, and public buildings. They perform tasks such as vacuuming, dusting, mopping floors, sanitising surfaces, and disposing of waste."
+    },
+    {
+      "id": "farmer",
+      "title": "Farmer / Farm Manager",
+      "category": "agriculture",
+      "employment": 185000,
+      "medianPayGBP": 28000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 1.5,
+      "description": "Farmers and farm managers run agricultural businesses producing crops, livestock, or dairy products. They plan production, manage finances, maintain equipment, and ensure compliance with food safety and environmental regulations."
+    },
+    {
+      "id": "farm_worker",
+      "title": "Agricultural Worker",
+      "category": "agriculture",
+      "employment": 125000,
+      "medianPayGBP": 23000,
+      "educationRequired": "No formal educational credential",
+      "growthProjection": 0.8,
+      "description": "Agricultural workers perform practical tasks on farms including planting, harvesting, animal care, and maintaining farm buildings and equipment. They work outdoors in all weather conditions."
+    },
+    {
+      "id": "landscape_gardener",
+      "title": "Gardener / Landscape Designer",
+      "category": "agriculture",
+      "employment": 98000,
+      "medianPayGBP": 24000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 5.5,
+      "description": "Gardeners and landscape designers maintain and create gardens, parks, and outdoor spaces. They plant and tend trees, flowers, and lawns, design garden layouts, and advise clients on horticultural matters."
+    },
+    {
+      "id": "environmental_professional",
+      "title": "Environment Professional",
+      "category": "agriculture",
+      "employment": 28000,
+      "medianPayGBP": 38000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 10.5,
+      "description": "Environment professionals advise on environmental issues including conservation, pollution control, sustainability, and climate change. They conduct environmental assessments, develop policies, and help organisations meet environmental regulations."
+    },
+    {
+      "id": "veterinarian",
+      "title": "Veterinary Surgeon",
+      "category": "agriculture",
+      "employment": 28000,
+      "medianPayGBP": 42000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 6.8,
+      "description": "Veterinary surgeons diagnose and treat illnesses and injuries in animals. They perform surgery, prescribe medication, advise owners on animal care, and work in private practices, hospitals, research, and public health."
+    },
+    {
+      "id": "veterinary_nurse",
+      "title": "Veterinary Nurse",
+      "category": "agriculture",
+      "employment": 18000,
+      "medianPayGBP": 26000,
+      "educationRequired": "A-Level/Level 3",
+      "growthProjection": 8.2,
+      "description": "Veterinary nurses assist veterinarians with examinations, surgical procedures, and animal care. They administer medications, take X-rays, support anaesthesia, and educate pet owners on animal health and welfare."
+    },
+    {
+      "id": "fitness_instructor",
+      "title": "Fitness Instructor / Personal Trainer",
+      "category": "retail",
+      "employment": 85000,
+      "medianPayGBP": 22000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 12.5,
+      "description": "Fitness instructors and personal trainers lead exercise classes, design workout programmes, and motivate clients to achieve fitness goals. They work in gyms, leisure centres, and as self-employed professionals."
+    },
+    {
+      "id": "sports_coach",
+      "title": "Sports Coach / Official",
+      "category": "retail",
+      "employment": 120000,
+      "medianPayGBP": 23000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 8.8,
+      "description": "Sports coaches teach and train individuals and teams in specific sports, developing skills, tactics, and physical fitness. They plan training sessions, analyse performance, and prepare athletes for competitions."
+    },
+    {
+      "id": "hairdresser",
+      "title": "Hairdresser / Barber",
+      "category": "retail",
+      "employment": 215000,
+      "medianPayGBP": 22000,
+      "educationRequired": "Apprenticeship",
+      "growthProjection": 4.8,
+      "description": "Hairdressers and barbers cut, style, colour, and treat hair for men, women, and children. They advise clients on styles and hair care, use various tools and products, and keep their work area clean and hygienic."
+    },
+    {
+      "id": "beautician",
+      "title": "Beautician / Beauty Therapist",
+      "category": "retail",
+      "employment": 68000,
+      "medianPayGBP": 21000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 8.2,
+      "description": "Beauticians and beauty therapists provide facial and body treatments including waxing, manicures, facials, and massages. They advise clients on skincare and beauty products, and ensure treatment rooms are hygienic."
+    },
+    {
+      "id": "chief_executive",
+      "title": "Chief Executive / Senior Official",
+      "category": "professional-services",
+      "employment": 75000,
+      "medianPayGBP": 85000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 5.5,
+      "description": "Chief executives and senior officials provide overall leadership and strategic direction for organisations. They set goals, make major policy decisions, manage relationships with stakeholders, and are accountable for organisational performance."
+    },
+    {
+      "id": "finance_director",
+      "title": "Finance Director / CFO",
+      "category": "finance",
+      "employment": 52000,
+      "medianPayGBP": 95000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 7.8,
+      "description": "Finance directors (Chief Financial Officers) oversee all financial operations and strategy for organisations. They manage financial planning, reporting, risk management, and ensure regulatory compliance while advising the board on financial matters."
+    },
+    {
+      "id": "marketing_director",
+      "title": "Marketing / Sales Director",
+      "category": "creative",
+      "employment": 48000,
+      "medianPayGBP": 85000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 9.5,
+      "description": "Marketing and sales directors lead an organisation's marketing strategy, brand development, and sales operations. They oversee campaigns, market research, product launches, and sales teams to drive revenue growth."
+    },
+    {
+      "id": "scientist_researcher",
+      "title": "Research Scientist",
+      "category": "technology",
+      "employment": 85000,
+      "medianPayGBP": 38000,
+      "educationRequired": "Doctoral or professional degree",
+      "growthProjection": 10.5,
+      "description": "Research scientists conduct experiments, analyse data, and develop new knowledge in fields such as biology, chemistry, physics, and materials science. They work in universities, research institutes, pharmaceuticals, and industry."
+    },
+    {
+      "id": "estate_agent",
+      "title": "Estate Agent / Property Manager",
+      "category": "professional-services",
+      "employment": 95000,
+      "medianPayGBP": 28000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 5.2,
+      "description": "Estate agents market and sell residential and commercial properties, negotiate prices, arrange viewings, and guide clients through the buying and selling process. Property managers oversee rental properties on behalf of landlords."
+    },
+    {
+      "id": "lab_technician",
+      "title": "Laboratory Technician",
+      "category": "technology",
+      "employment": 58000,
+      "medianPayGBP": 25000,
+      "educationRequired": "A-Level/Level 3",
+      "growthProjection": 7.2,
+      "description": "Laboratory technicians support scientists by preparing samples, conducting tests, operating equipment, and recording results. They work in medical, pharmaceutical, environmental, and industrial laboratories."
+    },
+    {
+      "id": "hr_advisor",
+      "title": "HR Advisor / Officer",
+      "category": "professional-services",
+      "employment": 125000,
+      "medianPayGBP": 32000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 6.5,
+      "description": "HR advisors support the human resources function by handling recruitment, employee relations, policy administration, and HR queries. They advise managers and staff on employment matters and ensure compliance with policies."
+    },
+    {
+      "id": "town_planner",
+      "title": "Town Planner / Urban Designer",
+      "category": "construction",
+      "employment": 22000,
+      "medianPayGBP": 38000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 6.5,
+      "description": "Town planners develop plans and policies for land use in towns, cities, and rural areas. They balance economic, social, and environmental needs to create sustainable communities and manage development projects."
+    },
+    {
+      "id": "dental_nurse",
+      "title": "Dental Nurse",
+      "category": "healthcare",
+      "employment": 52000,
+      "medianPayGBP": 23000,
+      "educationRequired": "GCSE/Level 2",
+      "growthProjection": 6.2,
+      "description": "Dental nurses assist dentists during examinations and treatments, prepare instruments, manage infection control, and support patient care. They ensure the dental surgery runs efficiently and maintains high hygiene standards."
+    },
+    {
+      "id": "radiographer",
+      "title": "Medical / Diagnostic Radiographer",
+      "category": "healthcare",
+      "employment": 38000,
+      "medianPayGBP": 40000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 8.5,
+      "description": "Medical radiographers use X-ray, CT, MRI, and ultrasound equipment to produce images of the body for diagnostic purposes. They ensure patient safety, position patients correctly, and work with doctors to interpret images."
+    },
+    {
+      "id": "speech_therapist",
+      "title": "Speech and Language Therapist",
+      "category": "healthcare",
+      "employment": 18000,
+      "medianPayGBP": 38000,
+      "educationRequired": "Bachelor's degree",
+      "growthProjection": 9.2,
+      "description": "Speech and language therapists assess and treat speech, language, and communication problems in children and adults. They help people with swallowing difficulties and support those with conditions like stroke, autism, or hearing impairment."
+    }
+  ]
+}

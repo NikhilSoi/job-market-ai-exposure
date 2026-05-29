@@ -1,0 +1,627 @@
+[
+  {
+    "slug": "gcc_CON-008",
+    "exposure": 5,
+    "rationale": "While design work is increasingly digital (CAD, BIM, simulation), the core role requires site visits, physical system inspection, and coordination with construction teams. AI assists with design optimization and calculations but cannot replace hands-on oversight of building systems in the GCC's extreme climate."
+  },
+  {
+    "slug": "gcc_CON-009",
+    "exposure": 2,
+    "rationale": "Entirely physical, hands-on work requiring constant presence on active construction sites. AI may assist with safety monitoring or scheduling but the core task of supervising scaffolding erection and ensuring worker safety demands real-time physical oversight."
+  },
+  {
+    "slug": "gcc_CON-010",
+    "exposure": 4,
+    "rationale": "Modern surveying uses digital tools (GPS, drones, LiDAR) and AI can process survey data, but the work still requires physical presence on diverse terrain. AI-assisted data processing is reducing analysis time but fieldwork remains essential."
+  },
+  {
+    "slug": "gcc_HLT-001",
+    "exposure": 4,
+    "rationale": "AI diagnostic tools and telemedicine are emerging but the role requires physical examination, patient rapport, and complex clinical judgment. GCC regulatory frameworks and patient preferences for in-person care maintain high barriers to AI disruption."
+  },
+  {
+    "slug": "gcc_HLT-002",
+    "exposure": 5,
+    "rationale": "Specialists rely heavily on diagnostic data (imaging, labs, tests) where AI is advancing rapidly. However, treatment planning, patient consultation, and procedural interventions require deep expertise and human judgment that AI cannot yet replicate."
+  },
+  {
+    "slug": "gcc_HLT-003",
+    "exposure": 3,
+    "rationale": "Nursing is fundamentally hands-on and interpersonal\u2014administering medications, wound care, patient monitoring, and emotional support. AI can assist with documentation and monitoring but cannot replace the physical and empathetic core of nursing care."
+  },
+  {
+    "slug": "gcc_HLT-004",
+    "exposure": 5,
+    "rationale": "Dispensing is increasingly automated but patient counseling, drug interaction assessment, and clinical judgment require human expertise. AI can assist with inventory management and basic queries but regulatory oversight and patient trust sustain demand."
+  },
+  {
+    "slug": "gcc_HLT-005",
+    "exposure": 3,
+    "rationale": "Highly skilled manual work requiring precise physical procedures in a patient's mouth. AI may assist with diagnostics (X-ray analysis) and treatment planning but the hands-on nature of dental work creates a strong barrier to displacement."
+  },
+  {
+    "slug": "gcc_HLT-006",
+    "exposure": 6,
+    "rationale": "Lab work involves operating diagnostic equipment and analyzing samples. AI is rapidly automating image analysis and test interpretation, and automated lab systems are reducing manual work. Physical sample handling maintains some barrier."
+  },
+  {
+    "slug": "gcc_HLT-007",
+    "exposure": 3,
+    "rationale": "Requires direct physical manipulation of patients, exercise guidance, and ongoing assessment of physical progress. The hands-on nature of rehabilitation work makes this resistant to AI disruption, though AI can assist with exercise program design."
+  },
+  {
+    "slug": "gcc_HLT-008",
+    "exposure": 5,
+    "rationale": "Operates imaging equipment and ensures patient positioning and safety during scans. While AI advances in image interpretation, the physical operation of equipment and patient interaction keeps exposure moderate."
+  },
+  {
+    "slug": "gcc_HLT-009",
+    "exposure": 2,
+    "rationale": "Provides intimate, hands-on care in private homes requiring physical presence for medication administration, vital monitoring, and personal care. The in-home, interpersonal nature makes this highly resistant to AI displacement."
+  },
+  {
+    "slug": "gcc_HLT-010",
+    "exposure": 6,
+    "rationale": "Involves significant planning, budgeting, staffing, and compliance work that AI can increasingly support. However, leadership, stakeholder management, and complex operational decisions require human judgment. Digital transformation initiatives in GCC may accelerate AI adoption."
+  },
+  {
+    "slug": "gcc_FIN-001",
+    "exposure": 7,
+    "rationale": "Core tasks\u2014preparing financial records, tax computation, compliance checking\u2014are highly digital and increasingly automatable. AI accounting tools are rapidly improving. Client advisory and complex judgment sustain some need for humans."
+  },
+  {
+    "slug": "gcc_FIN-002",
+    "exposure": 7,
+    "rationale": "Analysis of financial data, report generation, and trend identification are increasingly AI-accessible. However, strategic judgment, client relationships, and nuanced market interpretation require human expertise."
+  },
+  {
+    "slug": "gcc_FIN-003",
+    "exposure": 6,
+    "rationale": "M&A advisory, deal structuring, and client relationships rely on interpersonal trust and complex negotiation. AI can assist with financial modeling and market analysis but high-stakes transactions require human judgment and relationship management."
+  },
+  {
+    "slug": "gcc_FIN-004",
+    "exposure": 7,
+    "rationale": "Financial auditing involves systematic review of records\u2014a highly digital, pattern-matching task. AI can automate transaction testing and anomaly detection. However, professional skepticism, client interaction, and regulatory judgment sustain human roles."
+  },
+  {
+    "slug": "gcc_FIN-005",
+    "exposure": 7,
+    "rationale": "Routine transaction processing is highly automatable via ATMs, mobile banking, and AI chatbots. GCC banks are rapidly digitizing. The role is already declining as branch banking shrinks; remaining staff handle complex inquiries."
+  },
+  {
+    "slug": "gcc_FIN-006",
+    "exposure": 6,
+    "rationale": "Sharia compliance assessment requires specialized jurisprudential knowledge that AI struggles with. Product structuring and advisory blend digital analysis with religious-legal expertise that maintains a human barrier."
+  },
+  {
+    "slug": "gcc_FIN-007",
+    "exposure": 7,
+    "rationale": "Risk modeling and data analysis are increasingly AI-driven. However, strategic risk assessment, stakeholder communication, and regulatory navigation require human judgment. The GCC's evolving regulatory landscape sustains demand for expertise."
+  },
+  {
+    "slug": "gcc_FIN-008",
+    "exposure": 9,
+    "rationale": "Software development for financial applications is entirely digital work. AI coding assistants are dramatically improving developer productivity. While demand for FinTech solutions is growing, AI may reduce the number of developers needed per project."
+  },
+  {
+    "slug": "gcc_TEC-001",
+    "exposure": 9,
+    "rationale": "Fully digital occupation where core tasks (coding, testing, debugging) are directly in AI's improvement trajectory. AI coding tools are rapidly augmenting productivity. Demand for software is growing but AI may mean fewer developers needed."
+  },
+  {
+    "slug": "gcc_TEC-002",
+    "exposure": 8,
+    "rationale": "Highly digital work involving threat monitoring, vulnerability assessment, and incident response. AI is improving threat detection but the adversarial nature of cybersecurity\u2014defending against human attackers\u2014creates ongoing demand for skilled professionals."
+  },
+  {
+    "slug": "gcc_TEC-003",
+    "exposure": 9,
+    "rationale": "Core tasks in data analysis, model building, and predictive analytics are precisely where AI excels. AutoML and AI-powered analytics tools are democratizing data science. The field's digital nature makes it highly exposed."
+  },
+  {
+    "slug": "gcc_TEC-004",
+    "exposure": 7,
+    "rationale": "Involves planning, team coordination, and strategic technology decisions. AI can automate monitoring and routine management tasks, but leadership, stakeholder management, and complex decision-making sustain human value."
+  },
+  {
+    "slug": "gcc_TEC-005",
+    "exposure": 7,
+    "rationale": "Network maintenance involves digital configuration, monitoring, and troubleshooting. AI can automate routine network management and detect anomalies. However, physical hardware maintenance and complex problem-solving sustain human roles."
+  },
+  {
+    "slug": "gcc_TEC-006",
+    "exposure": 8,
+    "rationale": "Cloud architecture design and strategy are knowledge-intensive digital tasks. AI tools can assist with infrastructure design and optimization. However, organizational strategy, security architecture, and migration planning require expert human judgment."
+  },
+  {
+    "slug": "gcc_TEC-007",
+    "exposure": 9,
+    "rationale": "Fully digital role focused on CI/CD pipelines, infrastructure automation, and deployment. AI coding assistants and automated DevOps tools are increasingly capable of generating and managing infrastructure code, boosting individual productivity significantly."
+  },
+  {
+    "slug": "gcc_TEC-008",
+    "exposure": 9,
+    "rationale": "Paradoxically, the creators of AI systems are themselves highly exposed. Model development is increasingly assisted by automated ML tools and AI coding assistants. However, cutting-edge research and novel architecture design still require human creativity."
+  },
+  {
+    "slug": "gcc_TEC-009",
+    "exposure": 7,
+    "rationale": "Routine troubleshooting and support are increasingly handled by AI chatbots and automated diagnostics. However, physical hardware repairs and complex interpersonal problem-solving sustain demand. Entry-level support roles face the highest displacement risk."
+  },
+  {
+    "slug": "gcc_TEC-010",
+    "exposure": 8,
+    "rationale": "AI design tools (generative UI, automated prototyping) are rapidly improving. However, user research, creative vision, and understanding of human behavior require human insight. The creative and strategic elements provide some protection."
+  },
+  {
+    "slug": "gcc_HSP-001",
+    "exposure": 5,
+    "rationale": "Involves coordination, strategy, and management that AI can assist with (revenue management, scheduling). However, overseeing operations, resolving guest issues, and managing diverse teams require human leadership and presence."
+  },
+  {
+    "slug": "gcc_HSP-002",
+    "exposure": 3,
+    "rationale": "Culinary artistry, taste creation, kitchen leadership, and food safety oversight are deeply sensory and experiential. AI may assist with menu optimization and inventory but cannot replicate the creative and physical core of cooking."
+  },
+  {
+    "slug": "gcc_HSP-003",
+    "exposure": 3,
+    "rationale": "Requires physical presence, interpersonal interaction, and service delivery. AI may automate ordering (kiosks, apps) but the hospitality and personal service elements are resistant to displacement in the GCC's service-oriented culture."
+  },
+  {
+    "slug": "gcc_HSP-004",
+    "exposure": 6,
+    "rationale": "Check-in processes are increasingly automated (kiosks, mobile apps, AI chatbots). However, handling guest complaints, special requests, and providing a human touch sustains demand. Routine transactional work is most at risk."
+  },
+  {
+    "slug": "gcc_HSP-005",
+    "exposure": 7,
+    "rationale": "Online booking platforms and AI travel assistants have already displaced much of the traditional role. Remaining value is in complex itinerary planning and personalized service for high-end or corporate travel segments."
+  },
+  {
+    "slug": "gcc_HSP-006",
+    "exposure": 1,
+    "rationale": "Physical cleaning and maintenance work that requires direct human labor. Robotics for cleaning is nascent and impractical for varied hotel environments. Among the lowest-exposure occupations due to the entirely physical nature."
+  },
+  {
+    "slug": "gcc_HSP-007",
+    "exposure": 4,
+    "rationale": "Involves interpersonal engagement, storytelling, and adaptive responses to tourist needs. AI audio guides exist but cannot replicate the interactive, dynamic experience of a human guide. However, digital tourism tools are emerging alternatives."
+  },
+  {
+    "slug": "gcc_HSP-008",
+    "exposure": 5,
+    "rationale": "Involves vendor management, logistics coordination, and real-time problem-solving. AI can assist with planning tools and vendor matching. However, the on-site, interpersonal, and adaptive nature of event management sustains human roles."
+  },
+  {
+    "slug": "gcc_AVI-001",
+    "exposure": 5,
+    "rationale": "Autopilot systems already handle much of flight operations, but full automation faces enormous regulatory, safety, and passenger trust barriers. Pilots' role is increasingly supervisory. However, complete displacement is decades away due to certification requirements."
+  },
+  {
+    "slug": "gcc_AVI-002",
+    "exposure": 2,
+    "rationale": "Safety and hospitality roles requiring physical presence, emergency response, and interpersonal skills. Automation can handle basic service but safety protocols and human reassurance in emergencies create a strong barrier."
+  },
+  {
+    "slug": "gcc_AVI-003",
+    "exposure": 4,
+    "rationale": "Hands-on inspection, repair, and overhaul of aircraft systems. AI can assist with diagnostics (predictive maintenance) and documentation but physical disassembly, repair, and safety-critical inspection require skilled human labor."
+  },
+  {
+    "slug": "gcc_AVI-004",
+    "exposure": 5,
+    "rationale": "Highly structured digital-information role with established automated systems. AI could theoretically manage routing but safety regulations, liability, and the need for human judgment in unusual situations maintain a strong human presence."
+  },
+  {
+    "slug": "gcc_AVI-005",
+    "exposure": 2,
+    "rationale": "Physical baggage handling, cargo loading, aircraft cleaning, and catering coordination. These are labor-intensive tasks requiring manual dexterity and physical presence. Automation (robotic baggage) is emerging slowly."
+  },
+  {
+    "slug": "gcc_AVI-006",
+    "exposure": 6,
+    "rationale": "Involves data-driven scheduling, safety compliance, and operational coordination. AI can assist with optimization and forecasting. However, crisis management, regulatory navigation, and team leadership require human judgment."
+  },
+  {
+    "slug": "gcc_RTL-001",
+    "exposure": 4,
+    "rationale": "Customer assistance and sales involve interpersonal skills and product knowledge. E-commerce and self-checkout reduce in-store roles but luxury retail in GCC malls emphasizes personal service that AI cannot replicate."
+  },
+  {
+    "slug": "gcc_RTL-002",
+    "exposure": 6,
+    "rationale": "Involves inventory management, staffing, and business analysis\u2014increasingly assisted by AI. However, team leadership, customer relations, and operational oversight in physical retail require human presence and judgment."
+  },
+  {
+    "slug": "gcc_RTL-003",
+    "exposure": 6,
+    "rationale": "Payment processing is highly automatable via self-checkout and mobile payments. Remaining roles focus on customer assistance and handling complex transactions. The occupation faces steady displacement from digitization."
+  },
+  {
+    "slug": "gcc_RTL-004",
+    "exposure": 5,
+    "rationale": "Combines creative design with physical implementation. AI can assist with design concepts and digital displays but the physical arrangement of retail spaces and tactile aesthetic judgment sustain human involvement."
+  },
+  {
+    "slug": "gcc_RTL-005",
+    "exposure": 8,
+    "rationale": "Managing online sales platforms, digital marketing, and customer analytics is entirely digital work. AI tools for automated marketing, content generation, and analytics are rapidly improving productivity and may reduce headcount needs."
+  },
+  {
+    "slug": "gcc_LOG-001",
+    "exposure": 3,
+    "rationale": "Long-haul trucking is physically demanding and requires constant attention to road conditions. Autonomous trucking technology is advancing but faces regulatory, safety, and infrastructure barriers. Driver supervision remains essential."
+  },
+  {
+    "slug": "gcc_LOG-002",
+    "exposure": 7,
+    "rationale": "Involves data-intensive planning, forecasting, and optimization that AI excels at. However, supplier relationship management, negotiation, and strategic decision-making in volatile markets require human expertise."
+  },
+  {
+    "slug": "gcc_LOG-003",
+    "exposure": 3,
+    "rationale": "Physical loading, unloading, inventory handling, and order fulfillment. Warehouse automation (robotic pickers, AGVs) is advancing but remains expensive and limited. The physical nature sustains human labor demand."
+  },
+  {
+    "slug": "gcc_LOG-004",
+    "exposure": 6,
+    "rationale": "Documentation-heavy role involving customs clearance, carrier negotiation, and shipment tracking. AI can automate documentation and routing optimization. However, regulatory complexity and relationship management sustain human roles."
+  },
+  {
+    "slug": "gcc_LOG-005",
+    "exposure": 4,
+    "rationale": "Last-mile delivery requires navigation, parking, and handoff judgment in complex urban environments. Autonomous delivery is emerging (drones, robots) but human drivers remain dominant. Route optimization AI improves efficiency."
+  },
+  {
+    "slug": "gcc_LOG-006",
+    "exposure": 2,
+    "rationale": "Physical cargo loading/unloading and equipment operation at major GCC ports. Automation (cranes, automated guided vehicles) is increasing at large ports but manual labor remains essential for varied cargo types."
+  },
+  {
+    "slug": "gcc_LOG-007",
+    "exposure": 6,
+    "rationale": "Involves supplier evaluation, negotiation, and contract management. AI can assist with spend analysis and vendor matching. However, relationship management, complex negotiation, and strategic sourcing require human skills."
+  },
+  {
+    "slug": "gcc_EDU-001",
+    "exposure": 4,
+    "rationale": "Classroom instruction involves knowledge delivery, behavioral management, and student mentorship. AI tutoring tools are emerging but cannot replicate the social-emotional, disciplinary, and adaptive aspects of teaching. Physical presence is essential."
+  },
+  {
+    "slug": "gcc_EDU-002",
+    "exposure": 5,
+    "rationale": "Higher education involves research, lecturing, and student guidance. AI can assist with content delivery and grading but research originality, academic mentorship, and classroom dynamics sustain human value."
+  },
+  {
+    "slug": "gcc_EDU-003",
+    "exposure": 5,
+    "rationale": "Involves grading, material preparation, and student support\u2014tasks increasingly automatable by AI. However, in-person tutoring, supervision, and interactive academic support sustain demand for human assistants."
+  },
+  {
+    "slug": "gcc_EDU-004",
+    "exposure": 5,
+    "rationale": "Educational leadership involves stakeholder management, disciplinary decisions, and strategic planning. AI can assist with scheduling and data analysis but leadership, judgment, and community engagement require human presence."
+  },
+  {
+    "slug": "gcc_EDU-005",
+    "exposure": 5,
+    "rationale": "Language teaching requires conversation practice, pronunciation correction, and cultural context. AI language apps are improving but cannot replicate immersive, adaptive conversation and cultural nuance that human teachers provide."
+  },
+  {
+    "slug": "gcc_GOV-001",
+    "exposure": 6,
+    "rationale": "Administrative functions in government involve policy implementation, document processing, and public service. AI can automate routine paperwork but bureaucratic complexity, stakeholder navigation, and regulatory interpretation sustain human roles."
+  },
+  {
+    "slug": "gcc_GOV-002",
+    "exposure": 2,
+    "rationale": "Law enforcement requires physical presence, judgment under uncertainty, interpersonal de-escalation, and community engagement. AI assists with surveillance and analysis but cannot patrol streets or handle physical confrontations."
+  },
+  {
+    "slug": "gcc_GOV-003",
+    "exposure": 2,
+    "rationale": "Military operations involve physical combat, equipment operation, and tactical decision-making in unpredictable environments. AI assists with surveillance and drone operations but frontline and strategic roles remain human-intensive."
+  },
+  {
+    "slug": "gcc_GOV-004",
+    "exposure": 5,
+    "rationale": "Document verification is increasingly automated (e-gates, biometric systems). AI facial recognition and passport scanning are reducing manual inspection needs. However, complex cases and security judgment sustain human roles."
+  },
+  {
+    "slug": "gcc_GOV-005",
+    "exposure": 7,
+    "rationale": "Research, data analysis, and report writing are core to this digital knowledge role. AI can accelerate research and draft analysis. However, policy recommendations require understanding of political, social, and cultural contexts that AI lacks."
+  },
+  {
+    "slug": "gcc_RLE-001",
+    "exposure": 5,
+    "rationale": "Property matching and market analysis are increasingly digital and AI-assisted. However, client relationships, negotiation, property showings, and trust-building in high-value transactions sustain the need for human agents."
+  },
+  {
+    "slug": "gcc_RLE-002",
+    "exposure": 5,
+    "rationale": "Involves tenant relations, maintenance coordination, and rent collection. AI can assist with tenant screening and maintenance scheduling. However, dispute resolution, property inspections, and vendor management require human oversight."
+  },
+  {
+    "slug": "gcc_RLE-003",
+    "exposure": 5,
+    "rationale": "Building operations management blends digital systems (BMS, IoT monitoring) with physical oversight. AI can automate building controls but maintenance coordination, vendor management, and emergency response require human judgment."
+  },
+  {
+    "slug": "gcc_MFG-001",
+    "exposure": 4,
+    "rationale": "Operating factory machinery involves physical presence and manual oversight. Industrial automation is replacing some roles but machine monitoring, quality oversight, and complex adjustments maintain human involvement."
+  },
+  {
+    "slug": "gcc_MFG-002",
+    "exposure": 5,
+    "rationale": "Visual and tactile inspection for defects is partially automatable via computer vision. However, nuanced judgment, multiple inspection modalities, and process improvement recommendations sustain human value."
+  },
+  {
+    "slug": "gcc_MFG-003",
+    "exposure": 6,
+    "rationale": "Process optimization and systems design are increasingly assisted by AI-powered simulation and modeling. However, factory-floor implementation, change management, and cross-functional coordination require human expertise."
+  },
+  {
+    "slug": "gcc_MFG-004",
+    "exposure": 3,
+    "rationale": "Skilled manual work requiring precision, technique, and adaptability to materials and conditions. Robotic welding exists for repetitive tasks but custom fabrication, repair, and complex joints require human skill."
+  },
+  {
+    "slug": "gcc_DOM-001",
+    "exposure": 1,
+    "rationale": "Entirely physical and personal work\u2014cleaning, cooking, laundry, childcare\u2014in private homes. Requires adaptability to household-specific needs and physical presence. Among the lowest AI exposure occupations globally."
+  },
+  {
+    "slug": "gcc_DOM-002",
+    "exposure": 4,
+    "rationale": "Driving private vehicles requires navigation, safety judgment, and passenger service. Autonomous vehicle technology is advancing but faces significant regulatory and trust barriers in the GCC. Human drivers remain dominant for private transport."
+  },
+  {
+    "slug": "gcc_DOM-003",
+    "exposure": 1,
+    "rationale": "Intimate physical and emotional care for children including supervision, meal preparation, and developmental engagement. The deeply personal and relational nature makes this virtually irreplaceable by AI. Among the lowest exposure occupations."
+  },
+  {
+    "slug": "gcc_HR-001",
+    "exposure": 6,
+    "rationale": "Involves strategic workforce planning, policy development, and employee relations management. AI can automate recruitment screening, performance analytics, and compliance tracking. However, leadership, conflict resolution, and complex judgment require humans."
+  },
+  {
+    "slug": "gcc_HR-002",
+    "exposure": 7,
+    "rationale": "Sourcing and initial screening are highly automatable via AI matching and chatbot interviews. However, relationship building with candidates and hiring managers, negotiation, and cultural fit assessment sustain human involvement."
+  },
+  {
+    "slug": "gcc_HR-003",
+    "exposure": 6,
+    "rationale": "Training program design is increasingly assisted by AI-powered adaptive learning platforms. However, facilitating engagement, assessing soft skills development, and customizing in-person training require human interaction and judgment."
+  },
+  {
+    "slug": "gcc_LEG-001",
+    "exposure": 6,
+    "rationale": "Legal research and document drafting are increasingly automated by AI. However, client advocacy, negotiation, courtroom presence, and strategic legal advice require human judgment and professional accountability."
+  },
+  {
+    "slug": "gcc_LEG-002",
+    "exposure": 8,
+    "rationale": "Document preparation, legal research, case file management, and routine drafting are highly digital and increasingly automatable. AI legal tools are rapidly handling these tasks. Complex support work sustains some human roles."
+  },
+  {
+    "slug": "gcc_MED-001",
+    "exposure": 7,
+    "rationale": "Digital marketing analytics, content distribution, and campaign optimization are increasingly AI-driven. However, creative strategy, brand positioning, and cross-functional leadership require human creativity and market intuition."
+  },
+  {
+    "slug": "gcc_MED-002",
+    "exposure": 8,
+    "rationale": "Routine reporting, data journalism, and content generation are increasingly automated. However, investigative journalism, source relationships, on-the-ground reporting, and editorial judgment sustain human value."
+  },
+  {
+    "slug": "gcc_MED-003",
+    "exposure": 8,
+    "rationale": "Content scheduling, analytics, and audience targeting are highly digital and increasingly AI-automated. AI content generation tools can produce social media posts. However, brand voice, crisis management, and authentic engagement require humans."
+  },
+  {
+    "slug": "gcc_MED-004",
+    "exposure": 8,
+    "rationale": "AI image generation and design tools are rapidly improving, automating much routine design work. However, creative concept development, brand strategy, and client collaboration sustain demand for skilled designers."
+  },
+  {
+    "slug": "gcc_ENG-001",
+    "exposure": 6,
+    "rationale": "Engineering design work is increasingly digital (CAD, simulation). AI assists with calculations and optimization. However, site inspections, safety verification, and project management require physical presence and expert judgment."
+  },
+  {
+    "slug": "gcc_ENG-002",
+    "exposure": 6,
+    "rationale": "Design and implementation of renewable energy systems involve digital modeling and AI-assisted optimization. However, field assessments, installation oversight, and system commissioning require physical presence and engineering judgment."
+  },
+  {
+    "slug": "gcc_ENG-003",
+    "exposure": 6,
+    "rationale": "Environmental assessment and design involve digital analysis and modeling. AI can assist with data analysis. However, field sampling, physical site assessment, and regulatory compliance navigation require human expertise and presence."
+  },
+  {
+    "slug": "gcc_AGR-001",
+    "exposure": 1,
+    "rationale": "Manual planting, cultivation, and harvesting work. Physical labor in outdoor environments with unpredictable conditions. Greenhouse technology is improving but the vast majority of farm work remains highly physical and low-exposure to AI."
+  },
+  {
+    "slug": "gcc_SEC-001",
+    "exposure": 2,
+    "rationale": "Patrol and surveillance require physical presence and real-time judgment. AI surveillance systems (cameras, analytics) assist but cannot physically respond to incidents or provide the human deterrent that security requires."
+  },
+  {
+    "slug": "gcc_FIN-009",
+    "exposure": 8,
+    "rationale": "Risk assessment and premium calculation are highly data-driven and increasingly automated. AI models can evaluate applications faster and more consistently. However, complex and non-standard cases require human underwriter judgment."
+  },
+  {
+    "slug": "gcc_FIN-010",
+    "exposure": 7,
+    "rationale": "Tax compliance and VAT filing are increasingly automated by software. AI can handle routine calculations and documentation. However, advisory on complex structures, audits, and regulatory interpretation sustains demand for expertise."
+  },
+  {
+    "slug": "gcc_TEC-011",
+    "exposure": 8,
+    "rationale": "Database management is highly structured digital work. Cloud-managed databases and AI-powered automation are reducing manual administration. However, complex optimization, security architecture, and disaster recovery still require human expertise."
+  },
+  {
+    "slug": "gcc_TEC-012",
+    "exposure": 9,
+    "rationale": "Fully digital software development role. AI coding assistants dramatically boost productivity. App development frameworks are becoming more automated. Demand for apps is growing but individual developer productivity is surging with AI tools."
+  },
+  {
+    "slug": "gcc_CON-011",
+    "exposure": 2,
+    "rationale": "Skilled trade requiring physical presence, manual dexterity, and problem-solving in varied building environments. Every plumbing situation is slightly different. AI cannot install or repair pipes in physical spaces."
+  },
+  {
+    "slug": "gcc_OIL-009",
+    "exposure": 6,
+    "rationale": "Data analysis and modeling of geological information are increasingly AI-assisted. However, fieldwork, core sample analysis, and integration of multiple data sources for exploration decisions require scientific judgment and experience."
+  },
+  {
+    "slug": "gcc_HLT-011",
+    "exposure": 7,
+    "rationale": "Medical image interpretation is a top area for AI advancement\u2014AI models now match or exceed human accuracy in some diagnostic tasks. However, final diagnostic responsibility, complex case synthesis, and patient consultation sustain human roles."
+  },
+  {
+    "slug": "gcc_HLT-012",
+    "exposure": 4,
+    "rationale": "Assessing patient needs and developing personalized meal plans requires individual consultation and behavioral counseling. AI can provide general nutrition advice but personalized dietary counseling for medical conditions requires human interaction."
+  },
+  {
+    "slug": "gcc_HSP-009",
+    "exposure": 3,
+    "rationale": "Requires physical skill, sensory judgment, and creativity in food preparation. Baking is chemistry-like but highly tactile. AI can assist with recipe generation but cannot replicate the manual artistry and taste-testing of skilled pastry work."
+  },
+  {
+    "slug": "gcc_HSP-010",
+    "exposure": 2,
+    "rationale": "Provides physical massage, beauty treatments, and wellness therapies requiring direct human touch. The sensory and interpersonal nature of wellness services makes this highly resistant to AI. Client trust and physical technique are irreplaceable."
+  },
+  {
+    "slug": "gcc_RTL-006",
+    "exposure": 6,
+    "rationale": "Involves market trend analysis, supplier negotiation, and inventory planning. AI can assist with demand forecasting and supplier matching. However, relationship management, negotiation, and creative product selection sustain human value."
+  },
+  {
+    "slug": "gcc_LOG-008",
+    "exposure": 6,
+    "rationale": "Shipment tracking, documentation, and coordination are increasingly automated. AI optimizes routing and inventory. However, exception handling, vendor communication, and problem resolution in complex supply chains require human oversight."
+  },
+  {
+    "slug": "gcc_EDU-006",
+    "exposure": 4,
+    "rationale": "Teaches hands-on trade skills (automotive, electrical, welding, IT) through practical demonstration and supervised practice. AI can supplement theory but physical skill acquisition requires in-person coaching and mentorship."
+  },
+  {
+    "slug": "gcc_GOV-006",
+    "exposure": 5,
+    "rationale": "Document processing and risk profiling are increasingly automated by AI systems. However, physical inspection of goods, complex case assessment, and enforcement actions require human judgment and authority."
+  },
+  {
+    "slug": "gcc_UTL-001",
+    "exposure": 4,
+    "rationale": "Monitors and operates desalination and water treatment equipment. Increasingly automated with SCADA and IoT systems. However, equipment maintenance, water quality testing, and emergency response require on-site human operators."
+  },
+  {
+    "slug": "gcc_TEL-001",
+    "exposure": 7,
+    "rationale": "Network design and planning are digital and increasingly AI-assisted. However, tower climbing, equipment installation, field testing, and troubleshooting physical infrastructure require engineering expertise and physical presence."
+  },
+  {
+    "slug": "gcc_TEL-002",
+    "exposure": 3,
+    "rationale": "Installs and maintains telecom equipment on towers and rooftops. Highly physical work at heights requiring safety training and manual dexterity. Automation cannot perform tower maintenance and equipment installation."
+  },
+  {
+    "slug": "gcc_FDB-001",
+    "exposure": 3,
+    "rationale": "Operates equipment to process, package, and preserve food products. Factory automation is increasing but many food handling tasks require human oversight for quality, safety, and handling of irregular products."
+  },
+  {
+    "slug": "gcc_BPO-001",
+    "exposure": 8,
+    "rationale": "Routine customer inquiries, complaint handling, and service requests are increasingly automated by AI chatbots and voice assistants. Human agents handle complex escalations and emotional situations but core transactional work is highly exposed."
+  },
+  {
+    "slug": "sa_1",
+    "exposure": 1,
+    "rationale": "Operates small landholdings using manual labor and basic tools. Informal economy with minimal digital infrastructure. Decisions based on traditional knowledge and direct observation. Among the lowest AI exposure globally due to lack of digitalization and entirely physical nature."
+  },
+  {
+    "slug": "sa_2",
+    "exposure": 0,
+    "rationale": "Performs manual farm tasks\u2014sowing, weeding, transplanting, harvesting\u2014entirely through physical labor. Informal economy with no digital component. Extreme climate exposure and seasonal patterns. Maximum physical barrier to AI."
+  },
+  {
+    "slug": "sa_3",
+    "exposure": 1,
+    "rationale": "Raises cattle and livestock through daily physical care\u2014feeding, milking, health monitoring. Small-scale operations dominate with hands-on animal husbandry. The intimate, physical nature of livestock care creates a near-zero AI exposure."
+  },
+  {
+    "slug": "sa_4",
+    "exposure": 1,
+    "rationale": "Marine and inland fishing involves physical labor on boats, nets, and ponds. Knowledge of water conditions, fish behavior, and traditional techniques is passed down through experience. Physical work in unpredictable natural environments."
+  },
+  {
+    "slug": "sa_5",
+    "exposure": 0,
+    "rationale": "Manual plucking of tea leaves requiring dexterity and judgment about leaf quality. Outdoor physical work in specific climatic conditions. This is among the most manual occupations globally with virtually no digital component."
+  },
+  {
+    "slug": "sa_6",
+    "exposure": 4,
+    "rationale": "Advises farmers on modern techniques, pest management, and new seed varieties. Involves field visits, relationship-building, and practical demonstrations. AI can provide information but trust, local knowledge, and hands-on demonstration sustain human roles."
+  },
+  {
+    "slug": "sa_7",
+    "exposure": 3,
+    "rationale": "Operates sewing machines in factory settings. Sewing automation (Sewbots) is emerging but currently limited to simple garments. Complex assembly and quality control still require human operators. Highly physical factory work."
+  },
+  {
+    "slug": "sa_8",
+    "exposure": 4,
+    "rationale": "Creates garment patterns and supervises cutting operations. Digital pattern-making software assists but skilled judgment on fabric behavior, lay planning, and quality specifications requires experienced human expertise."
+  },
+  {
+    "slug": "sa_9",
+    "exposure": 3,
+    "rationale": "Weaves fabric on handlooms or powerlooms. Handloom weaving is artisanal and culturally significant, resistant to automation. Powerloom operation is increasingly automated but pattern setup and quality monitoring sustain human involvement."
+  },
+  {
+    "slug": "sa_10",
+    "exposure": 3,
+    "rationale": "Applies dyes and finishing treatments to fabrics. Requires knowledge of chemical processes, color matching, and quality control. Physical handling of textiles and judgment of color consistency maintain human involvement."
+  },
+  {
+    "slug": "sa_11",
+    "exposure": 2,
+    "rationale": "Custom clothing alteration and stitching requiring personal measurement, fitting, and hand craftsmanship. Each garment is unique. The custom, interpersonal nature of tailoring makes it highly resistant to AI and automation."
+  },
+  {
+    "slug": "sa_12",
+    "exposure": 5,
+    "rationale": "Examines finished garments for defects and compliance. Visual inspection is partially automatable but nuanced quality assessment, understanding of buyer preferences, and judgment of garment 'feel' sustain human inspectors."
+  },
+  {
+    "slug": "sa_13",
+    "exposure": 9,
+    "rationale": "Fully digital role designing, coding, and maintaining software. India's massive IT workforce faces high AI exposure as coding assistants dramatically improve productivity. Demand for software is growing but fewer engineers may be needed per project."
+  },
+  {
+    "slug": "sa_14",
+    "exposure": 7,
+    "rationale": "Provides technical support for hardware and software issues. Routine troubleshooting is increasingly automated via AI chatbots and remote diagnostics. However, physical hardware repairs and complex interpersonal problem-solving sustain demand."
+  },
+  {
+    "slug": "sa_15",
+    "exposure": 9,
+    "rationale": "Analyzes datasets and builds ML/AI models\u2014work that is entirely digital and at the frontier of AI capabilities. AutoML and AI-powered analytics democratize the field. While demand is growing rapidly, individual productivity is surging with AI tools."
+  }
+]

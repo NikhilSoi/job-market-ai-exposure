@@ -1,0 +1,1797 @@
+{
+  "metadata": {
+    "title": "South Asian Occupations Database",
+    "description": "Comprehensive labor market data for South Asian occupations across India, Pakistan, Bangladesh, Sri Lanka, and Nepal",
+    "version": "1.0",
+    "created_date": "2025-01-15",
+    "countries_covered": [
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Sri Lanka",
+      "Nepal"
+    ],
+    "total_occupations": 120,
+    "currency_note": "All median pay values are in USD PPP (Purchasing Power Parity) adjusted for comparability across countries",
+    "data_sources": [
+      "India Periodic Labour Force Survey (PLFS) Annual Report 2025",
+      "World Bank - Hidden Potential: Rethinking Informality in South Asia",
+      "ILO India Employment Report 2024",
+      "ILO Labour Migration Statistics 2024",
+      "Bangladesh Bureau of Statistics (BBS) - Employment by Sector 2023",
+      "Sri Lanka Department of Census and Statistics",
+      "Nepal Labour Migration Report 2024 (CESLAM/MoLESS)",
+      "Pakistan Bureau of Statistics - Labour Force Survey 2024-25",
+      "NASSCOM India IT Industry Reports",
+      "Bangladesh Garment Manufacturers and Exporters Association (BGMEA)",
+      "India Ministry of Agriculture - Agricultural Wages Report 2023-24",
+      "India National Sample Survey Office (NSSO)",
+      "USITC - Report on Textile Exporter Competitiveness 2024",
+      "Swedwatch - Bangladesh Garment Worker Wages Report 2024",
+      "World Bank Remittance Data 2024",
+      "India Ministry of Skill Development and Entrepreneurship (MSDE/NSDC)",
+      "Reserve Bank of India",
+      "UNESCO Institute for Statistics",
+      "WHO Global Health Workforce Statistics"
+    ],
+    "regional_context": {
+      "informal_economy_note": "South Asia has the highest share of informal employment among developing regions, with nearly 75% of non-agricultural workers in informal employment",
+      "agriculture_transition": "Agriculture's share of employment is declining (India: 43% in 2025, down from 44.8% in 2024; Bangladesh: 35.27%; Sri Lanka: 26.26%), with workers moving to services and manufacturing",
+      "it_sector_prominence": "India alone has 4.3 million software engineers (2nd largest globally after China) with IT-BPO sector generating $250+ billion in revenue",
+      "textile_dominance": "Bangladesh's RMG sector employs 4.3 million workers and accounts for 84.58% of export earnings",
+      "remittance_economies": "Nepal received $14.2 billion in remittances (33.1% of GDP) in 2024; Pakistan, Bangladesh, and Sri Lanka are also heavily remittance-dependent",
+      "youth_bulge": "South Asia has a significant youth demographic dividend with median ages below 30, creating both employment opportunities and challenges",
+      "gender_gaps": "Female labor force participation remains low in South Asia with significant gender wage gaps across all sectors"
+    }
+  },
+  "occupations": [
+    {
+      "id": 1,
+      "title": "Smallholder Farmer (Crop Cultivation)",
+      "category": "agriculture",
+      "employment_total_south_asia": 245000000,
+      "median_annual_pay_usd_ppp": 4200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": -1.2,
+      "description": "Operates small landholdings (typically under 2 hectares) to grow food crops such as rice, wheat, pulses, and vegetables. Engages in planting, irrigation, harvesting, and basic post-harvest processing. Accounts for the largest employment category in South Asia.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "World Bank Hidden Potential Report"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Agricultural Laborer (Daily Wage Worker)",
+      "category": "agriculture",
+      "employment_total_south_asia": 125000000,
+      "median_annual_pay_usd_ppp": 2800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": -0.8,
+      "description": "Performs manual farm tasks including sowing, weeding, transplanting, and harvesting on a daily wage basis. Heavily concentrated in the informal economy with seasonal employment patterns and significant underemployment.",
+      "primary_country": "India",
+      "sources": [
+        "India Agricultural Wages Report 2023-24",
+        "ILO India Employment Report 2024"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Dairy Farmer / Livestock Keeper",
+      "category": "agriculture",
+      "employment_total_south_asia": 35000000,
+      "median_annual_pay_usd_ppp": 3800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 2.5,
+      "description": "Raises cattle, buffaloes, goats, and poultry for milk, meat, and other animal products. Plays a vital role in India's 'White Revolution' and household nutrition across rural South Asia.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "NDDB India"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Fisherman / Aquaculture Worker",
+      "category": "agriculture",
+      "employment_total_south_asia": 18000000,
+      "median_annual_pay_usd_ppp": 3200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 0.5,
+      "description": "Engages in inland and marine fishing, fish breeding, and aquaculture pond management. Important for coastal economies in Bangladesh, Sri Lanka, and South India. Faces challenges from climate change and overfishing.",
+      "primary_country": "Bangladesh",
+      "sources": [
+        "FAO Fishery Statistics",
+        "Bangladesh BBS"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Tea Plantation Worker",
+      "category": "agriculture",
+      "employment_total_south_asia": 3200000,
+      "median_annual_pay_usd_ppp": 2400,
+      "education_required": "Primary education",
+      "job_outlook_growth_pct": -0.5,
+      "description": "Plucks tea leaves, prunes bushes, and performs maintenance on tea estates. Concentrated in Assam, West Bengal (India), Darjeeling, and the hill country of Sri Lanka. Often faces precarious working conditions.",
+      "primary_country": "India",
+      "sources": [
+        "Tea Board of India",
+        "Sri Lanka Tea Board"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Agricultural Extension Worker",
+      "category": "agriculture",
+      "employment_total_south_asia": 850000,
+      "median_annual_pay_usd_ppp": 7200,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 3.2,
+      "description": "Advises farmers on modern farming techniques, pest management, irrigation methods, and new seed varieties. Works with government agricultural departments and NGOs to improve productivity and sustainability.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Agriculture"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Garment Factory Worker (Sewing Machine Operator)",
+      "category": "textiles",
+      "employment_total_south_asia": 8500000,
+      "median_annual_pay_usd_ppp": 5200,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 2.8,
+      "description": "Operates sewing machines to assemble garments in factory settings. Bangladesh's RMG sector alone employs over 4.3 million workers, making it the world's second-largest garment exporter. Working conditions and wages remain key concerns.",
+      "primary_country": "Bangladesh",
+      "sources": [
+        "Bangladesh BGMEA",
+        "Swedwatch 2024",
+        "USITC 2024"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Garment Cutting Master / Pattern Maker",
+      "category": "textiles",
+      "employment_total_south_asia": 1800000,
+      "median_annual_pay_usd_ppp": 6800,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 2.5,
+      "description": "Creates garment patterns, supervises fabric cutting operations, and ensures quality specifications are met. A skilled role critical to the garment production chain across Bangladesh, India, and Pakistan.",
+      "primary_country": "Bangladesh",
+      "sources": [
+        "Bangladesh BGMEA"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Textile Weaver (Handloom/Powerloom)",
+      "category": "textiles",
+      "employment_total_south_asia": 12500000,
+      "median_annual_pay_usd_ppp": 3400,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": -1.5,
+      "description": "Weaves fabric on handlooms or powerlooms, producing cotton, silk, and synthetic textiles. Major centers include Varanasi (sarees), Surat (powerlooms), and Tamil Nadu. Faces competition from mechanized mills.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Textiles",
+        "Handloom Census"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Textile Dyer / Finishing Worker",
+      "category": "textiles",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 4500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 1.0,
+      "description": "Applies dyes, chemicals, and finishing treatments to fabrics and garments. Works in textile mills and processing units, particularly concentrated in Gujarat, Maharashtra, and Punjab regions.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Textiles"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Tailor / Custom Sewing Worker",
+      "category": "textiles",
+      "employment_total_south_asia": 8500000,
+      "median_annual_pay_usd_ppp": 3800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 1.5,
+      "description": "Provides custom clothing alteration and stitching services, often running small neighborhood shops or working from home. Integral to both urban and rural communities across South Asia.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Garment Quality Inspector",
+      "category": "textiles",
+      "employment_total_south_asia": 1200000,
+      "median_annual_pay_usd_ppp": 5800,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 3.0,
+      "description": "Examines finished garments for defects, checks measurements against specifications, and ensures compliance with buyer quality standards. Critical role in export-oriented garment manufacturing units.",
+      "primary_country": "Bangladesh",
+      "sources": [
+        "BGMEA Bangladesh"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Software Developer / Engineer",
+      "category": "technology",
+      "employment_total_south_asia": 4800000,
+      "median_annual_pay_usd_ppp": 42000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 15.0,
+      "description": "Designs, develops, and maintains software applications and systems. India alone has 4.3 million software engineers, making it the second-largest tech workforce globally after China. Major hubs include Bangalore, Hyderabad, Pune, and Gurgaon.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM India 2024",
+        "Software Engineer Statistics India 2025"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "IT Support / Helpdesk Technician",
+      "category": "technology",
+      "employment_total_south_asia": 1200000,
+      "median_annual_pay_usd_ppp": 12000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 8.0,
+      "description": "Provides technical support for hardware, software, and network issues. Serves both domestic Indian IT companies and international clients. Entry point to the IT sector for many young graduates.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM India"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Data Scientist / AI Engineer",
+      "category": "technology",
+      "employment_total_south_asia": 450000,
+      "median_annual_pay_usd_ppp": 58000,
+      "education_required": "Master's degree",
+      "job_outlook_growth_pct": 28.0,
+      "description": "Analyzes complex datasets, builds machine learning models, and develops AI solutions. One of the fastest-growing and highest-paying occupations in South Asia, concentrated in India's major tech hubs and multinational companies.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM India 2024"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Web Developer / Frontend Developer",
+      "category": "technology",
+      "employment_total_south_asia": 850000,
+      "median_annual_pay_usd_ppp": 28000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 14.0,
+      "description": "Builds and maintains websites and web applications. Strong demand across India's startup ecosystem, digital agencies, and IT service companies serving global clients.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM India"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Database Administrator",
+      "category": "technology",
+      "employment_total_south_asia": 180000,
+      "median_annual_pay_usd_ppp": 35000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 10.0,
+      "description": "Manages and maintains database systems for organizations, ensuring data integrity, security, and availability. Critical role in India's data-driven enterprises and IT services sector.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM India"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Cybersecurity Analyst",
+      "category": "technology",
+      "employment_total_south_asia": 220000,
+      "median_annual_pay_usd_ppp": 45000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 22.0,
+      "description": "Protects computer networks and systems from cyber threats, monitors security breaches, and implements security measures. Rapidly growing field as South Asian companies digitize and face increased cyber risks.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM India"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "IT Project Manager",
+      "category": "technology",
+      "employment_total_south_asia": 350000,
+      "median_annual_pay_usd_ppp": 65000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 12.0,
+      "description": "Leads software development teams, coordinates project timelines, budgets, and resources. Bridges technical and business functions in India's large IT outsourcing and product companies.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM India"
+      ]
+    },
+    {
+      "id": 20,
+      "title": "BPO / Call Center Executive",
+      "category": "BPO/KPO",
+      "employment_total_south_asia": 4200000,
+      "median_annual_pay_usd_ppp": 6500,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": -2.0,
+      "description": "Handles customer service calls, technical support, and back-office operations for international clients. India's BPO sector employs millions, particularly in Bangalore, Pune, Hyderabad, and the NCR region. Faces automation pressure from AI chatbots.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM India",
+        "Flowace BPO Salary 2026"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Medical Transcriptionist / Healthcare BPO Worker",
+      "category": "BPO/KPO",
+      "employment_total_south_asia": 350000,
+      "median_annual_pay_usd_ppp": 7200,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": -5.0,
+      "description": "Converts voice-recorded medical reports into written text and processes healthcare claims for international clients. An important segment of India's KPO industry, though declining due to speech recognition technology.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM India"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "KPO / Financial Analyst (Back Office)",
+      "category": "BPO/KPO",
+      "employment_total_south_asia": 580000,
+      "median_annual_pay_usd_ppp": 16000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 6.0,
+      "description": "Performs financial research, data analytics, investment analysis, and risk assessment for global financial firms from India-based delivery centers. A higher-skill segment of the outsourcing industry.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM India"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Registered Nurse",
+      "category": "healthcare",
+      "employment_total_south_asia": 3200000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 12.0,
+      "description": "Provides patient care in hospitals, clinics, and community health settings. Large numbers of Indian, Pakistani, and Filipino nurses work in Gulf countries, UK, and North America. India has a severe nurse shortage relative to WHO recommendations.",
+      "primary_country": "India",
+      "sources": [
+        "WHO Global Health Workforce Statistics",
+        "India Ministry of Health"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Physician / Medical Doctor (General Practitioner)",
+      "category": "healthcare",
+      "employment_total_south_asia": 1400000,
+      "median_annual_pay_usd_ppp": 35000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_growth_pct": 9.0,
+      "description": "Diagnoses and treats illnesses in hospitals, private clinics, and community health centers. Significant variation between government hospital salaries and private practice earnings. Brain drain to Western countries remains a challenge.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Health",
+        "WHO"
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Community Health Worker (ASHA/Anganwadi)",
+      "category": "healthcare",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 3500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 8.0,
+      "description": "Provides basic health education, maternal-child health support, and connects rural communities to healthcare services. India's ASHA workers (over 1 million) and Anganwadi workers are the backbone of rural healthcare delivery.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Health",
+        "NRHM"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Pharmacist / Chemist",
+      "category": "healthcare",
+      "employment_total_south_asia": 2200000,
+      "median_annual_pay_usd_ppp": 7500,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 8.5,
+      "description": "Dispenses medications in retail pharmacies, hospitals, and clinics. A critical role given South Asia's high out-of-pocket healthcare spending. Many operate small independent pharmacies.",
+      "primary_country": "India",
+      "sources": [
+        "India Pharmacy Council"
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Ayurvedic / Traditional Medicine Practitioner",
+      "category": "healthcare",
+      "employment_total_south_asia": 800000,
+      "median_annual_pay_usd_ppp": 8500,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Practices traditional medicine systems including Ayurveda, Unani, and Siddha. India has a dedicated Ministry of AYUSH and recognizes these practitioners alongside allopathic doctors in the public health system.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of AYUSH"
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Laboratory Technician / Medical Technologist",
+      "category": "healthcare",
+      "employment_total_south_asia": 950000,
+      "median_annual_pay_usd_ppp": 8500,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 11.0,
+      "description": "Conducts diagnostic tests on blood, tissue, and other bodily fluids in medical laboratories. Growing demand as South Asian healthcare systems expand diagnostic capabilities and quality standards.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Health"
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Accredited Social Health Activist (ASHA Worker)",
+      "category": "healthcare",
+      "employment_total_south_asia": 1050000,
+      "median_annual_pay_usd_ppp": 2200,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 2.0,
+      "description": "Community-level health worker in India's National Rural Health Mission who bridges the gap between communities and the health system. Primarily female volunteers who receive performance-based incentives rather than regular salaries.",
+      "primary_country": "India",
+      "sources": [
+        "India NRHM",
+        "WHO"
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Primary School Teacher",
+      "category": "education",
+      "employment_total_south_asia": 5800000,
+      "median_annual_pay_usd_ppp": 7200,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 6.0,
+      "description": "Teaches foundational academic subjects to children in grades 1-5 in government and private schools. Government teachers earn significantly more than private school teachers, where salary ranges from ₹11,000-31,000 per month.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Education",
+        "UDISE+"
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Secondary School Teacher",
+      "category": "education",
+      "employment_total_south_asia": 4200000,
+      "median_annual_pay_usd_ppp": 9000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 6.5,
+      "description": "Teaches specialized subjects (mathematics, science, languages, social studies) to students in grades 6-12. Accounts for a large portion of educated employment across South Asia, though teacher quality and training vary widely.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Education",
+        "UDISE+"
+      ]
+    },
+    {
+      "id": 32,
+      "title": "University Professor / Lecturer",
+      "category": "education",
+      "employment_total_south_asia": 850000,
+      "median_annual_pay_usd_ppp": 22000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_growth_pct": 7.0,
+      "description": "Conducts lectures, research, and academic administration at colleges and universities. Highly variable pay between government institutions and private universities. Some of India's top institutions compete globally.",
+      "primary_country": "India",
+      "sources": [
+        "India UGC",
+        "AICTE"
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Private Tutor / Coaching Center Instructor",
+      "category": "education",
+      "employment_total_south_asia": 4500000,
+      "median_annual_pay_usd_ppp": 8500,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 10.0,
+      "description": "Provides supplemental academic instruction in competitive exam coaching (IIT-JEE, NEET, UPSC) and school subjects. A massive informal industry in India, with coaching centers in Kota, Delhi, and Hyderabad earning billions in revenue.",
+      "primary_country": "India",
+      "sources": [
+        "India Education Industry Reports"
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Early Childhood Educator / Pre-school Teacher",
+      "category": "education",
+      "employment_total_south_asia": 1800000,
+      "median_annual_pay_usd_ppp": 4200,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 11.0,
+      "description": "Provides early learning and care for children aged 3-6 years in Anganwadi centers, Montessori schools, and private pre-schools. Among the lowest-paid teaching roles in South Asia despite growing awareness of early education importance.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Women and Child Development"
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Factory Assembly Line Worker",
+      "category": "manufacturing",
+      "employment_total_south_asia": 25000000,
+      "median_annual_pay_usd_ppp": 5800,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 3.0,
+      "description": "Performs repetitive assembly tasks in manufacturing plants producing electronics, automobiles, consumer goods, and industrial products. Concentrated in industrial zones around Delhi, Mumbai, Chennai, and Dhaka.",
+      "primary_country": "India",
+      "sources": [
+        "India Annual Survey of Industries",
+        "Bangladesh BBS"
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Machinist / Machine Tool Operator",
+      "category": "manufacturing",
+      "employment_total_south_asia": 4500000,
+      "median_annual_pay_usd_ppp": 7500,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 2.5,
+      "description": "Operates lathes, milling machines, and CNC equipment to produce precision metal components. Skilled manufacturing role in demand across India's automotive, aerospace, and general engineering sectors.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Skill Development"
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Welder / Metal Fabricator",
+      "category": "manufacturing",
+      "employment_total_south_asia": 5500000,
+      "median_annual_pay_usd_ppp": 6500,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 4.0,
+      "description": "Joins metal parts using welding techniques, fabricates structural steel components, and performs repairs in construction, shipbuilding, and manufacturing. Many migrate to Gulf countries for higher wages.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Skill Development",
+        "ILO"
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Electrician (Industrial/Residential)",
+      "category": "manufacturing",
+      "employment_total_south_asia": 8500000,
+      "median_annual_pay_usd_ppp": 6800,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 8.0,
+      "description": "Installs, maintains, and repairs electrical wiring, fixtures, and equipment in buildings, factories, and infrastructure projects. High demand across growing South Asian economies with increasing electrification needs.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Skill Development",
+        "NSDC"
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Auto Mechanic / Vehicle Repair Technician",
+      "category": "manufacturing",
+      "employment_total_south_asia": 6500000,
+      "median_annual_pay_usd_ppp": 7200,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 6.0,
+      "description": "Diagnoses and repairs motor vehicles including cars, motorcycles, auto-rickshaws, and trucks. Serves India's rapidly growing vehicle population. Many are self-employed in small neighborhood workshops.",
+      "primary_country": "India",
+      "sources": [
+        "India Automotive Mission Plan",
+        "NSDC"
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Food Processing Worker",
+      "category": "manufacturing",
+      "employment_total_south_asia": 5500000,
+      "median_annual_pay_usd_ppp": 5200,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 5.5,
+      "description": "Processes raw agricultural products into packaged foods, beverages, and dairy products in factories. Growing sector as India's food processing industry expands and modernizes supply chains.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Food Processing Industries"
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Electronics Assembler / Mobile Phone Technician",
+      "category": "manufacturing",
+      "employment_total_south_asia": 3200000,
+      "median_annual_pay_usd_ppp": 6500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 12.0,
+      "description": "Assembles electronic components, smartphones, and consumer electronics. India's 'Make in India' initiative has significantly expanded electronics manufacturing, with major brands setting up assembly plants.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Electronics and IT",
+        "ICEA"
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Chemical Plant Operator",
+      "category": "manufacturing",
+      "employment_total_south_asia": 1200000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 4.0,
+      "description": "Operates equipment in chemical, pharmaceutical, and fertilizer manufacturing plants. Concentrated in Gujarat, Maharashtra, and Andhra Pradesh industrial belts. Safety and environmental compliance are growing concerns.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Chemicals and Fertilizers"
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Construction Laborer (General)",
+      "category": "construction",
+      "employment_total_south_asia": 55000000,
+      "median_annual_pay_usd_ppp": 4200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Performs manual labor on construction sites including digging, carrying materials, mixing concrete, and site cleanup. India's construction sector employs approximately 75 million workers, mostly informally with daily wage arrangements.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "ILO India Employment Report 2024"
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Mason / Bricklayer",
+      "category": "construction",
+      "employment_total_south_asia": 18000000,
+      "median_annual_pay_usd_ppp": 5500,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 5.5,
+      "description": "Lays bricks, concrete blocks, and stones to build walls, foundations, and other structures. A skilled trade in high demand across South Asia's booming urban construction markets. Often works on contract basis.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "NSDC"
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Carpenter (Construction/Woodworking)",
+      "category": "construction",
+      "employment_total_south_asia": 12000000,
+      "median_annual_pay_usd_ppp": 5800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 4.5,
+      "description": "Cuts, shapes, and installs wooden structures including doors, windows, furniture, and building frameworks. Works in both construction sites and furniture workshops across urban and rural areas.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "NSDC"
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Construction Supervisor / Site Foreman",
+      "category": "construction",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 12000,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 7.0,
+      "description": "Oversees daily construction activities, manages workers, coordinates material deliveries, and ensures safety compliance. Critical link between management and the large informal construction workforce in South Asia.",
+      "primary_country": "India",
+      "sources": [
+        "India Construction Industry Development Council"
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Plumber / Pipe Fitter",
+      "category": "construction",
+      "employment_total_south_asia": 5500000,
+      "median_annual_pay_usd_ppp": 7200,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 8.0,
+      "description": "Installs and repairs water supply, drainage, and sanitation piping systems in buildings. High demand due to India's Swachh Bharat sanitation mission and growing urban housing needs.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Skill Development",
+        "NSDC"
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Painter / Wall Finisher",
+      "category": "construction",
+      "employment_total_south_asia": 6500000,
+      "median_annual_pay_usd_ppp": 5200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Applies paint, varnish, and other finishes to interior and exterior surfaces of buildings. A common trade skill in South Asia's construction and renovation markets, often learned through apprenticeships.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025"
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Steel Fixer / Reinforcement Worker",
+      "category": "construction",
+      "employment_total_south_asia": 3500000,
+      "median_annual_pay_usd_ppp": 6200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 6.0,
+      "description": "Cuts, bends, and ties steel reinforcement bars (rebar) for concrete structures. Essential for building and infrastructure projects across South Asia's rapidly urbanizing landscape.",
+      "primary_country": "India",
+      "sources": [
+        "India Construction Industry"
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Scaffolding Worker",
+      "category": "construction",
+      "employment_total_south_asia": 1800000,
+      "median_annual_pay_usd_ppp": 5500,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 5.5,
+      "description": "Erects and dismantles temporary scaffolding structures on construction sites. Important role in South Asia's high-rise building boom, though often associated with hazardous working conditions.",
+      "primary_country": "India",
+      "sources": [
+        "ILO Construction Safety Report"
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Small Shopkeeper / Kirana Store Owner",
+      "category": "retail",
+      "employment_total_south_asia": 42000000,
+      "median_annual_pay_usd_ppp": 6500,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 2.0,
+      "description": "Runs small neighborhood retail stores selling groceries, household items, and daily essentials. India's 12+ million 'kirana' stores form the backbone of the retail supply chain, though facing competition from organized retail and e-commerce.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "NSSO"
+      ]
+    },
+    {
+      "id": 52,
+      "title": "Retail Salesperson / Counter Assistant",
+      "category": "retail",
+      "employment_total_south_asia": 22000000,
+      "median_annual_pay_usd_ppp": 4500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Assists customers in retail stores, processes transactions, and maintains displays. Works in both modern retail chains and traditional markets across South Asia's growing consumer economy.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025"
+      ]
+    },
+    {
+      "id": 53,
+      "title": "Street Vendor / Hawker",
+      "category": "retail",
+      "employment_total_south_asia": 18000000,
+      "median_annual_pay_usd_ppp": 3800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 3.0,
+      "description": "Sells goods from mobile carts, temporary stalls, or on foot in urban areas. A vital part of South Asian urban economies providing affordable goods to low-income populations, though frequently facing harassment and eviction.",
+      "primary_country": "India",
+      "sources": [
+        "India Street Vendor Act 2014",
+        "SEWA"
+      ]
+    },
+    {
+      "id": 54,
+      "title": "E-commerce Delivery Worker",
+      "category": "retail",
+      "employment_total_south_asia": 3500000,
+      "median_annual_pay_usd_ppp": 5800,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 18.0,
+      "description": "Picks, packs, and delivers online orders for companies like Amazon, Flipkart, Daraz, and Foodpanda. One of the fastest-growing occupations in South Asia driven by e-commerce boom, though gig-based nature raises labor concerns.",
+      "primary_country": "India",
+      "sources": [
+        "India E-commerce Industry Reports"
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Wholesale Trader / Commission Agent",
+      "category": "retail",
+      "employment_total_south_asia": 8500000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 3.5,
+      "description": "Buys and sells goods in bulk, connecting manufacturers with retailers. Controls critical supply chains for agricultural produce, textiles, and manufactured goods across South Asian wholesale markets.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "NSSO"
+      ]
+    },
+    {
+      "id": 56,
+      "title": "Auto / Tuk-tuk (Three-Wheeler) Driver",
+      "category": "transport",
+      "employment_total_south_asia": 12000000,
+      "median_annual_pay_usd_ppp": 6500,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 2.0,
+      "description": "Transports passengers in motorized three-wheelers (auto-rickshaws) in urban areas. A ubiquitous form of public transport across South Asian cities. Many drivers rent vehicles rather than owning them.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "State Transport Departments"
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Truck / Heavy Vehicle Driver",
+      "category": "transport",
+      "employment_total_south_asia": 12000000,
+      "median_annual_pay_usd_ppp": 8500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Operates trucks, lorries, and tankers to transport goods over long distances across India's vast highway network. Faces challenging working conditions including long hours, poor rest facilities, and road safety risks.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Road Transport",
+        "ILO"
+      ]
+    },
+    {
+      "id": 58,
+      "title": "Cycle / Manual Rickshaw Puller",
+      "category": "transport",
+      "employment_total_south_asia": 5500000,
+      "median_annual_pay_usd_ppp": 2800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": -3.0,
+      "description": "Transports passengers using human-powered cycle rickshaws or manual pull carts. A declining but still significant occupation in South Asian cities, associated with extreme physical exertion and poverty. Being replaced by e-rickshaws.",
+      "primary_country": "India",
+      "sources": [
+        "India Census 2011",
+        "ILO"
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Bus Driver / Public Transport Operator",
+      "category": "transport",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 7200,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 3.0,
+      "description": "Operates buses for public and private transport services on urban and intercity routes. Employed by state transport corporations and private bus operators across South Asia's extensive road network.",
+      "primary_country": "India",
+      "sources": [
+        "State Transport Undertakings"
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Ola / Uber / Ride-sharing Driver",
+      "category": "transport",
+      "employment_total_south_asia": 3500000,
+      "median_annual_pay_usd_ppp": 8500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 8.0,
+      "description": "Drives personal vehicles for app-based ride-hailing platforms. Has created new employment opportunities but drivers face income volatility, long working hours, and issues with platform policies and commission structures.",
+      "primary_country": "India",
+      "sources": [
+        "Ola, Uber India Reports"
+      ]
+    },
+    {
+      "id": 61,
+      "title": "Courier / Postal Delivery Worker",
+      "category": "transport",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 5200,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 7.0,
+      "description": "Delivers mail, parcels, and packages for India Post, Pakistan Post, and private courier companies like Blue Dart, DTDC, and Pathao. Growing demand from e-commerce and logistics expansion.",
+      "primary_country": "India",
+      "sources": [
+        "India Post",
+        "PLFS 2025"
+      ]
+    },
+    {
+      "id": 62,
+      "title": "Bank Clerk / Probationary Officer",
+      "category": "finance",
+      "employment_total_south_asia": 1500000,
+      "median_annual_pay_usd_ppp": 18000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Processes transactions, manages customer accounts, and provides banking services at branch level. Public sector banks remain major employers in India and Pakistan, with competitive recruitment through national examinations.",
+      "primary_country": "India",
+      "sources": [
+        "Reserve Bank of India",
+        "India PLFS 2025"
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Microfinance Field Officer",
+      "category": "finance",
+      "employment_total_south_asia": 850000,
+      "median_annual_pay_usd_ppp": 5500,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 6.0,
+      "description": "Visits rural and urban communities to disburse small loans, collect repayments, and evaluate creditworthiness of self-help group members. South Asia has some of the world's largest microfinance industries, particularly in Bangladesh (Grameen Bank model) and India.",
+      "primary_country": "Bangladesh",
+      "sources": [
+        "MIX Market",
+        "Grameen Bank",
+        "India MFIN"
+      ]
+    },
+    {
+      "id": 64,
+      "title": "Insurance Agent / Financial Advisor",
+      "category": "finance",
+      "employment_total_south_asia": 3200000,
+      "median_annual_pay_usd_ppp": 7500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 7.0,
+      "description": "Sells life, health, and property insurance policies and financial products. India's LIC alone has over 1 million agents. Commission-based income varies widely based on sales performance and client base.",
+      "primary_country": "India",
+      "sources": [
+        "IRDAI India",
+        "Insurance Council"
+      ]
+    },
+    {
+      "id": 65,
+      "title": "Accountant / Bookkeeper",
+      "category": "finance",
+      "employment_total_south_asia": 6500000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 6.0,
+      "description": "Maintains financial records, prepares tax returns, and manages accounts for businesses and individuals. A crucial role across South Asia's formal and informal economies. Chartered accountants command premium salaries.",
+      "primary_country": "India",
+      "sources": [
+        "India Institute of Chartered Accountants",
+        "PLFS 2025"
+      ]
+    },
+    {
+      "id": 66,
+      "title": "Chit Fund / Moneylender (Informal Finance)",
+      "category": "finance",
+      "employment_total_south_asia": 3500000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 1.0,
+      "description": "Provides informal credit to individuals and small businesses outside the formal banking system. Plays a significant role in rural South Asia where formal financial services are limited, though interest rates can be predatory.",
+      "primary_country": "India",
+      "sources": [
+        "India Reserve Bank Reports on Informal Finance"
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Civil Servant (Central/State Government)",
+      "category": "government",
+      "employment_total_south_asia": 5500000,
+      "median_annual_pay_usd_ppp": 22000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 3.0,
+      "description": "Works in administrative, executive, and policy roles across government departments. India's civil service (IAS, IPS, IRS) is among the most competitive examinations globally, with government jobs highly sought after for job security and benefits.",
+      "primary_country": "India",
+      "sources": [
+        "Department of Personnel and Training, India",
+        "UPSC"
+      ]
+    },
+    {
+      "id": 68,
+      "title": "Police Constable / Security Personnel",
+      "category": "government",
+      "employment_total_south_asia": 4500000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 4.0,
+      "description": "Maintains law and order, patrols neighborhoods, and responds to emergencies. State police forces are among the largest government employers in South Asia, though police-to-population ratios remain below international standards.",
+      "primary_country": "India",
+      "sources": [
+        "BPRD India",
+        "PLFS 2025"
+      ]
+    },
+    {
+      "id": 69,
+      "title": "Postal Worker / Mail Sorter",
+      "category": "government",
+      "employment_total_south_asia": 450000,
+      "median_annual_pay_usd_ppp": 7500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": -2.0,
+      "description": "Sorts and delivers mail through national postal services. India Post is one of the world's largest postal networks with over 150,000 post offices, though traditional mail volumes are declining with digital communication.",
+      "primary_country": "India",
+      "sources": [
+        "India Post"
+      ]
+    },
+    {
+      "id": 70,
+      "title": "Municipal / Panchayat Worker",
+      "category": "government",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 6500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 4.0,
+      "description": "Delivers local government services including sanitation, water supply, road maintenance, and public facilities management in urban municipalities and rural panchayats across South Asia.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Panchayati Raj"
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Armed Forces Personnel",
+      "category": "government",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 18000,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 2.0,
+      "description": "Serves in army, navy, and air force roles for national defense. Combined military forces of India (1.4M active), Pakistan (650K), Bangladesh (200K), and Sri Lanka/Nepal represent major formal employment with comprehensive benefits.",
+      "primary_country": "India",
+      "sources": [
+        "International Institute for Strategic Studies",
+        "SIPRI"
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Domestic Maid / Household Helper",
+      "category": "domestic",
+      "employment_total_south_asia": 20000000,
+      "median_annual_pay_usd_ppp": 2800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 4.0,
+      "description": "Cleans homes, washes clothes, cooks meals, and provides care support for middle and upper-class households. Predominantly female workforce, often with no written contracts, leave benefits, or social security coverage.",
+      "primary_country": "India",
+      "sources": [
+        "ILO Domestic Workers Report",
+        "India PLFS 2025"
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Cook / Private Chef (Household)",
+      "category": "domestic",
+      "employment_total_south_asia": 5500000,
+      "median_annual_pay_usd_ppp": 4200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Prepares daily meals for households, often specializing in regional cuisines. Common in middle-class urban homes across South Asia. May work full-time in one household or part-time across multiple homes.",
+      "primary_country": "India",
+      "sources": [
+        "ILO Domestic Workers Report"
+      ]
+    },
+    {
+      "id": 74,
+      "title": "Child Caregiver / Nanny",
+      "category": "domestic",
+      "employment_total_south_asia": 3500000,
+      "median_annual_pay_usd_ppp": 3200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 6.0,
+      "description": "Provides childcare services in private homes, including feeding, bathing, and supervising children. Increasing demand from dual-income urban families across South Asia's growing cities.",
+      "primary_country": "India",
+      "sources": [
+        "ILO Domestic Workers Report"
+      ]
+    },
+    {
+      "id": 75,
+      "title": "Elderly Caregiver / Home Care Attendant",
+      "category": "domestic",
+      "employment_total_south_asia": 2200000,
+      "median_annual_pay_usd_ppp": 3800,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 9.0,
+      "description": "Provides care for elderly and disabled persons in home settings, assisting with daily living activities, medication reminders, and companionship. Growing demand as South Asian populations age and nuclear families become more common.",
+      "primary_country": "India",
+      "sources": [
+        "HelpAge India",
+        "ILO"
+      ]
+    },
+    {
+      "id": 76,
+      "title": "Street Food Vendor / Chaatwallah",
+      "category": "food_services",
+      "employment_total_south_asia": 15000000,
+      "median_annual_pay_usd_ppp": 4200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Prepares and sells affordable prepared foods from roadside stalls and mobile carts. An iconic part of South Asian urban culture providing inexpensive meals to millions of workers and students daily.",
+      "primary_country": "India",
+      "sources": [
+        "FSSAI India",
+        "Street Vendor Census"
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Restaurant Cook / Chef",
+      "category": "food_services",
+      "employment_total_south_asia": 5500000,
+      "median_annual_pay_usd_ppp": 5200,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 9.0,
+      "description": "Prepares meals in restaurants, hotels, and catering establishments. South Asian cuisine's global popularity has elevated some chefs, but most work long hours in modestly paid roles in local eateries and hotel kitchens.",
+      "primary_country": "India",
+      "sources": [
+        "National Restaurant Association of India",
+        "PLFS 2025"
+      ]
+    },
+    {
+      "id": 78,
+      "title": "Restaurant Server / Waiter",
+      "category": "food_services",
+      "employment_total_south_asia": 4200000,
+      "median_annual_pay_usd_ppp": 4200,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 8.0,
+      "description": "Takes orders, serves food and beverages, and assists customers in restaurants and eateries. Growing sector as South Asia's organized food services industry expands with rising urban incomes and changing eating habits.",
+      "primary_country": "India",
+      "sources": [
+        "National Restaurant Association of India"
+      ]
+    },
+    {
+      "id": 79,
+      "title": "Catering / Wedding/Event Food Service Worker",
+      "category": "food_services",
+      "employment_total_south_asia": 3500000,
+      "median_annual_pay_usd_ppp": 4500,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 6.0,
+      "description": "Prepares and serves food at large social gatherings, weddings, and religious events. South Asian wedding catering is a massive seasonal industry employing millions of cooks, servers, and support staff.",
+      "primary_country": "India",
+      "sources": [
+        "India Wedding Industry Reports"
+      ]
+    },
+    {
+      "id": 80,
+      "title": "Potter / Ceramics Artisan",
+      "category": "handicrafts",
+      "employment_total_south_asia": 1800000,
+      "median_annual_pay_usd_ppp": 3800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": -1.0,
+      "description": "Creates clay pots, decorative items, and traditional earthenware using hand-throwing and wheel techniques. Ancient craft under pressure from mass-produced alternatives but sustained by tourism and export markets.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Textiles (Handicrafts Division)"
+      ]
+    },
+    {
+      "id": 81,
+      "title": "Jewelry Maker / Goldsmith",
+      "category": "handicrafts",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 6500,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 3.0,
+      "description": "Designs and fabricates gold, silver, and gemstone jewelry using traditional techniques. South Asia's deep cultural affinity for gold jewelry supports a vast artisan sector in cities like Jaipur and Kolkata.",
+      "primary_country": "India",
+      "sources": [
+        "GJEPC India",
+        "India Handicrafts Board"
+      ]
+    },
+    {
+      "id": 82,
+      "title": "Carpet Weaver",
+      "category": "handicrafts",
+      "employment_total_south_asia": 2500000,
+      "median_annual_pay_usd_ppp": 3500,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": -2.0,
+      "description": "Hand-knots carpets and rugs in traditional designs for domestic and export markets. Major centers include Bhadohi (India), Kashmir, and Rajasthan. Industry faces competition from machine-made carpets and child labor concerns.",
+      "primary_country": "India",
+      "sources": [
+        "Carpet Export Promotion Council, India"
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Leather Worker / Cobbler",
+      "category": "handicrafts",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 4200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 0.5,
+      "description": "Makes and repairs leather goods including shoes, bags, and accessories. Kanpur and Chennai are major leather manufacturing hubs. Faces environmental scrutiny while remaining an important export earner for India.",
+      "primary_country": "India",
+      "sources": [
+        "India Council for Leather Exports"
+      ]
+    },
+    {
+      "id": 84,
+      "title": "Brass / Metal Handicraft Artisan",
+      "category": "handicrafts",
+      "employment_total_south_asia": 1200000,
+      "median_annual_pay_usd_ppp": 4200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 1.0,
+      "description": "Creates decorative and functional items from brass, copper, and bronze using traditional metalworking techniques. Famous centers include Moradabad (India) and traditional craft clusters across Pakistan and Bangladesh.",
+      "primary_country": "India",
+      "sources": [
+        "India Export Promotion Council for Handicrafts"
+      ]
+    },
+    {
+      "id": 85,
+      "title": "Coal Mine Worker",
+      "category": "mining",
+      "employment_total_south_asia": 1800000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": -2.0,
+      "description": "Extracts coal from underground and open-cast mines. India is the world's second-largest coal producer with significant employment in Jharkhand, Odisha, and Chhattisgarh. Faces safety hazards and environmental transition pressures.",
+      "primary_country": "India",
+      "sources": [
+        "Coal India Limited",
+        "DGMS India"
+      ]
+    },
+    {
+      "id": 86,
+      "title": "Stone Quarry Worker",
+      "category": "mining",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 3800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 1.0,
+      "description": "Extracts granite, marble, limestone, and sandstone from quarries using manual and semi-mechanized methods. Major employment in Rajasthan, Andhra Pradesh, and Madhya Pradesh. Associated with silicosis health risks.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Mines",
+        "ILO"
+      ]
+    },
+    {
+      "id": 87,
+      "title": "Brick Kiln Worker",
+      "category": "mining",
+      "employment_total_south_asia": 12000000,
+      "median_annual_pay_usd_ppp": 2800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": -1.0,
+      "description": "Makes and fires clay bricks in traditional and mechanized kilns. One of the most hazardous and exploitative occupations in South Asia, often involving bonded labor, extreme heat exposure, and respiratory diseases.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Labour",
+        "Anti-Slavery International"
+      ]
+    },
+    {
+      "id": 88,
+      "title": "Gulf Migrant Construction Worker",
+      "category": "remittance",
+      "employment_total_south_asia": 8500000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 1.5,
+      "description": "Works on construction sites in Gulf Cooperation Council (GCC) countries as masons, steel fixers, electricians, and general laborers. Remains the largest category of South Asian migrant workers, sending billions in remittances annually.",
+      "primary_country": "Pakistan",
+      "sources": [
+        "Nepal Labour Migration Report 2024",
+        "ILO",
+        "World Bank Remittance Data"
+      ]
+    },
+    {
+      "id": 89,
+      "title": "Domestic Worker (Overseas - Gulf/Middle East)",
+      "category": "remittance",
+      "employment_total_south_asia": 3500000,
+      "median_annual_pay_usd_ppp": 5800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 0.5,
+      "description": "Works as live-in maids, cooks, and caregivers in households across Gulf countries, Malaysia, and Jordan. Predominantly female migrants from Sri Lanka, Nepal, Philippines, and Bangladesh. Often faces exploitation and restricted labor rights.",
+      "primary_country": "Sri Lanka",
+      "sources": [
+        "Nepal Labour Migration Report 2024",
+        "ILO",
+        "HRW"
+      ]
+    },
+    {
+      "id": 90,
+      "title": "Overseas Security Guard",
+      "category": "remittance",
+      "employment_total_south_asia": 1200000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 2.0,
+      "description": "Provides security services for buildings, compounds, and facilities in Gulf countries. A common occupation for Nepali, Pakistani, and Indian male migrants, often recruited through specialized agencies.",
+      "primary_country": "Nepal",
+      "sources": [
+        "Nepal Labour Migration Report 2024",
+        "DoFE Nepal"
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Overseas Manufacturing Worker (Malaysia/East Asia)",
+      "category": "remittance",
+      "employment_total_south_asia": 1800000,
+      "median_annual_pay_usd_ppp": 11000,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 3.0,
+      "description": "Works in electronics, rubber, and food processing factories in Malaysia, South Korea, and Japan. Bangladeshi and Nepali workers are increasingly recruited under bilateral agreements like the EPSS system.",
+      "primary_country": "Bangladesh",
+      "sources": [
+        "Nepal Labour Migration Report 2024",
+        "ILO"
+      ]
+    },
+    {
+      "id": 92,
+      "title": "Taxi / Delivery Driver (Overseas - Gulf)",
+      "category": "remittance",
+      "employment_total_south_asia": 850000,
+      "median_annual_pay_usd_ppp": 10500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 1.0,
+      "description": "Drives taxis, delivery vans, and company vehicles in Gulf countries. Common occupation for migrants from Pakistan, India, and Bangladesh seeking to earn higher wages than available domestically.",
+      "primary_country": "Pakistan",
+      "sources": [
+        "ILO Labour Migration Statistics"
+      ]
+    },
+    {
+      "id": 93,
+      "title": "Lawyer / Legal Practitioner",
+      "category": "services",
+      "employment_total_south_asia": 1800000,
+      "median_annual_pay_usd_ppp": 25000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_growth_pct": 7.0,
+      "description": "Represents clients in courts, provides legal counsel, and drafts contracts and agreements. India has over 1.7 million registered advocates. Earnings vary enormously between junior lawyers and senior Supreme Court advocates.",
+      "primary_country": "India",
+      "sources": [
+        "Bar Council of India"
+      ]
+    },
+    {
+      "id": 94,
+      "title": "Management Consultant / Business Analyst",
+      "category": "services",
+      "employment_total_south_asia": 450000,
+      "median_annual_pay_usd_ppp": 42000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 14.0,
+      "description": "Advises organizations on strategy, operations, and business improvement. Concentrated in India's consulting hubs serving both domestic clients and global capability centers of multinational firms.",
+      "primary_country": "India",
+      "sources": [
+        "NASSCOM",
+        "Consulting Industry Reports"
+      ]
+    },
+    {
+      "id": 95,
+      "title": "Marketing / Sales Manager",
+      "category": "services",
+      "employment_total_south_asia": 1200000,
+      "median_annual_pay_usd_ppp": 22000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 9.0,
+      "description": "Develops marketing strategies, manages sales teams, and drives business growth. Rapidly growing digital marketing segment is transforming this role across South Asia's expanding consumer markets.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025"
+      ]
+    },
+    {
+      "id": 96,
+      "title": "Human Resources (HR) Manager",
+      "category": "services",
+      "employment_total_south_asia": 850000,
+      "median_annual_pay_usd_ppp": 22000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 10.0,
+      "description": "Manages recruitment, employee relations, training, and compensation for organizations. Growing importance as South Asian companies scale and professionalize their workforce management practices.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "SHRM India"
+      ]
+    },
+    {
+      "id": 97,
+      "title": "Real Estate Agent / Property Broker",
+      "category": "services",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 12000,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 8.0,
+      "description": "Facilitates buying, selling, and renting of residential and commercial properties. Booming urban real estate markets across South Asia have created substantial employment in informal brokerage networks.",
+      "primary_country": "India",
+      "sources": [
+        "India Real Estate Sector Reports"
+      ]
+    },
+    {
+      "id": 98,
+      "title": "Photographer / Videographer",
+      "category": "services",
+      "employment_total_south_asia": 850000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 11.0,
+      "description": "Captures photographs and video content for events, media, marketing, and social media. Growing demand from India's booming wedding industry, content creators, and digital marketing agencies.",
+      "primary_country": "India",
+      "sources": [
+        "India Media Industry Reports"
+      ]
+    },
+    {
+      "id": 99,
+      "title": "Journalist / Media Reporter",
+      "category": "services",
+      "employment_total_south_asia": 550000,
+      "median_annual_pay_usd_ppp": 12000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": -2.0,
+      "description": "Reports news, conducts interviews, and produces content for newspapers, television, and digital media. South Asia has a vibrant media landscape, though digital disruption and press freedom concerns are significant challenges.",
+      "primary_country": "India",
+      "sources": [
+        "Press Council of India",
+        "RSF Press Freedom Index"
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Graphic Designer / Creative Artist",
+      "category": "services",
+      "employment_total_south_asia": 850000,
+      "median_annual_pay_usd_ppp": 14000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 12.0,
+      "description": "Creates visual content for advertising, digital media, publications, and branding. Rising demand driven by growth in digital marketing, e-commerce, and India's creative economy.",
+      "primary_country": "India",
+      "sources": [
+        "India Design Council",
+        "Creative Industry Reports"
+      ]
+    },
+    {
+      "id": 101,
+      "title": "Social Media Manager / Content Creator",
+      "category": "services",
+      "employment_total_south_asia": 650000,
+      "median_annual_pay_usd_ppp": 11000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 22.0,
+      "description": "Manages social media accounts, creates digital content, and executes online marketing campaigns. Explosive growth with India's Creator Economy boom and increasing digital adoption by businesses.",
+      "primary_country": "India",
+      "sources": [
+        "India Digital Marketing Industry Reports"
+      ]
+    },
+    {
+      "id": 102,
+      "title": "Hairdresser / Barber",
+      "category": "services",
+      "employment_total_south_asia": 5500000,
+      "median_annual_pay_usd_ppp": 5200,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 6.0,
+      "description": "Cuts, styles, and treats hair for male and female clients. A ubiquitous service occupation across South Asia, from small roadside barber shops to high-end unisex salons in metropolitan areas.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "NSDC"
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Security Guard (Private)",
+      "category": "services",
+      "employment_total_south_asia": 5500000,
+      "median_annual_pay_usd_ppp": 5500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 7.0,
+      "description": "Provides security services for commercial buildings, residential complexes, factories, and events. Rapidly growing sector as urbanization and security consciousness increase across South Asia.",
+      "primary_country": "India",
+      "sources": [
+        "Private Security Agencies Regulation Act, India"
+      ]
+    },
+    {
+      "id": 104,
+      "title": "Driver (Private Car / Chauffeur)",
+      "category": "services",
+      "employment_total_south_asia": 4500000,
+      "median_annual_pay_usd_ppp": 6500,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 4.0,
+      "description": "Drives private vehicles for households, companies, and government officials. Common occupation in South Asian cities, often involving long hours and limited job security.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025"
+      ]
+    },
+    {
+      "id": 105,
+      "title": "Pest Control / Sanitation Worker",
+      "category": "services",
+      "employment_total_south_asia": 2800000,
+      "median_annual_pay_usd_ppp": 4200,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Performs cleaning, waste collection, and pest control services. Often includes manual scavenging remediation work. Despite legal prohibitions, caste-based sanitation work persists in parts of rural South Asia.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Social Justice",
+        "PLFS 2025"
+      ]
+    },
+    {
+      "id": 106,
+      "title": "Carpenter (Furniture Maker)",
+      "category": "handicrafts",
+      "employment_total_south_asia": 3500000,
+      "median_annual_pay_usd_ppp": 5800,
+      "education_required": "No formal educational credential",
+      "job_outlook_growth_pct": 4.0,
+      "description": "Designs and builds custom furniture including cabinets, tables, chairs, and doors. Works in small workshops or is self-employed, serving residential and commercial customers across South Asia.",
+      "primary_country": "India",
+      "sources": [
+        "India PLFS 2025",
+        "NSDC"
+      ]
+    },
+    {
+      "id": 107,
+      "title": "Mechanical Engineer",
+      "category": "manufacturing",
+      "employment_total_south_asia": 850000,
+      "median_annual_pay_usd_ppp": 18000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 7.0,
+      "description": "Designs, develops, and maintains mechanical systems and machinery. Employed in automotive, aerospace, energy, and manufacturing sectors across India's growing industrial economy.",
+      "primary_country": "India",
+      "sources": [
+        "India AICTE",
+        "NSDC"
+      ]
+    },
+    {
+      "id": 108,
+      "title": "Civil Engineer",
+      "category": "construction",
+      "employment_total_south_asia": 950000,
+      "median_annual_pay_usd_ppp": 18000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 9.0,
+      "description": "Designs, plans, and oversees construction of buildings, roads, bridges, and infrastructure. High demand driven by South Asia's massive infrastructure development needs including highways, railways, and urban expansion.",
+      "primary_country": "India",
+      "sources": [
+        "India AICTE",
+        "Construction Industry Reports"
+      ]
+    },
+    {
+      "id": 109,
+      "title": "Electrical Engineer",
+      "category": "manufacturing",
+      "employment_total_south_asia": 750000,
+      "median_annual_pay_usd_ppp": 20000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 8.0,
+      "description": "Designs electrical systems, power distribution networks, and electronic equipment. Critical for India's power sector expansion, renewable energy transition, and growing electronics manufacturing industry.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Power",
+        "AICTE"
+      ]
+    },
+    {
+      "id": 110,
+      "title": "Dentist",
+      "category": "healthcare",
+      "employment_total_south_asia": 350000,
+      "median_annual_pay_usd_ppp": 28000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_growth_pct": 10.0,
+      "description": "Diagnoses and treats dental and oral health conditions. India has over 300 dental colleges producing a large number of dentists, many of whom establish private practices or work in hospital dental departments.",
+      "primary_country": "India",
+      "sources": [
+        "Dental Council of India"
+      ]
+    },
+    {
+      "id": 111,
+      "title": "Physiotherapist / Rehabilitation Therapist",
+      "category": "healthcare",
+      "employment_total_south_asia": 280000,
+      "median_annual_pay_usd_ppp": 14000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 14.0,
+      "description": "Treats patients with physical injuries and disabilities through exercise, massage, and rehabilitation techniques. Growing demand as South Asian healthcare systems expand rehabilitation services and sports medicine.",
+      "primary_country": "India",
+      "sources": [
+        "Indian Association of Physiotherapists"
+      ]
+    },
+    {
+      "id": 112,
+      "title": "Veterinarian / Livestock Health Worker",
+      "category": "agriculture",
+      "employment_total_south_asia": 280000,
+      "median_annual_pay_usd_ppp": 16000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_growth_pct": 9.0,
+      "description": "Diagnoses and treats diseases in livestock and companion animals. Critical for South Asia's large livestock sector and dairy industry, though veterinary services remain inadequate in rural areas.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Agriculture (Animal Husbandry)"
+      ]
+    },
+    {
+      "id": 113,
+      "title": "Mobile Phone Repair Technician",
+      "category": "technology",
+      "employment_total_south_asia": 2200000,
+      "median_annual_pay_usd_ppp": 6500,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 10.0,
+      "description": "Repairs smartphones, replaces screens, fixes software issues, and replaces components. Thriving informal sector occupation with small repair shops in every South Asian market and shopping area.",
+      "primary_country": "India",
+      "sources": [
+        "India Mobile Phone Industry Reports"
+      ]
+    },
+    {
+      "id": 114,
+      "title": "Solar Panel Installer / Renewable Energy Technician",
+      "category": "technology",
+      "employment_total_south_asia": 450000,
+      "median_annual_pay_usd_ppp": 11000,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 25.0,
+      "description": "Installs, maintains, and repairs solar photovoltaic systems and other renewable energy equipment. India's massive push for solar energy under National Solar Mission has created a booming new green occupation.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of New and Renewable Energy",
+        "IRENA"
+      ]
+    },
+    {
+      "id": 115,
+      "title": "Farm Equipment Mechanic",
+      "category": "agriculture",
+      "employment_total_south_asia": 1800000,
+      "median_annual_pay_usd_ppp": 6500,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Repairs and maintains tractors, tillers, harvesters, irrigation pumps, and other agricultural machinery. Growing importance as Indian agriculture gradually mechanizes and precision farming expands.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Agriculture"
+      ]
+    },
+    {
+      "id": 116,
+      "title": "Warehouse / Logistics Worker",
+      "category": "transport",
+      "employment_total_south_asia": 4500000,
+      "median_annual_pay_usd_ppp": 5800,
+      "education_required": "Secondary education",
+      "job_outlook_growth_pct": 12.0,
+      "description": "Manages inventory, picks and packs orders, and operates material handling equipment in warehouses. Rapidly growing with e-commerce boom and modernization of India's supply chain infrastructure.",
+      "primary_country": "India",
+      "sources": [
+        "India Logistics Industry Reports"
+      ]
+    },
+    {
+      "id": 117,
+      "title": "Bank Branch Manager",
+      "category": "finance",
+      "employment_total_south_asia": 220000,
+      "median_annual_pay_usd_ppp": 35000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Manages operations, staff, and customer relationships at bank branches. Oversees lending decisions, compliance, and business development. India's expanding banking network continues to create leadership roles.",
+      "primary_country": "India",
+      "sources": [
+        "Reserve Bank of India",
+        "Indian Banks Association"
+      ]
+    },
+    {
+      "id": 118,
+      "title": "Pharmaceutical Sales Representative",
+      "category": "healthcare",
+      "employment_total_south_asia": 850000,
+      "median_annual_pay_usd_ppp": 10500,
+      "education_required": "Bachelor's degree",
+      "job_outlook_growth_pct": 7.0,
+      "description": "Promotes and sells pharmaceutical products to doctors, hospitals, and pharmacies. India's large generic drug industry employs a vast sales force covering every corner of the country.",
+      "primary_country": "India",
+      "sources": [
+        "India Pharmaceutical Industry Reports"
+      ]
+    },
+    {
+      "id": 119,
+      "title": "Engineering Technician (Diploma Holder)",
+      "category": "manufacturing",
+      "employment_total_south_asia": 2200000,
+      "median_annual_pay_usd_ppp": 9500,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 6.0,
+      "description": "Supports engineers in design, testing, manufacturing, and maintenance operations. Polytechnic diploma holders form the technical backbone of India's manufacturing and infrastructure sectors.",
+      "primary_country": "India",
+      "sources": [
+        "India AICTE",
+        "NSDC"
+      ]
+    },
+    {
+      "id": 120,
+      "title": "ITI Tradesperson (Fitter, Turner, Tool & Die Maker)",
+      "category": "manufacturing",
+      "employment_total_south_asia": 3500000,
+      "median_annual_pay_usd_ppp": 7500,
+      "education_required": "Vocational training",
+      "job_outlook_growth_pct": 5.0,
+      "description": "Skilled worker trained at Industrial Training Institutes (ITIs) in trades like fitting, turning, and toolmaking. India's 15,000+ ITIs produce skilled workers essential to manufacturing and maintenance operations.",
+      "primary_country": "India",
+      "sources": [
+        "India Ministry of Skill Development and Entrepreneurship (MSDE)"
+      ]
+    }
+  ]
+}

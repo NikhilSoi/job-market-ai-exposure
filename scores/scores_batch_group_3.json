@@ -1,0 +1,527 @@
+[
+  {
+    "slug": "sa_16",
+    "exposure": 9,
+    "rationale": "Web development is almost entirely digital work done on computers. AI coding assistants (GitHub Copilot, ChatGPT) are already transforming frontend development by generating code, debugging, and automating repetitive UI tasks. The role requires creativity and architectural decisions, but a large portion of coding work can be automated."
+  },
+  {
+    "slug": "sa_17",
+    "exposure": 8,
+    "rationale": "Database administration involves significant digital work in configuring, monitoring, and optimizing databases. AI-driven database management tools (autonomous databases, automated tuning) are increasingly handling routine maintenance, monitoring, and optimization tasks. However, complex architecture design and emergency troubleshooting still require human expertise."
+  },
+  {
+    "slug": "sa_18",
+    "exposure": 7,
+    "rationale": "Cybersecurity involves analyzing threats, monitoring systems, and responding to incidents. AI can assist with threat detection, log analysis, and automating routine security scans. However, the adversarial nature of the field means AI cannot fully replace human ingenuity in anticipating novel attacks and responding to sophisticated breaches."
+  },
+  {
+    "slug": "sa_19",
+    "exposure": 7,
+    "rationale": "IT project management involves coordination, planning, stakeholder communication, and team management. AI tools can automate scheduling, risk assessment, progress tracking, and reporting. However, the role requires human judgment for conflict resolution, team dynamics, and complex stakeholder management that AI cannot replicate."
+  },
+  {
+    "slug": "sa_20",
+    "exposure": 9,
+    "rationale": "BPO and call center work is highly exposed to AI disruption. AI chatbots, voice assistants, and automated customer service systems are already replacing human agents for routine inquiries. The description explicitly notes 'automation pressure from AI chatbots.' Routine back-office tasks are also increasingly automated."
+  },
+  {
+    "slug": "sa_21",
+    "exposure": 9,
+    "rationale": "Medical transcription is among the most exposed occupations to AI. Speech recognition technology (the description notes it is 'declining due to speech recognition technology') has already automated much of this work. AI-powered medical scribes can now transcribe doctor-patient conversations in real-time with high accuracy."
+  },
+  {
+    "slug": "sa_22",
+    "exposure": 8,
+    "rationale": "KPO financial analyst roles involve research, data analysis, and report writing - all tasks where AI excels. AI can process vast datasets, generate insights, draft reports, and perform investment analysis faster than humans. However, some client-facing judgment and nuanced advisory work still requires human input."
+  },
+  {
+    "slug": "sa_23",
+    "exposure": 4,
+    "rationale": "Nursing requires extensive physical patient care, real-time clinical judgment, emotional support, and hands-on procedures. While AI can assist with documentation, scheduling, and diagnostic support, the core of nursing - direct patient interaction, physical care, and bedside judgment - remains deeply physical and interpersonal."
+  },
+  {
+    "slug": "sa_24",
+    "exposure": 5,
+    "rationale": "General practice medicine involves patient diagnosis, treatment planning, and physical examinations. AI is rapidly improving in diagnostic imaging and clinical decision support, but the physical examination, patient relationship, and complex clinical judgment require human presence. The role is a mix of knowledge work and essential physical interaction."
+  },
+  {
+    "slug": "sa_25",
+    "exposure": 2,
+    "rationale": "Community health work involves face-to-face interaction in rural communities, building trust, providing basic health education, and connecting people to services. This is fundamentally interpersonal and physical work in the community. AI has minimal relevance to the core activities of this role."
+  },
+  {
+    "slug": "sa_26",
+    "exposure": 4,
+    "rationale": "Pharmacy work involves dispensing medications, patient counseling, and medication management. While AI can assist with drug interaction checking, inventory management, and some administrative tasks, the role requires physical handling of medications and direct patient counseling that demands human trust and presence."
+  },
+  {
+    "slug": "sa_27",
+    "exposure": 3,
+    "rationale": "Traditional medicine practice involves personalized patient consultations, physical examinations, and individualized treatment preparation. This is deeply interpersonal and physical work rooted in cultural traditions. AI has very limited ability to replicate the holistic, hands-on diagnostic and therapeutic approaches of traditional medicine."
+  },
+  {
+    "slug": "sa_28",
+    "exposure": 5,
+    "rationale": "Laboratory technicians conduct diagnostic tests on biological samples. AI-powered diagnostic tools and automated lab equipment can handle an increasing share of routine testing. However, sample handling, complex test interpretation, quality control, and the physical lab work remain significant barriers to full automation."
+  },
+  {
+    "slug": "sa_29",
+    "exposure": 2,
+    "rationale": "ASHA workers are community-level health volunteers who work directly in villages, bridging communities and the health system. This is entirely physical, community-based work requiring trust, local knowledge, and face-to-face interaction. AI has virtually no relevance to this role."
+  },
+  {
+    "slug": "sa_30",
+    "exposure": 5,
+    "rationale": "Primary school teaching involves classroom management, lesson delivery, and student engagement. AI can assist with lesson planning, grading, and personalized learning tools. However, classroom management, emotional support, social development, and the physical presence required to manage young children remain deeply human tasks."
+  },
+  {
+    "slug": "sa_31",
+    "exposure": 5,
+    "rationale": "Secondary school teaching involves subject instruction, student assessment, and mentoring. AI can support with content delivery, automated grading, and adaptive learning platforms. However, the interpersonal aspects of teaching, discipline, motivation, and hands-on practical instruction remain core human activities."
+  },
+  {
+    "slug": "sa_32",
+    "exposure": 6,
+    "rationale": "University professorship involves lectures, research, and academic administration. AI can assist with research (literature review, data analysis, writing), content creation, and administrative tasks. However, mentorship, guiding research students, peer collaboration, and institutional leadership remain deeply human activities."
+  },
+  {
+    "slug": "sa_33",
+    "exposure": 7,
+    "rationale": "Private tutoring and coaching involves instruction, test preparation guidance, and student mentoring. AI tutoring platforms are rapidly improving and can deliver personalized instruction at scale. However, motivation, discipline enforcement, and addressing individual learning blockages still require human interaction."
+  },
+  {
+    "slug": "sa_34",
+    "exposure": 4,
+    "rationale": "Early childhood education involves caring for and teaching young children. AI-powered educational tools can assist with structured learning activities. However, the core of this role - physical caregiving, emotional nurturing, managing young children's behavior, and ensuring safety - is fundamentally physical and interpersonal."
+  },
+  {
+    "slug": "sa_35",
+    "exposure": 3,
+    "rationale": "Factory assembly line work involves repetitive physical tasks in manufacturing. While industrial robots and automation are displacing some assembly work, the deployment in South Asia is slowed by labor cost advantages and flexible human dexterity. AI affects planning and quality monitoring more than the physical work itself."
+  },
+  {
+    "slug": "sa_36",
+    "exposure": 4,
+    "rationale": "Machining and CNC operation involves skilled physical work operating precision equipment. AI and robotics are advancing in manufacturing automation, but skilled machinist work involving setup, troubleshooting, and complex part programming still requires human expertise and physical presence."
+  },
+  {
+    "slug": "sa_37",
+    "exposure": 3,
+    "rationale": "Welding and metal fabrication is highly physical skilled trade work requiring manual dexterity, spatial judgment, and adaptation to varying conditions. While robotic welding exists in high-volume settings, much of South Asian welding work is in small-scale and on-site contexts where robots are impractical."
+  },
+  {
+    "slug": "sa_38",
+    "exposure": 3,
+    "rationale": "Electrical work involves installing, maintaining, and repairing physical electrical systems. This requires hands-on work, troubleshooting in physical environments, and safety judgment. AI may help with diagnostic tools and planning, but the core work is inherently physical and cannot be automated in the foreseeable future."
+  },
+  {
+    "slug": "sa_39",
+    "exposure": 3,
+    "rationale": "Auto mechanics involves diagnosing and repairing vehicles through physical inspection and hands-on work. While AI-powered diagnostic tools can assist with error code reading, the actual repair work - disassembling, fixing, and reassembling physical components - requires manual skill and physical presence."
+  },
+  {
+    "slug": "sa_40",
+    "exposure": 3,
+    "rationale": "Food processing involves physical handling, sorting, packaging, and operating processing equipment. Some automation exists in large facilities, but much of the work in South Asia is in smaller-scale operations where labor remains more cost-effective than automation. The work is fundamentally physical."
+  },
+  {
+    "slug": "sa_41",
+    "exposure": 4,
+    "rationale": "Electronics assembly and mobile phone repair involves fine manual work, soldering, and component replacement. While some assembly is automated, repair work requires diagnostic skill and physical dexterity. AI diagnostic tools can assist with troubleshooting, but the repair itself is manual."
+  },
+  {
+    "slug": "sa_42",
+    "exposure": 4,
+    "rationale": "Chemical plant operation involves monitoring and controlling industrial processes. AI and automation systems can increasingly handle process monitoring and control. However, safety oversight, emergency response, equipment maintenance, and physical plant inspections still require human operators on-site."
+  },
+  {
+    "slug": "sa_43",
+    "exposure": 1,
+    "rationale": "General construction labor involves carrying materials, digging, mixing concrete, and assisting skilled tradespeople. This is entirely physical, unskilled manual work performed outdoors in variable conditions. AI has virtually no applicability to the core tasks of this role."
+  },
+  {
+    "slug": "sa_44",
+    "exposure": 2,
+    "rationale": "Masonry and bricklaying is a skilled physical trade requiring manual dexterity, spatial awareness, and physical stamina. While bricklaying robots exist experimentally, they are not practical for South Asian construction sites with variable conditions. The work is fundamentally physical and hands-on."
+  },
+  {
+    "slug": "sa_45",
+    "exposure": 2,
+    "rationale": "Carpentry involves cutting, shaping, and installing wood components. This is a skilled manual trade requiring precision measurement, tool handling, and physical craftsmanship. AI has no relevance to the physical work, though it may assist with design planning."
+  },
+  {
+    "slug": "sa_46",
+    "exposure": 4,
+    "rationale": "Construction supervision involves coordinating workers, monitoring progress, ensuring safety compliance, and quality control. AI can assist with scheduling tools, drone-based site monitoring, and documentation. However, managing workers on-site, resolving conflicts, and making real-time decisions requires physical presence."
+  },
+  {
+    "slug": "sa_47",
+    "exposure": 2,
+    "rationale": "Plumbing involves installing and repairing pipes, fixtures, and water systems. This requires physical work in confined spaces, problem-solving in unique building conditions, and hands-on repairs. AI has minimal relevance to this trade."
+  },
+  {
+    "slug": "sa_48",
+    "exposure": 2,
+    "rationale": "Painting and wall finishing involves physical surface preparation and application of paint or finishes. This is manual labor requiring physical dexterity, color matching, and adaptation to varying surfaces and conditions. AI has negligible relevance."
+  },
+  {
+    "slug": "sa_49",
+    "exposure": 1,
+    "rationale": "Steel fixing and reinforcement work involves placing and tying steel bars for concrete structures. This is heavy physical labor performed at construction sites, often at heights. AI has no applicability to this work."
+  },
+  {
+    "slug": "sa_50",
+    "exposure": 2,
+    "rationale": "Scaffolding involves erecting and dismantling temporary structures to support construction work. This is physical labor requiring safety awareness and manual skill. AI has no relevance to this role."
+  },
+  {
+    "slug": "sa_51",
+    "exposure": 4,
+    "rationale": "Small shopkeeping involves customer service, inventory management, and sales. AI can assist with digital payment systems, inventory tracking, and customer analytics. However, the core of the job - personal customer relationships, physical stocking, and neighborhood trust - remains physical and interpersonal."
+  },
+  {
+    "slug": "sa_52",
+    "exposure": 4,
+    "rationale": "Retail sales involves assisting customers, handling products, and processing transactions. AI-powered checkout, inventory systems, and customer analytics can assist. However, physical product handling, in-person customer service, and store maintenance remain central to the role."
+  },
+  {
+    "slug": "sa_53",
+    "exposure": 2,
+    "rationale": "Street vending involves selling goods from mobile setups or temporary locations. This is informal physical work requiring mobility, negotiation skills, and adaptation to changing conditions. AI has virtually no relevance to this livelihood."
+  },
+  {
+    "slug": "sa_54",
+    "exposure": 3,
+    "rationale": "E-commerce delivery involves physically transporting packages to customers. While AI optimizes routing and delivery scheduling, the core task - physically carrying and handing over packages - requires human presence. Some aspects (route optimization, customer communication) are AI-assisted."
+  },
+  {
+    "slug": "sa_55",
+    "exposure": 4,
+    "rationale": "Wholesale trading involves buying and selling goods in bulk, managing relationships, and negotiating deals. AI can assist with market analysis, pricing optimization, and inventory management. However, the core activity - building trading relationships and negotiating - remains interpersonal."
+  },
+  {
+    "slug": "sa_56",
+    "exposure": 3,
+    "rationale": "Auto and three-wheeler driving involves physically operating vehicles and navigating traffic. While autonomous vehicle technology is advancing, it is far from practical in South Asian traffic conditions. Navigation apps use AI, but the core driving task remains entirely human."
+  },
+  {
+    "slug": "sa_57",
+    "exposure": 3,
+    "rationale": "Truck driving involves long-haul transportation of goods. Autonomous truck technology is being developed but faces significant regulatory and technical barriers in South Asia. Route optimization and logistics planning use AI, but the driving itself remains human."
+  },
+  {
+    "slug": "sa_58",
+    "exposure": 1,
+    "rationale": "Manual rickshaw pulling is purely physical labor - transporting passengers by pulling a cart or pedaling a cycle rickshaw. This is among the most physically demanding and low-tech occupations. AI has absolutely zero relevance to this work."
+  },
+  {
+    "slug": "sa_59",
+    "exposure": 3,
+    "rationale": "Bus driving involves operating public transport vehicles in varying traffic conditions. While route planning and scheduling use AI, the actual driving requires constant human attention and decision-making in unpredictable traffic environments typical of South Asian cities."
+  },
+  {
+    "slug": "sa_60",
+    "exposure": 4,
+    "rationale": "Ride-sharing driving involves operating a vehicle for passenger transport. AI handles the matching, routing, and payment processing. However, the actual driving and passenger interaction remain human tasks. Autonomous vehicles are not yet viable in South Asian conditions."
+  },
+  {
+    "slug": "sa_61",
+    "exposure": 3,
+    "rationale": "Courier and postal delivery involves sorting and physically delivering mail and packages. AI helps with sorting automation and route optimization. However, the final-mile delivery requires human couriers to navigate addresses and hand over packages."
+  },
+  {
+    "slug": "sa_62",
+    "exposure": 7,
+    "rationale": "Bank clerical work involves transaction processing, account maintenance, and customer service at bank branches. Much of this work is routine data processing and documentation that AI and banking software can automate. Digital banking and AI chatbots are already reducing the need for clerical staff."
+  },
+  {
+    "slug": "sa_63",
+    "exposure": 4,
+    "rationale": "Microfinance field work involves visiting clients, assessing creditworthiness, collecting repayments, and building relationships in communities. AI can assist with credit scoring and portfolio management. However, the core work - door-to-door client engagement in rural areas - is physical and interpersonal."
+  },
+  {
+    "slug": "sa_64",
+    "exposure": 6,
+    "rationale": "Insurance sales involves selling policies, assessing client needs, and building customer relationships. AI can automate lead generation, policy comparisons, and customer segmentation. However, the persuasive selling and trust-building aspects of insurance sales still require human interaction."
+  },
+  {
+    "slug": "sa_65",
+    "exposure": 7,
+    "rationale": "Accounting and bookkeeping involves recording transactions, preparing financial statements, and tax compliance. AI-powered accounting software can automate data entry, reconciliation, and report generation. The more routine the bookkeeping, the higher the automation risk."
+  },
+  {
+    "slug": "sa_66",
+    "exposure": 3,
+    "rationale": "Informal moneylending and chit fund operations are based on personal trust, community relationships, and cash transactions. This is deeply interpersonal and informal financial activity conducted outside digital systems. AI has minimal relevance to this informal economy activity."
+  },
+  {
+    "slug": "sa_67",
+    "exposure": 5,
+    "rationale": "Civil service involves policy implementation, administrative processing, and public service delivery. AI can automate document processing, routine approvals, and information management. However, government bureaucracy in South Asia involves significant interpersonal coordination, political navigation, and on-ground implementation that resists automation."
+  },
+  {
+    "slug": "sa_68",
+    "exposure": 3,
+    "rationale": "Police and security work involves patrolling, maintaining order, investigating crimes, and responding to emergencies. AI can assist with surveillance, record-keeping, and facial recognition. However, the core work - physical presence, threat response, community interaction, and judgment under pressure - requires humans."
+  },
+  {
+    "slug": "sa_69",
+    "exposure": 5,
+    "rationale": "Postal work involves sorting and delivering mail. Automated sorting systems using AI are increasingly handling mail processing. However, last-mile delivery and customer service at post offices still require human workers. The balance is shifting toward automation in larger facilities."
+  },
+  {
+    "slug": "sa_70",
+    "exposure": 3,
+    "rationale": "Municipal and panchayat work involves local governance, public works oversight, and community engagement at the grassroots level. This requires physical presence in communities, handling complaints, and coordinating local services. AI can assist with documentation but the core work is physical and interpersonal."
+  },
+  {
+    "slug": "sa_71",
+    "exposure": 2,
+    "rationale": "Armed forces personnel perform physically demanding duties including combat training, equipment operation, and defense operations. This is entirely physical work requiring discipline, teamwork, and real-time judgment in unpredictable environments. AI can assist with surveillance and logistics but cannot replace soldiers."
+  },
+  {
+    "slug": "sa_72",
+    "exposure": 2,
+    "rationale": "Domestic help involves cleaning, cooking, laundry, and other household chores. This is entirely physical, in-person work requiring manual labor inside private homes. AI-powered home robots are nascent and expensive; this work will remain human-performed for the foreseeable future."
+  },
+  {
+    "slug": "sa_73",
+    "exposure": 3,
+    "rationale": "Private cooking involves preparing meals in homes. While AI recipe generators and smart kitchen appliances exist, the actual food preparation - chopping, cooking, plating, and adapting to family preferences - is physical work requiring taste, judgment, and personalization that AI cannot replicate."
+  },
+  {
+    "slug": "sa_74",
+    "exposure": 2,
+    "rationale": "Child caregiving and nannying involves supervising children, ensuring their safety, and providing nurturing care. This is deeply physical and emotional work requiring constant attention, empathy, and physical interaction. AI has no capacity to replace human childcare."
+  },
+  {
+    "slug": "sa_75",
+    "exposure": 3,
+    "rationale": "Elderly caregiving involves assisting older adults with daily activities, medication, and companionship. This is physically demanding, emotionally sensitive work requiring human compassion and physical assistance. AI monitoring tools can help but cannot replace hands-on care."
+  },
+  {
+    "slug": "sa_76",
+    "exposure": 3,
+    "rationale": "Street food vending involves preparing and selling food from outdoor setups. This requires cooking skills, customer interaction, hygiene management, and adaptation to weather and location conditions. AI has no relevance to this informal, physical livelihood."
+  },
+  {
+    "slug": "sa_77",
+    "exposure": 4,
+    "rationale": "Restaurant cooking involves food preparation, menu execution, and kitchen management. AI recipe tools and kitchen automation can assist, but the actual cooking - tasting, adjusting, plating, and managing a busy kitchen - requires physical skill, sensory judgment, and human coordination."
+  },
+  {
+    "slug": "sa_78",
+    "exposure": 3,
+    "rationale": "Restaurant serving involves taking orders, delivering food, and providing customer service. Some aspects like order taking can be digitized, but the physical work of carrying dishes, table service, and personalized customer interaction remains core to the role."
+  },
+  {
+    "slug": "sa_79",
+    "exposure": 3,
+    "rationale": "Catering and event food service involves large-scale food preparation, setup, and service at events. This requires physical coordination of large teams, on-site cooking, and adaptation to varying venue conditions. AI has minimal relevance to this physical, event-based work."
+  },
+  {
+    "slug": "sa_80",
+    "exposure": 3,
+    "rationale": "Pottery and ceramics involves shaping clay, operating kilns, and creating handmade objects. This is traditional craft work requiring manual skill, artistic judgment, and sensory feedback. AI has no relevance to the physical craft process."
+  },
+  {
+    "slug": "sa_81",
+    "exposure": 3,
+    "rationale": "Jewelry making and goldsmithing involves fine metalwork, stone setting, and intricate craftsmanship. This requires exceptional manual dexterity, artistic vision, and years of training. AI design tools might assist with design, but the physical creation is entirely hands-on."
+  },
+  {
+    "slug": "sa_82",
+    "exposure": 3,
+    "rationale": "Carpet weaving is traditional manual craft work done on looms. It requires pattern following, color matching, and skilled handwork. AI has no ability to replicate the physical weaving process, though it may help with pattern design."
+  },
+  {
+    "slug": "sa_83",
+    "exposure": 3,
+    "rationale": "Leather working and cobbling involves cutting, stitching, and repairing leather goods. This is hands-on craft work requiring manual skill, material knowledge, and adaptation to individual customer needs. AI has no relevance to the physical work."
+  },
+  {
+    "slug": "sa_84",
+    "exposure": 3,
+    "rationale": "Brass and metal handicraft involves shaping, engraving, and finishing metal objects by hand. This is traditional artisan work requiring manual skill and artistic judgment. AI may help with designs but cannot replicate the physical craftsmanship."
+  },
+  {
+    "slug": "sa_85",
+    "exposure": 2,
+    "rationale": "Coal mining involves extracting coal from underground or open-cast mines. This is dangerous, physically demanding work in hazardous environments. While some automation exists in large mines globally, South Asian mining remains heavily reliant on human labor in difficult conditions."
+  },
+  {
+    "slug": "sa_86",
+    "exposure": 1,
+    "rationale": "Stone quarry work involves breaking, cutting, and hauling stone. This is among the most physically demanding and dangerous manual labor, often done with minimal mechanization. AI has zero relevance to this work."
+  },
+  {
+    "slug": "sa_87",
+    "exposure": 2,
+    "rationale": "Brick kiln work involves molding, drying, and firing bricks. This is seasonal, physically exhausting manual labor in hot, dusty conditions. Some mechanization exists but much of the work remains manual. AI has no relevance."
+  },
+  {
+    "slug": "sa_88",
+    "exposure": 1,
+    "rationale": "Gulf migrant construction work involves heavy physical labor on construction sites in Gulf countries. This is manual work - carrying materials, concrete work, and assisting skilled trades - performed in hot outdoor conditions. AI has no applicability."
+  },
+  {
+    "slug": "sa_89",
+    "exposure": 2,
+    "rationale": "Overseas domestic work involves household cleaning, cooking, and caregiving in Gulf/Middle Eastern homes. This is entirely physical, in-person service work requiring manual labor and human interaction in private homes. AI has no relevance."
+  },
+  {
+    "slug": "sa_90",
+    "exposure": 3,
+    "rationale": "Overseas security guard work involves monitoring premises, access control, and physical security presence. AI surveillance systems can assist, but the core role - being a physical deterrent, responding to incidents, and interacting with people - requires human presence."
+  },
+  {
+    "slug": "sa_91",
+    "exposure": 3,
+    "rationale": "Overseas manufacturing work in Malaysia/East Asia involves factory assembly and production tasks. This is physical work on production lines. While automation is increasing in some East Asian factories, much work remains manual. AI affects scheduling and quality control more than the physical tasks."
+  },
+  {
+    "slug": "sa_92",
+    "exposure": 3,
+    "rationale": "Overseas taxi/delivery driving in Gulf countries involves operating vehicles for transport services. Navigation and ride-hailing apps use AI, but the core driving task remains human. Autonomous vehicles are not yet viable in these environments."
+  },
+  {
+    "slug": "sa_93",
+    "exposure": 6,
+    "rationale": "Legal practice involves research, document drafting, case preparation, and court representation. AI legal research tools and document automation are rapidly advancing. However, courtroom advocacy, client counseling, negotiation, and navigating the Indian legal system's complexities still require human lawyers."
+  },
+  {
+    "slug": "sa_94",
+    "exposure": 8,
+    "rationale": "Management consulting and business analysis involves research, data analysis, report writing, and strategic recommendations. This is almost entirely knowledge work done on computers. AI can generate insights, draft reports, build financial models, and analyze data - all core consulting tasks."
+  },
+  {
+    "slug": "sa_95",
+    "exposure": 6,
+    "rationale": "Marketing and sales management involves strategy, campaign planning, market analysis, and team leadership. AI can automate campaign optimization, customer segmentation, content generation, and analytics. However, building client relationships, strategic judgment, and creative direction remain human tasks."
+  },
+  {
+    "slug": "sa_96",
+    "exposure": 7,
+    "rationale": "HR management involves recruitment, employee relations, policy management, and talent development. AI can automate resume screening, scheduling, payroll processing, and generate policy documents. However, handling employee grievances, culture building, and complex interpersonal situations requires human judgment."
+  },
+  {
+    "slug": "sa_97",
+    "exposure": 6,
+    "rationale": "Real estate brokerage involves property listings, client matching, negotiations, and transaction facilitation. AI can automate listings, valuations, and lead generation. However, the trust-building, negotiation, and physical property viewing aspects still require human agents."
+  },
+  {
+    "slug": "sa_98",
+    "exposure": 7,
+    "rationale": "Photography and videography involves shooting and post-production editing. AI can increasingly handle editing, color correction, and even generate images. However, the actual shooting - composition, lighting, directing subjects - requires physical presence and artistic judgment."
+  },
+  {
+    "slug": "sa_99",
+    "exposure": 8,
+    "rationale": "Journalism involves research, interviewing, writing, and content production. AI can generate news articles, summarize events, and assist with research. However, investigative journalism, on-the-ground reporting, building source relationships, and editorial judgment remain core human activities."
+  },
+  {
+    "slug": "sa_100",
+    "exposure": 9,
+    "rationale": "Graphic design is almost entirely digital work done on computers. AI image generation (Midjourney, DALL-E) and design tools are transforming the field. While top-tier creative direction and brand strategy remain human, much of the production work is being automated by AI."
+  },
+  {
+    "slug": "sa_101",
+    "exposure": 8,
+    "rationale": "Social media management and content creation involves writing, visual creation, scheduling, and analytics. AI can generate content, write captions, create images, analyze engagement data, and automate posting. However, community building and authentic brand voice still benefit from human touch."
+  },
+  {
+    "slug": "sa_102",
+    "exposure": 3,
+    "rationale": "Hairdressing and barbering involves cutting, styling, and treating hair. This is physical, in-person service work requiring manual skill, aesthetic judgment, and personal interaction. AI has no relevance to the physical act of hair cutting and styling."
+  },
+  {
+    "slug": "sa_103",
+    "exposure": 3,
+    "rationale": "Private security guarding involves physical presence, monitoring premises, access control, and incident response. AI surveillance and monitoring systems can assist, but the deterrent effect and physical response capability of a human guard remain essential."
+  },
+  {
+    "slug": "sa_104",
+    "exposure": 3,
+    "rationale": "Private driving and chauffeuring involves operating a vehicle for an employer. While navigation apps use AI, the core task of safely driving and providing service as a personal driver requires human presence and judgment. Autonomous vehicles are not yet viable in South Asian conditions."
+  },
+  {
+    "slug": "sa_105",
+    "exposure": 3,
+    "rationale": "Pest control and sanitation work involves physically applying treatments, cleaning, and managing hygiene. This requires working in various physical environments and handling chemicals. AI may help with planning but the work itself is entirely physical."
+  },
+  {
+    "slug": "sa_106",
+    "exposure": 3,
+    "rationale": "Furniture making involves measuring, cutting, joining, and finishing wood to create furniture. This is skilled craft work requiring manual dexterity, tool handling, and physical strength. AI has no relevance to the physical furniture construction process."
+  },
+  {
+    "slug": "sa_107",
+    "exposure": 6,
+    "rationale": "Mechanical engineering involves design, analysis, and project management. AI can assist with CAD design, simulation, calculations, and report writing. However, site visits, physical testing, prototype building, and cross-functional coordination require physical presence and human judgment."
+  },
+  {
+    "slug": "sa_108",
+    "exposure": 5,
+    "rationale": "Civil engineering involves planning, designing, and overseeing construction projects. AI can help with design software, structural analysis, and project planning. However, site inspections, construction supervision, and stakeholder management require physical presence and on-site judgment."
+  },
+  {
+    "slug": "sa_109",
+    "exposure": 6,
+    "rationale": "Electrical engineering involves design, analysis, and overseeing electrical systems. AI can assist with circuit design, simulation, and analysis. However, testing, troubleshooting, site supervision, and safety oversight require physical presence and human expertise."
+  },
+  {
+    "slug": "sa_110",
+    "exposure": 5,
+    "rationale": "Dentistry involves diagnosing and treating dental conditions through physical procedures. AI can assist with diagnostic imaging, treatment planning, and patient records. However, the actual dental procedures - drilling, extracting, performing surgery - require physical manipulation in a patient's mouth."
+  },
+  {
+    "slug": "sa_111",
+    "exposure": 4,
+    "rationale": "Physiotherapy involves hands-on treatment, exercise guidance, and rehabilitation. AI-powered assessment tools and exercise apps can assist. However, the core of physiotherapy - manual manipulation, guiding exercises, and monitoring patient progress - is physical and interpersonal."
+  },
+  {
+    "slug": "sa_112",
+    "exposure": 4,
+    "rationale": "Veterinary work involves diagnosing and treating animals through physical examination and procedures. AI can assist with diagnostic tools. However, handling animals, performing physical examinations, and surgical procedures require physical presence and animal handling skills."
+  },
+  {
+    "slug": "sa_113",
+    "exposure": 5,
+    "rationale": "Mobile phone repair involves diagnosing and fixing electronic devices. AI diagnostic tools can assist with troubleshooting, but the actual repair work - disassembling devices, soldering, replacing components - requires fine manual dexterity and physical skill."
+  },
+  {
+    "slug": "sa_114",
+    "exposure": 4,
+    "rationale": "Solar panel installation involves physically mounting panels, wiring systems, and ensuring safety compliance. AI can assist with system design and energy optimization calculations. However, the installation work itself is physical and requires working at heights with electrical systems."
+  },
+  {
+    "slug": "sa_115",
+    "exposure": 3,
+    "rationale": "Farm equipment repair involves diagnosing and fixing agricultural machinery. This requires mechanical knowledge and hands-on repair work in farm environments. AI diagnostic tools may assist, but the physical repair work remains manual."
+  },
+  {
+    "slug": "sa_116",
+    "exposure": 4,
+    "rationale": "Warehouse and logistics work involves physically handling goods, picking, packing, and moving inventory. AI and robotics are increasingly automating warehouse operations. However, in South Asia, much warehouse work remains manual due to cost considerations and the need for flexibility."
+  },
+  {
+    "slug": "sa_117",
+    "exposure": 6,
+    "rationale": "Bank branch management involves overseeing operations, managing staff, and serving customers. AI can automate routine banking processes and customer service. However, managing staff, handling complex customer issues, and business development require human leadership and judgment."
+  },
+  {
+    "slug": "sa_118",
+    "exposure": 6,
+    "rationale": "Pharmaceutical sales involves promoting medicines to doctors, building relationships, and meeting sales targets. AI can assist with customer analytics, scheduling, and content generation. However, the core activity - face-to-face persuasion and relationship-building with physicians - remains interpersonal."
+  },
+  {
+    "slug": "sa_119",
+    "exposure": 5,
+    "rationale": "Engineering technician work involves assisting engineers with design, testing, and maintenance. AI can help with technical calculations and documentation. However, hands-on equipment operation, testing, and troubleshooting in industrial environments remain physical and practical tasks."
+  },
+  {
+    "slug": "sa_120",
+    "exposure": 4,
+    "rationale": "ITI trades work (fitter, turner, tool and die maker) involves skilled manual labor in manufacturing. These trades require hands-on machine operation, precision measurement, and physical craftsmanship. AI can assist with CNC programming and quality monitoring, but the core work remains manual."
+  }
+]

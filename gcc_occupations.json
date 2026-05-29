@@ -1,0 +1,2086 @@
+{
+  "metadata": {
+    "title": "GCC Labor Market Occupations Dataset",
+    "description": "Comprehensive occupation data for Gulf Cooperation Council (GCC) countries: Saudi Arabia, UAE, Qatar, Kuwait, Oman, and Bahrain. Covers major occupations with employment estimates, salary data, education requirements, and job outlook.",
+    "version": "1.0",
+    "last_updated": "2025-01-15",
+    "total_occupations": 125,
+    "countries_covered": [
+      "Saudi Arabia",
+      "United Arab Emirates",
+      "Qatar",
+      "Kuwait",
+      "Oman",
+      "Bahrain"
+    ],
+    "currency_note": "Median pay converted to USD equivalent using approximate exchange rates (SAR 3.75, AED 3.67, QAR 3.64, KWD 0.307, OMR 0.385, BHD 0.376 per USD).",
+    "employment_note": "Employment figures represent estimated total across all GCC countries for the occupation. Many occupations have high expatriate workforce composition.",
+    "gcc_labor_market_context": {
+      "total_gcc_workforce_millions": 30.5,
+      "gcc_gdp_growth_2024_percent": 3.7,
+      "unemployment_rate_gcc_percent": 2.5,
+      "expatriate_workforce_percent": 48,
+      "key_characteristics": [
+        "High expatriate workforce (UAE 88%, Qatar 88%, Kuwait 66%, Bahrain ~50%, Oman ~50%, Saudi Arabia ~33%)",
+        "Nationalization programs: Saudization (Saudi), Emiratization (UAE), Qatarization (Qatar), Omanization (Oman), Kuwaitization (Kuwait)",
+        "Oil and gas sector dominates government revenue but economies diversifying",
+        "Mega construction projects: NEOM, Qiddiya, Red Sea Project, Expo City, Lusail",
+        "Growing tech sector with AI, cloud, and fintech focus",
+        "Vision 2030 (Saudi), We the UAE 2031, Qatar National Vision 2030 driving transformation",
+        "Healthcare sector heavily reliant on expatriate professionals",
+        "Domestic workers form one of the largest occupation categories",
+        "Construction is the largest employment sector due to giga-projects",
+        "Gender disparity in labor force participation remains significant"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "name": "ILO Arab States Employment and Social Outlook 2024",
+      "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@arabstates/@ro-beirut/documents/publication/wcms_912980.pdf",
+      "description": "Regional employment trends, GDP growth, and labor force participation data"
+    },
+    {
+      "name": "UAE Federal Competitiveness and Statistics Centre (FCSC) Labour Force Survey 2024",
+      "url": "https://fcsc.gov.ae",
+      "description": "UAE labor force data: 9.4M labor force, 1.9% unemployment, sector breakdowns"
+    },
+    {
+      "name": "Saudi General Authority for Statistics (GASTAT) Labour Market Statistics Q4 2024",
+      "url": "https://www.stats.gov.sa/en/814",
+      "description": "Saudi employment data by occupation and sector, GOSI registration data"
+    },
+    {
+      "name": "Qatar National Planning Council Labour Force Survey 2024",
+      "url": "https://www.npc.qa",
+      "description": "Qatar labor market statistics and employment data"
+    },
+    {
+      "name": "Bahrain Labour Market Regulatory Authority (LMRA) Q2 2024",
+      "url": "https://www.lmra.gov.bh",
+      "description": "Bahrain foreign worker permits and labor market indicators"
+    },
+    {
+      "name": "World Bank Saudi Healthcare Workforce Assessment",
+      "url": "https://documents1.worldbank.org/curated/en/830511632373746956/pdf/",
+      "description": "Detailed analysis of Saudi healthcare workforce: 300,000 workers, 2/3 foreign"
+    },
+    {
+      "name": "GCC-Stat Center",
+      "url": "https://gccstat.org",
+      "description": "Aggregate GCC statistics from all member states"
+    },
+    {
+      "name": "Hays GCC Salary Guide 2024",
+      "url": "https://www.hays.ae/salary-guide",
+      "description": "Annual salary data for GCC countries across sectors"
+    },
+    {
+      "name": "Michael Page Middle East Salary Guide",
+      "url": "https://www.michaelpage.ae/advice/salary-guide",
+      "description": "Professional salary benchmarking for the Middle East"
+    },
+    {
+      "name": "Expert Market Research GCC Labor Market Report 2025-2035",
+      "url": "https://www.expertmarketresearch.com/reports/gcc-labour-market",
+      "description": "GCC labor market size ($110.67B in 2025) and growth projections"
+    }
+  ],
+  "occupations": [
+    {
+      "id": "OIL-001",
+      "title": "Petroleum Engineer",
+      "category": "oil-and-gas",
+      "employment_gcc": 45000,
+      "median_pay_usd": 145000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.5,
+      "description": "Design and develop methods for extracting oil and gas from deposits below the Earth's surface. In the GCC, they work on some of the world's largest oil fields including Ghawar, Safaniya, and the North Field. They also increasingly focus on enhanced oil recovery (EOR) and carbon capture technologies.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "ILO 2024",
+        "Hays GCC Salary Guide 2024",
+        "Saudi Aramco Careers"
+      ],
+      "gcc_context": "Highly sought after by Aramco, ADNOC, QatarEnergy, and Kuwait Oil Company. Saudi Aramco alone employs 70,000+ people."
+    },
+    {
+      "id": "OIL-002",
+      "title": "Drilling Engineer",
+      "category": "oil-and-gas",
+      "employment_gcc": 22000,
+      "median_pay_usd": 135000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 6.0,
+      "description": "Plan and execute drilling operations to extract oil and natural gas safely and efficiently. They oversee well design, drilling programs, and work closely with rig crews across offshore and onshore fields in the Arabian Gulf.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Hays GCC 2024",
+        "Korn Ferry Energy Report 2024"
+      ],
+      "gcc_context": "Critical role for North Field Expansion in Qatar and Saudi offshore projects. 10-15 years experience commands $150k-$220k base."
+    },
+    {
+      "id": "OIL-003",
+      "title": "Oil & Gas Field Operator",
+      "category": "oil-and-gas",
+      "employment_gcc": 85000,
+      "median_pay_usd": 48000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 4.2,
+      "description": "Operate and monitor equipment used in oil and gas extraction and processing. Control pumping systems, valves, and separators at production facilities across the GCC's vast oil fields and offshore platforms.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "ILO Arab States 2024"
+      ],
+      "gcc_context": "Large workforce at Saudi Aramco, ADNOC, and QatarEnergy facilities. Significant Saudization/Qatarization targets for these roles."
+    },
+    {
+      "id": "OIL-004",
+      "title": "Refinery Process Operator",
+      "category": "oil-and-gas",
+      "employment_gcc": 35000,
+      "median_pay_usd": 52000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 3.5,
+      "description": "Operate and control petroleum refining or natural gas processing units. Monitor equipment, adjust controls, and ensure safe processing of crude oil into fuels and petrochemical products at facilities like SATORP, YASREF, and Ruwais refinery.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "SABIC Careers",
+        "ADNOC 2024"
+      ],
+      "gcc_context": "Saudi Arabia has some of world's largest refineries. SABIC is one of largest petrochemical employers with 30,000+ employees."
+    },
+    {
+      "id": "OIL-005",
+      "title": "Reservoir Engineer",
+      "category": "oil-and-gas",
+      "employment_gcc": 12000,
+      "median_pay_usd": 165000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 7.0,
+      "description": "Analyze underground reservoirs to estimate oil and gas reserves and optimize recovery methods. Use specialized software to model reservoir behavior and maximize extraction efficiency from carbonate and sandstone formations.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Korn Ferry 2024",
+        "Hays Energy Report"
+      ],
+      "gcc_context": "Premium roles at Aramco, QatarEnergy, ADNOC. EOR specialists command 15-20% salary premium. VP level reaches $500k-$800k total."
+    },
+    {
+      "id": "OIL-006",
+      "title": "Petrochemical Engineer",
+      "category": "oil-and-gas",
+      "employment_gcc": 18000,
+      "median_pay_usd": 98000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 5.5,
+      "description": "Design and oversee processes for converting petroleum and natural gas into chemical products including plastics, fertilizers, and synthetic materials. Work at major GCC petrochemical complexes like Jubail Industrial City and Ruwais.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "SABIC Annual Report",
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Saudi Arabia is world's 2nd largest petrochemicals producer. SABIC employs 30,000+. Jubail and Yanbu industrial cities are major hubs."
+    },
+    {
+      "id": "OIL-007",
+      "title": "Health, Safety & Environment (HSE) Officer",
+      "category": "oil-and-gas",
+      "employment_gcc": 28000,
+      "median_pay_usd": 62000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 7.5,
+      "description": "Develop and implement safety programs to prevent accidents and ensure compliance with environmental regulations in oil and gas operations. Conduct risk assessments, safety audits, and emergency response planning.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "NEBOSH Middle East",
+        "ILO 2024"
+      ],
+      "gcc_context": "Mandatory across all energy operations. NEBOSH certification highly valued. Growing emphasis following Qatar safety reforms."
+    },
+    {
+      "id": "OIL-008",
+      "title": "Offshore Platform Worker",
+      "category": "oil-and-gas",
+      "employment_gcc": 25000,
+      "median_pay_usd": 58000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 4.0,
+      "description": "Work on offshore oil and gas platforms in the Arabian Gulf performing maintenance, equipment operation, and support functions. Work rotation schedules typically involve extended offshore periods followed by shore leave.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Aramco",
+        "QatarEnergy",
+        "ADNOC"
+      ],
+      "gcc_context": "Critical for offshore fields in UAE, Qatar, Saudi Arabia. Workers often from South Asia and Philippines. Rotational offshore contracts."
+    },
+    {
+      "id": "CON-001",
+      "title": "Civil Engineer",
+      "category": "construction",
+      "employment_gcc": 185000,
+      "median_pay_usd": 72000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 12.5,
+      "description": "Design, plan, and oversee construction and maintenance of building structures and infrastructure including roads, bridges, dams, and water systems. In the GCC, they work on mega-projects like NEOM, Qiddiya, Red Sea Project, and Expo City.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "FCSA UAE 2024",
+        "Qatar Planning 2024"
+      ],
+      "gcc_context": "One of largest professional groups in GCC construction boom. NEOM alone projected to need 200,000+ construction workers at peak."
+    },
+    {
+      "id": "CON-002",
+      "title": "Construction Laborer",
+      "category": "construction",
+      "employment_gcc": 2800000,
+      "median_pay_usd": 4800,
+      "education_required": "No formal educational credential",
+      "job_outlook_percent": 8.0,
+      "description": "Perform physical tasks at construction sites including digging, lifting, carrying materials, and assisting skilled tradespeople. Form the backbone of the GCC's massive construction sector building skyscrapers, stadiums, and entire new cities.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "ILO Arab States 2024",
+        "Expert Market Research GCC 2024"
+      ],
+      "gcc_context": "Largest occupation category in GCC by headcount. Predominantly South Asian workforce (Indian, Pakistani, Bangladeshi). Often live in labor camps."
+    },
+    {
+      "id": "CON-003",
+      "title": "Project Manager (Construction)",
+      "category": "construction",
+      "employment_gcc": 55000,
+      "median_pay_usd": 110000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 11.0,
+      "description": "Plan, coordinate, budget, and supervise construction projects from development to completion. Manage timelines, costs, quality, and safety for mega-projects worth billions of dollars across the GCC's booming construction market.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Hays GCC 2024",
+        "Michael Page Middle East"
+      ],
+      "gcc_context": "PMP certification highly valued. Senior construction PMs earn AED 31k-46k/month in UAE. NEOM, Red Sea, Qiddiya driving massive demand."
+    },
+    {
+      "id": "CON-004",
+      "title": "Architect",
+      "category": "construction",
+      "employment_gcc": 42000,
+      "median_pay_usd": 68000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.5,
+      "description": "Design buildings and structures, creating detailed drawings and specifications for construction. In the GCC, architects work on iconic projects from NEOM's linear city to Qatar's Lusail Stadium and Dubai's latest skyscrapers.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE FCSA 2024",
+        "Saudi GOSI 2024"
+      ],
+      "gcc_context": "Demand for innovative sustainable architecture is high. Expo City Dubai, NEOM, and Saudi giga-projects attract global architectural talent."
+    },
+    {
+      "id": "CON-005",
+      "title": "Quantity Surveyor",
+      "category": "construction",
+      "employment_gcc": 28000,
+      "median_pay_usd": 65000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 10.0,
+      "description": "Manage costs and budgets for construction projects, from initial calculations to final figures. Prepare tender documents, contracts, and cost analyses to ensure projects remain financially viable across the GCC's high-value developments.",
+      "primary_country": "UAE",
+      "sources": [
+        "RICS Middle East",
+        "Hays GCC 2024"
+      ],
+      "gcc_context": "Essential for billion-dollar projects. MRICS qualification preferred. Strong demand in UAE and Saudi Arabia due to giga-project pipeline."
+    },
+    {
+      "id": "CON-006",
+      "title": "Structural Engineer",
+      "category": "construction",
+      "employment_gcc": 25000,
+      "median_pay_usd": 78000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.0,
+      "description": "Design and analyze structural components of buildings and infrastructure to ensure they can withstand loads and forces. Specialize in earthquake-resistant and wind-resistant design for the GCC's tallest and most innovative structures.",
+      "primary_country": "UAE",
+      "sources": [
+        "FCSA UAE 2024",
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Critical for skyscrapers in Dubai and innovative structures like NEOM's Line. Chartered Engineers command premium salaries."
+    },
+    {
+      "id": "CON-007",
+      "title": "Electrician (Construction)",
+      "category": "construction",
+      "employment_gcc": 95000,
+      "median_pay_usd": 15000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 7.5,
+      "description": "Install, maintain, and repair electrical wiring, equipment, and fixtures in buildings under construction. Essential for all GCC construction projects from residential towers to industrial complexes and smart cities.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "ILO Arab States 2024"
+      ],
+      "gcc_context": "Large workforce across all GCC states. Mix of local and expatriate workers, predominantly from India, Philippines, and Egypt."
+    },
+    {
+      "id": "CON-008",
+      "title": "Mechanical Engineer (Construction)",
+      "category": "construction",
+      "employment_gcc": 35000,
+      "median_pay_usd": 75000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.5,
+      "description": "Design and oversee mechanical systems for buildings including HVAC, plumbing, fire protection, and elevator systems. Critical for the GCC's extreme climate where air conditioning is essential and energy efficiency is increasingly prioritized.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "ASHRAE Middle East",
+        "Hays GCC 2024"
+      ],
+      "gcc_context": "HVAC expertise particularly valued due to extreme heat. Sustainability focus increasing demand for energy-efficient systems."
+    },
+    {
+      "id": "CON-009",
+      "title": "Scaffolding Supervisor",
+      "category": "construction",
+      "employment_gcc": 18000,
+      "median_pay_usd": 22000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 6.0,
+      "description": "Supervise the erection, dismantling, and inspection of scaffolding structures on construction sites. Ensure all scaffolding meets safety standards and supports workers on high-rise projects throughout the GCC.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GCC-Stat 2024"
+      ],
+      "gcc_context": "Critical safety role on high-rise projects. CISRS or equivalent certification often required. Large expatriate workforce."
+    },
+    {
+      "id": "CON-010",
+      "title": "Surveyor",
+      "category": "construction",
+      "employment_gcc": 15000,
+      "median_pay_usd": 42000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 7.0,
+      "description": "Make precise measurements to determine property boundaries and provide data relevant to the shape and contour of the Earth's surface for engineering and construction projects across the GCC's vast desert and coastal terrain.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Essential for land development, particularly for giga-projects covering thousands of square kilometers."
+    },
+    {
+      "id": "HLT-001",
+      "title": "Medical Doctor (General Practitioner)",
+      "category": "healthcare",
+      "employment_gcc": 58000,
+      "median_pay_usd": 135000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_percent": 9.0,
+      "description": "Diagnose and treat common illnesses and injuries, refer patients to specialists, and provide preventive care. Serve in hospitals, clinics, and primary health centers across the GCC's growing healthcare infrastructure.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "World Bank Saudi Healthcare 2024",
+        "UAE MOHAP",
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Saudi Arabia has ~92,000 physicians (75% foreign). UAE hires European physicians for new hospital developments. Tax-free with housing."
+    },
+    {
+      "id": "HLT-002",
+      "title": "Specialist Physician",
+      "category": "healthcare",
+      "employment_gcc": 42000,
+      "median_pay_usd": 210000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_percent": 10.5,
+      "description": "Provide specialized medical care in fields such as cardiology, orthopedics, oncology, obstetrics/gynecology, and pediatrics. Practice in the GCC's growing network of specialist hospitals and medical cities.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "World Bank 2024",
+        "Hays Healthcare Guide"
+      ],
+      "gcc_context": "Consultants earn QR 50k-90k/month in UAE. Saudi hiring specialists for King Faisal Specialist Hospital expansion and privatization."
+    },
+    {
+      "id": "HLT-003",
+      "title": "Registered Nurse",
+      "category": "healthcare",
+      "employment_gcc": 285000,
+      "median_pay_usd": 42000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 11.0,
+      "description": "Provide and coordinate patient care, educate patients about health conditions, and provide advice and emotional support. Form the backbone of GCC healthcare delivery in hospitals, clinics, and home care settings.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "World Bank Saudi Nursing Assessment",
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Saudi Arabia has ~177,000 nurses, 55% foreign. Massive hiring from Philippines, India, and Egypt. 54 days vacation typical."
+    },
+    {
+      "id": "HLT-004",
+      "title": "Pharmacist",
+      "category": "healthcare",
+      "employment_gcc": 32000,
+      "median_pay_usd": 58000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_percent": 8.0,
+      "description": "Dispense medications prescribed by physicians, counsel patients on proper drug use, and advise healthcare providers on selection and dosage. Work in hospital pharmacies, retail chains, and government health facilities.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Commission for Health Specialties",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Saudization reaching 55% for community pharmacies. Growing demand with healthcare privatization across GCC."
+    },
+    {
+      "id": "HLT-005",
+      "title": "Dentist",
+      "category": "healthcare",
+      "employment_gcc": 22000,
+      "median_pay_usd": 125000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_percent": 9.0,
+      "description": "Examine, diagnose, and treat diseases, injuries, and malformations of teeth and gums. Growing demand across GCC as healthcare infrastructure expands and dental tourism emerges in UAE.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Dental Society",
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Saudization for dental clinics rising to 45% in 2025, 55% by 2026. Private dental clinics booming in UAE and Saudi."
+    },
+    {
+      "id": "HLT-006",
+      "title": "Medical Laboratory Technician",
+      "category": "healthcare",
+      "employment_gcc": 28000,
+      "median_pay_usd": 38000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.5,
+      "description": "Perform complex medical laboratory tests for diagnosis, treatment, and prevention of disease. Work with advanced diagnostic equipment in hospitals and standalone laboratory facilities across the GCC.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "Saudi Ministry of Health"
+      ],
+      "gcc_context": "Growing demand for lab techs across all GCC states. Key role in post-pandemic healthcare infrastructure investment."
+    },
+    {
+      "id": "HLT-007",
+      "title": "Physical Therapist",
+      "category": "healthcare",
+      "employment_gcc": 12000,
+      "median_pay_usd": 54000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_percent": 12.0,
+      "description": "Help injured or ill people improve movement and manage pain. Increasingly in demand across GCC with aging expatriate population, sports medicine expansion, and rehabilitation center development.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE MOHAP 2024"
+      ],
+      "gcc_context": "Growing field with Qatar's sports infrastructure and Saudi sports sector expansion under Vision 2030."
+    },
+    {
+      "id": "HLT-008",
+      "title": "Radiologic Technologist",
+      "category": "healthcare",
+      "employment_gcc": 15000,
+      "median_pay_usd": 52000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 10.0,
+      "description": "Perform diagnostic imaging examinations including X-rays, CT scans, and MRI scans on patients. Maintain imaging equipment and ensure patient safety during procedures.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "Saudi Ministry of Health"
+      ],
+      "gcc_context": "Key role as GCC countries invest billions in advanced medical imaging equipment and cancer treatment centers."
+    },
+    {
+      "id": "HLT-009",
+      "title": "Home Care Nurse / Private Nurse",
+      "category": "healthcare",
+      "employment_gcc": 35000,
+      "median_pay_usd": 35000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.0,
+      "description": "Provide nursing care to patients in private homes, particularly for elderly care, post-operative recovery, and chronic illness management. A growing segment in the GCC's developing home healthcare market.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Growing segment with aging population and preference for home care. Often hired individually by wealthy families."
+    },
+    {
+      "id": "HLT-010",
+      "title": "Hospital Administrator",
+      "category": "healthcare",
+      "employment_gcc": 8500,
+      "median_pay_usd": 95000,
+      "education_required": "Master's degree",
+      "job_outlook_percent": 11.0,
+      "description": "Plan, direct, and coordinate medical and health services in hospitals, clinics, and managed care organizations. Oversee budgets, staffing, compliance, and quality of care across GCC's growing private hospital sector.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Healthcare 2024"
+      ],
+      "gcc_context": "Critical as Saudi Arabia privatizes healthcare and UAE builds new hospitals. MBA in Healthcare Management valued."
+    },
+    {
+      "id": "FIN-001",
+      "title": "Accountant",
+      "category": "finance",
+      "employment_gcc": 145000,
+      "median_pay_usd": 38000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 7.0,
+      "description": "Prepare and examine financial records, ensure accuracy and compliance with regulations, and compute taxes owed. Work across all sectors in the GCC's diversified economy, from multinational corporations to SMEs.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE FCSA 2024",
+        "Bahrain LMRA 2024"
+      ],
+      "gcc_context": "Accountants from India, Pakistan, and Philippines widely employed. Saudi requiring 40% Saudization for accounting firms."
+    },
+    {
+      "id": "FIN-002",
+      "title": "Financial Analyst",
+      "category": "finance",
+      "employment_gcc": 25000,
+      "median_pay_usd": 72000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.5,
+      "description": "Guide businesses and individuals in investment decisions by assessing the performance of stocks, bonds, and other financial instruments. Work in investment banks, asset management firms, and corporate finance departments.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Banking 2024",
+        "Michael Page Finance"
+      ],
+      "gcc_context": "DIFC and ADGM hubs attract global talent. CFA charterholders earn premium. QR 6,900-20,900/month in Qatar."
+    },
+    {
+      "id": "FIN-003",
+      "title": "Investment Banker",
+      "category": "finance",
+      "employment_gcc": 8500,
+      "median_pay_usd": 165000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.0,
+      "description": "Facilitate mergers and acquisitions, underwrite securities, and advise corporations on capital raising and strategic transactions. Work in GCC's leading financial centers including DIFC, ADGM, and Bahrain Financial Harbour.",
+      "primary_country": "UAE",
+      "sources": [
+        "EFG Hermes",
+        "HSBC Middle East"
+      ],
+      "gcc_context": "Top-tier compensation in DIFC. Major deals in Saudi privatization and UAE corporate restructuring drive activity."
+    },
+    {
+      "id": "FIN-004",
+      "title": "Auditor",
+      "category": "finance",
+      "employment_gcc": 22000,
+      "median_pay_usd": 58000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.0,
+      "description": "Examine and analyze accounting records to determine financial status of establishments and prepare financial reports. Serve the GCC's Big 4 presence (PwC, Deloitte, EY, KPMG) and major local audit firms.",
+      "primary_country": "UAE",
+      "sources": [
+        "Big 4 Middle East Reports",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Big 4 firms employ thousands across GCC. CA/ACCA/CPA required. Growing regulatory oversight increasing demand."
+    },
+    {
+      "id": "FIN-005",
+      "title": "Bank Teller / Customer Service Officer",
+      "category": "finance",
+      "employment_gcc": 45000,
+      "median_pay_usd": 26000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 3.0,
+      "description": "Receive and pay out money, process customer transactions, and assist with banking services. Represent the frontline of GCC banking with increasing digital transformation changing traditional branch roles.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "SAMA",
+        "UAE Central Bank"
+      ],
+      "gcc_context": "Saudization high priority for customer-facing bank roles. Digital transformation reducing some traditional teller roles."
+    },
+    {
+      "id": "FIN-006",
+      "title": "Islamic Finance Specialist",
+      "category": "finance",
+      "employment_gcc": 15000,
+      "median_pay_usd": 88000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 10.0,
+      "description": "Develop and manage Sharia-compliant financial products including Sukuk (Islamic bonds), Takaful (Islamic insurance), and Islamic banking services. The GCC is the global center for Islamic finance with Bahrain and Malaysia.",
+      "primary_country": "Bahrain",
+      "sources": [
+        "Bahrain Central Bank",
+        "Islamic Finance Development Report"
+      ],
+      "gcc_context": "Bahrain is Islamic finance hub. GCC Sukuk market exceeds $100 billion annually. Specialized qualification increasingly required."
+    },
+    {
+      "id": "FIN-007",
+      "title": "Risk Manager",
+      "category": "finance",
+      "employment_gcc": 12000,
+      "median_pay_usd": 98000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.0,
+      "description": "Identify and assess potential risks to an organization's financial well-being, develop risk mitigation strategies, and ensure compliance with regulatory requirements across GCC banking and investment sectors.",
+      "primary_country": "UAE",
+      "sources": [
+        "FSRA ADGM",
+        "DFSA DIFC"
+      ],
+      "gcc_context": "Growing regulatory complexity post-2008. FRM/PRMIA certifications valued. Key for banks, insurance, and investment firms."
+    },
+    {
+      "id": "FIN-008",
+      "title": "FinTech Developer",
+      "category": "finance",
+      "employment_gcc": 8000,
+      "median_pay_usd": 85000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 22.0,
+      "description": "Design and develop technology solutions for financial services including mobile payment apps, digital wallets, blockchain applications, and robo-advisory platforms. The GCC's booming digital finance sector offers huge opportunities.",
+      "primary_country": "UAE",
+      "sources": [
+        "ADGM FinTech Hub",
+        "DIFC Innovation Hub",
+        "Saudi Fintech Strategy"
+      ],
+      "gcc_context": "UAE has 500+ fintech startups. Saudi fintech sector raised $1.5B+ in 2024. One of fastest-growing occupations in GCC."
+    },
+    {
+      "id": "TEC-001",
+      "title": "Software Developer",
+      "category": "technology",
+      "employment_gcc": 165000,
+      "median_pay_usd": 78000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 18.0,
+      "description": "Design, code, test, and maintain software applications and systems. Work across industries from e-commerce to government digital transformation in the GCC's rapidly growing tech ecosystem.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "whatisthesalary.com 2024",
+        "Hays Tech Guide",
+        "STC Careers"
+      ],
+      "gcc_context": "Saudi avg SAR 240k/year ($64k), seniors reach SAR 420k ($112k). UAE leads GCC at AED 250k-420k ($68k-$114k). Vision 2030 driving massive demand."
+    },
+    {
+      "id": "TEC-002",
+      "title": "Cybersecurity Specialist",
+      "category": "technology",
+      "employment_gcc": 22000,
+      "median_pay_usd": 105000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 25.0,
+      "description": "Protect computer systems and networks from cyber attacks, unauthorized access, and data breaches. Increasingly critical as GCC governments and enterprises prioritize digital security and national cyber defense.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Cybersecurity Report",
+        "UAE Cybersecurity Council"
+      ],
+      "gcc_context": "AED 20k-30k/month in UAE. Saudi Vision 2030 prioritizing cybersecurity. Massive shortage driving salary premiums of 20-50%."
+    },
+    {
+      "id": "TEC-003",
+      "title": "Data Scientist",
+      "category": "technology",
+      "employment_gcc": 14000,
+      "median_pay_usd": 98000,
+      "education_required": "Master's degree",
+      "job_outlook_percent": 24.0,
+      "description": "Analyze complex digital data to help organizations make better decisions using statistical modeling, machine learning, and predictive analytics. Applied across GCC's energy, finance, healthcare, and smart city sectors.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Data & Analytics",
+        "LinkedIn Talent Insights"
+      ],
+      "gcc_context": "AED 14k-45k/month in UAE. NEOM smart city and Saudi Data & AI Authority driving demand. Premium for AI/ML specialization."
+    },
+    {
+      "id": "TEC-004",
+      "title": "IT Manager",
+      "category": "technology",
+      "employment_gcc": 42000,
+      "median_pay_usd": 105000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 12.0,
+      "description": "Plan, coordinate, and direct computer-related activities within an organization. Oversee IT infrastructure, cybersecurity, digital transformation initiatives, and technology teams across all GCC sectors.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Tech Guide",
+        "Michael Page Technology"
+      ],
+      "gcc_context": "IT Manager 10+ years: AED 32.5k-60k/month in UAE. Digital transformation of government and SOEs driving demand."
+    },
+    {
+      "id": "TEC-005",
+      "title": "Network Administrator",
+      "category": "technology",
+      "employment_gcc": 25000,
+      "median_pay_usd": 52000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.5,
+      "description": "Maintain and administer computer networks and related computing environments including hardware, systems software, applications software, and all configurations. Essential for GCC's growing digital infrastructure.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Cisco Middle East",
+        "Hays Tech 2024"
+      ],
+      "gcc_context": "CCNA/CCNP certifications valued. 5G rollout and cloud migration increasing demand across all GCC states."
+    },
+    {
+      "id": "TEC-006",
+      "title": "Cloud Architect",
+      "category": "technology",
+      "employment_gcc": 8000,
+      "median_pay_usd": 125000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 26.0,
+      "description": "Design and oversee an organization's cloud computing strategy, including cloud adoption plans, application design, and cloud management and monitoring. Lead GCC enterprises' migration to AWS, Azure, and Google Cloud.",
+      "primary_country": "UAE",
+      "sources": [
+        "AWS Middle East",
+        "Microsoft UAE",
+        "Google Cloud Region"
+      ],
+      "gcc_context": "AWS, Azure, Google Cloud all launched GCC regions. Government cloud-first policies driving massive demand. Premium skills."
+    },
+    {
+      "id": "TEC-007",
+      "title": "DevOps Engineer",
+      "category": "technology",
+      "employment_gcc": 10000,
+      "median_pay_usd": 95000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 23.0,
+      "description": "Combine software development and IT operations to shorten the development lifecycle and provide continuous delivery. Implement CI/CD pipelines and infrastructure as code for GCC's fast-growing tech companies.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Hays DevOps Guide",
+        "LinkedIn Talent Insights"
+      ],
+      "gcc_context": "SAR 260k-360k/year ($69k-$96k). 10-30% premium over general software engineers. STC, Aramco Digital, NEOM hiring."
+    },
+    {
+      "id": "TEC-008",
+      "title": "AI / Machine Learning Engineer",
+      "category": "technology",
+      "employment_gcc": 6000,
+      "median_pay_usd": 118000,
+      "education_required": "Master's degree",
+      "job_outlook_percent": 32.0,
+      "description": "Develop artificial intelligence and machine learning models and systems for applications ranging from predictive maintenance to natural language processing and computer vision. Drive innovation in GCC's AI-first initiatives.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE National Strategy for AI 2031",
+        "Saudi Data & AI Authority"
+      ],
+      "gcc_context": "UAE has National AI Strategy 2031. Saudi SDAIA investing heavily. Most in-demand tech role with highest salary premiums."
+    },
+    {
+      "id": "TEC-009",
+      "title": "IT Support Technician",
+      "category": "technology",
+      "employment_gcc": 65000,
+      "median_pay_usd": 24000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 7.0,
+      "description": "Provide technical support and troubleshooting for computer hardware, software, and network issues. Serve as the first point of contact for technology problems across all GCC organizations.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Large workforce across all sectors. Mix of local and expatriate. A+ and Network+ certifications common entry points."
+    },
+    {
+      "id": "TEC-010",
+      "title": "UI/UX Designer",
+      "category": "technology",
+      "employment_gcc": 12000,
+      "median_pay_usd": 58000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 16.0,
+      "description": "Design user interfaces and user experiences for websites, mobile applications, and digital products. Critical as GCC organizations prioritize digital customer experience in banking, e-commerce, and government services.",
+      "primary_country": "UAE",
+      "sources": [
+        "LinkedIn Talent Insights",
+        "Bayt.com"
+      ],
+      "gcc_context": "Growing demand with digital transformation of government services and rise of e-commerce apps. Portfolio-driven hiring."
+    },
+    {
+      "id": "HSP-001",
+      "title": "Hotel Manager",
+      "category": "hospitality",
+      "employment_gcc": 18000,
+      "median_pay_usd": 65000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 14.0,
+      "description": "Plan, direct, and coordinate the operations of hotels, resorts, and hospitality establishments. Oversee guest services, housekeeping, food service, staffing, and profitability in the GCC's booming tourism sector.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Tourism Authority",
+        "STR Global"
+      ],
+      "gcc_context": "Saudi targeting 100 million visitors by 2030. Hotel GM salaries AED 35k-60k/month in UAE. Massive new resort pipeline."
+    },
+    {
+      "id": "HSP-002",
+      "title": "Executive Chef",
+      "category": "hospitality",
+      "employment_gcc": 14000,
+      "median_pay_usd": 58000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 11.0,
+      "description": "Direct and oversee food preparation and culinary operations for hotels, restaurants, and catering services. Manage kitchen staff, menu creation, food safety, and cost control in the GCC's diverse and growing dining scene.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Hospitality Guide",
+        "GulfTalent"
+      ],
+      "gcc_context": "AED 20k-40k/month in UAE. Diverse cuisine requirements (Arabic, Indian, Western, Asian). High demand with new hotel openings."
+    },
+    {
+      "id": "HSP-003",
+      "title": "Restaurant Server / Waiter",
+      "category": "hospitality",
+      "employment_gcc": 195000,
+      "median_pay_usd": 7200,
+      "education_required": "No formal educational credential",
+      "job_outlook_percent": 9.0,
+      "description": "Take orders and serve food and beverages to patrons in restaurants, cafes, and hotel dining outlets. A major occupation in the GCC's vibrant food and beverage industry.",
+      "primary_country": "UAE",
+      "sources": [
+        "ILO Arab States 2024",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Large workforce predominantly from Philippines, India, Nepal. Tips and service charges supplement base salary. Long working hours."
+    },
+    {
+      "id": "HSP-004",
+      "title": "Front Desk Agent / Receptionist",
+      "category": "hospitality",
+      "employment_gcc": 42000,
+      "median_pay_usd": 12000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 8.0,
+      "description": "Welcome and register guests, assign rooms, process payments, and respond to inquiries at hotel front desks. Often the first point of contact for international visitors to GCC hotels.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE FCSA 2024",
+        "Hays Hospitality"
+      ],
+      "gcc_context": "AED 4k-8k/month in UAE. Multilingual skills (English, Arabic, Hindi) valued. Saudi requiring 100% Saudization for reception roles."
+    },
+    {
+      "id": "HSP-005",
+      "title": "Travel Agent",
+      "category": "hospitality",
+      "employment_gcc": 18000,
+      "median_pay_usd": 22000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 2.0,
+      "description": "Plan and sell transportation and accommodation for travelers. Arrange tours, excursions, and packages. Serve the GCC's large expatriate community and growing tourist segments.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Being disrupted by online booking. However, corporate travel and Hajj/Umrah packages maintain demand. IATA certification valued."
+    },
+    {
+      "id": "HSP-006",
+      "title": "Housekeeping Staff",
+      "category": "hospitality",
+      "employment_gcc": 180000,
+      "median_pay_usd": 5400,
+      "education_required": "No formal educational credential",
+      "job_outlook_percent": 8.0,
+      "description": "Clean and maintain guest rooms, public areas, and facilities in hotels, resorts, and serviced apartments. A large workforce supporting the GCC's extensive hospitality infrastructure.",
+      "primary_country": "UAE",
+      "sources": [
+        "ILO 2024",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Predominantly female workforce from Philippines, Indonesia, Sri Lanka. Long hours, accommodation often provided by employer."
+    },
+    {
+      "id": "HSP-007",
+      "title": "Tour Guide",
+      "category": "hospitality",
+      "employment_gcc": 8500,
+      "median_pay_usd": 18000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 18.0,
+      "description": "Escort individuals or groups on sightseeing tours and describe points of interest. Lead cultural, historical, and adventure tours across GCC's heritage sites, modern landmarks, and natural attractions.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Tourism Authority"
+      ],
+      "gcc_context": "Massive growth with Saudi tourism opening. AlUla, Diriyah, Red Sea Project creating demand. Arabic/English fluency required."
+    },
+    {
+      "id": "HSP-008",
+      "title": "Event Coordinator",
+      "category": "hospitality",
+      "employment_gcc": 12000,
+      "median_pay_usd": 32000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 13.0,
+      "description": "Coordinate services for events, such as conferences, weddings, concerts, and corporate meetings. Manage logistics, vendors, and client expectations. The GCC's mega-events sector is booming.",
+      "primary_country": "UAE",
+      "sources": [
+        "Dubai Department of Economy and Tourism"
+      ],
+      "gcc_context": "Expo City Dubai, Qatar 2026 Asian Games, and Saudi entertainment events driving demand. CMP certification valued."
+    },
+    {
+      "id": "AVI-001",
+      "title": "Airline Pilot",
+      "category": "aviation",
+      "employment_gcc": 18500,
+      "median_pay_usd": 185000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 10.0,
+      "description": "Pilot and navigate passenger and cargo aircraft for major GCC airlines including Emirates, Qatar Airways, Etihad, and Saudia. Fly long-haul routes connecting the GCC to destinations worldwide on some of the largest aircraft.",
+      "primary_country": "UAE",
+      "sources": [
+        "Emirates Group Annual Report",
+        "Qatar Airways Careers",
+        "Paylab UAE"
+      ],
+      "gcc_context": "Emirates alone employs 4,000+ pilots. Captains earn AED 50k-80k+/month. Housing provided. Massive fleet expansion underway."
+    },
+    {
+      "id": "AVI-002",
+      "title": "Cabin Crew / Flight Attendant",
+      "category": "aviation",
+      "employment_gcc": 95000,
+      "median_pay_usd": 34000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 9.0,
+      "description": "Ensure passenger safety and comfort aboard commercial flights. Provide safety demonstrations, food and beverage service, and emergency assistance. Represent iconic Gulf carriers on global routes.",
+      "primary_country": "UAE",
+      "sources": [
+        "Emirates Group",
+        "Qatar Airways",
+        "Etihad Careers"
+      ],
+      "gcc_context": "Emirates has 20,000+ cabin crew from 140 nationalities. Tax-free salary + housing + travel perks. Highly competitive recruitment."
+    },
+    {
+      "id": "AVI-003",
+      "title": "Aircraft Maintenance Engineer",
+      "category": "aviation",
+      "employment_gcc": 22000,
+      "median_pay_usd": 68000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 8.5,
+      "description": "Service, repair, and overhaul aircraft components and systems to ensure airworthiness. Work on some of the world's largest fleets at Emirates' Dubai facilities, Qatar Airways' Doha maintenance base, and Saudia's Jeddah hub.",
+      "primary_country": "UAE",
+      "sources": [
+        "Emirates Engineering",
+        "GCAA",
+        "Qatar CAA"
+      ],
+      "gcc_context": "EASA or GCAA license required. Large workforce at Emirates Engineering, the world's largest MRO facility. Growing with fleet expansion."
+    },
+    {
+      "id": "AVI-004",
+      "title": "Air Traffic Controller",
+      "category": "aviation",
+      "employment_gcc": 4500,
+      "median_pay_usd": 98000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 5.0,
+      "description": "Coordinate the movement of air traffic to maintain safe distances between aircraft. Manage some of the world's busiest airspace around Dubai, Doha, Jeddah, and Abu Dhabi international airports.",
+      "primary_country": "UAE",
+      "sources": [
+        "GCAA UAE",
+        "Qatar CAA"
+      ],
+      "gcc_context": "High-stress role with stringent entry requirements. GCAA/ICAO certification required. Lucrative government position."
+    },
+    {
+      "id": "AVI-005",
+      "title": "Ground Handling Agent",
+      "category": "aviation",
+      "employment_gcc": 65000,
+      "median_pay_usd": 14000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 7.0,
+      "description": "Handle baggage, cargo, aircraft cleaning, catering loading, and passenger boarding at airports. Essential support role keeping GCC's major aviation hubs operating smoothly.",
+      "primary_country": "UAE",
+      "sources": [
+        "Emirates Group",
+        "Dnata",
+        "Qatar Aviation Services"
+      ],
+      "gcc_context": "Dnata (Dubai) and Qatar Aviation Services are major employers. Large South Asian workforce. Physically demanding role."
+    },
+    {
+      "id": "AVI-006",
+      "title": "Aviation Operations Manager",
+      "category": "aviation",
+      "employment_gcc": 6500,
+      "median_pay_usd": 92000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.0,
+      "description": "Oversee airport and airline operations including flight scheduling, ground operations, safety compliance, and customer service. Manage complex logistics at some of the world's busiest and most awarded airports.",
+      "primary_country": "UAE",
+      "sources": [
+        "Dubai Airports",
+        "Qatar Airways"
+      ],
+      "gcc_context": "Dubai International (DXB) and Hamad International (DOH) among world's busiest. MBA and aviation management qualifications valued."
+    },
+    {
+      "id": "RTL-001",
+      "title": "Retail Salesperson",
+      "category": "retail",
+      "employment_gcc": 650000,
+      "median_pay_usd": 7200,
+      "education_required": "No formal educational credential",
+      "job_outlook_percent": 6.0,
+      "description": "Sell merchandise, assist customers with purchases, and maintain store displays in the GCC's extensive retail sector spanning luxury malls, traditional souqs, and e-commerce fulfillment centers.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "ILO Arab States 2024"
+      ],
+      "gcc_context": "Majid Al Futtaim, Alshaya, Lulu operate thousands of stores. Predominantly South Asian workforce. Saudization increasing for some roles."
+    },
+    {
+      "id": "RTL-002",
+      "title": "Retail Store Manager",
+      "category": "retail",
+      "employment_gcc": 35000,
+      "median_pay_usd": 38000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 7.5,
+      "description": "Direct and coordinate activities of retail stores including sales, inventory management, staff supervision, and customer service. Manage flagship stores in GCC's world-famous shopping destinations.",
+      "primary_country": "UAE",
+      "sources": [
+        "Majid Al Futtaim",
+        "Alshaya Group"
+      ],
+      "gcc_context": "Dubai Mall, Mall of Emirates, Riyadh Park among world's largest malls. Luxury retail commands premium salaries."
+    },
+    {
+      "id": "RTL-003",
+      "title": "Cashier",
+      "category": "retail",
+      "employment_gcc": 180000,
+      "median_pay_usd": 8400,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 3.0,
+      "description": "Receive and process payments from customers purchasing goods and services. Operate point-of-sale systems in supermarkets, retail stores, restaurants, and service outlets across the GCC.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Saudization targets for front-facing roles. Automation and self-checkout reducing growth. Large female workforce in some sectors."
+    },
+    {
+      "id": "RTL-004",
+      "title": "Visual Merchandiser",
+      "category": "retail",
+      "employment_gcc": 8500,
+      "median_pay_usd": 28000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 7.0,
+      "description": "Design and set up visual displays in retail stores and windows to attract customers and promote products. Create eye-catching displays in the GCC's luxury retail and fashion markets.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Retail"
+      ],
+      "gcc_context": "Important for luxury retail in Dubai and Riyadh. Creative roles with mix of local and expatriate talent."
+    },
+    {
+      "id": "RTL-005",
+      "title": "E-commerce Specialist",
+      "category": "retail",
+      "employment_gcc": 14000,
+      "median_pay_usd": 48000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 20.0,
+      "description": "Manage online sales platforms, digital marketing for online stores, and customer experience for e-commerce operations. Drive the GCC's rapidly growing online retail sector led by Noon, Amazon.sa, and local platforms.",
+      "primary_country": "UAE",
+      "sources": [
+        "Noon",
+        "Amazon Middle East",
+        "E-commerce UAE Report"
+      ],
+      "gcc_context": "E-commerce growing 20%+ annually in GCC. Noon, Amazon.sa, Namshi, and local platforms driving demand."
+    },
+    {
+      "id": "LOG-001",
+      "title": "Truck Driver / Heavy Vehicle Operator",
+      "category": "logistics",
+      "employment_gcc": 320000,
+      "median_pay_usd": 9600,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 5.5,
+      "description": "Operate heavy trucks to transport goods across GCC countries and within cities. Deliver construction materials, consumer goods, and petroleum products. Long-haul drivers cover routes between major GCC cities.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Predominantly South Asian workforce (Indian, Pakistani). Essential for intra-GCC trade and construction logistics."
+    },
+    {
+      "id": "LOG-002",
+      "title": "Supply Chain Manager",
+      "category": "logistics",
+      "employment_gcc": 18000,
+      "median_pay_usd": 92000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 11.0,
+      "description": "Direct and coordinate the supply chain processes from procurement through delivery, including planning, logistics, inventory management, and supplier relations. Critical for GCC's import-dependent economies.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Supply Chain",
+        "CIPS Middle East"
+      ],
+      "gcc_context": "Dubai's position as regional logistics hub drives demand. CSCMP and APICS certifications valued. Pharma and F&B sectors growing."
+    },
+    {
+      "id": "LOG-003",
+      "title": "Warehouse Worker",
+      "category": "logistics",
+      "employment_gcc": 185000,
+      "median_pay_usd": 7200,
+      "education_required": "No formal educational credential",
+      "job_outlook_percent": 6.0,
+      "description": "Receive, store, and distribute materials, equipment, and products in warehouses and distribution centers. Handle loading, unloading, inventory counting, and order fulfillment.",
+      "primary_country": "UAE",
+      "sources": [
+        "ILO 2024",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Jebel Ali Free Zone and Dubai South major hubs. Increasing automation but still labor-intensive. Large South Asian workforce."
+    },
+    {
+      "id": "LOG-004",
+      "title": "Freight Forwarder",
+      "category": "logistics",
+      "employment_gcc": 15000,
+      "median_pay_usd": 42000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.0,
+      "description": "Coordinate and facilitate the shipment of goods across international borders via air, sea, and land. Handle documentation, customs clearance, and carrier negotiations for GCC's trade-dependent economies.",
+      "primary_country": "UAE",
+      "sources": [
+        "Dubai Chamber",
+        "FIATA"
+      ],
+      "gcc_context": "Dubai is regional freight hub. Jebel Ali Port and DWC cargo operations drive demand. IATA/FIATA qualifications valued."
+    },
+    {
+      "id": "LOG-005",
+      "title": "Delivery Driver (Light Vehicle)",
+      "category": "logistics",
+      "employment_gcc": 145000,
+      "median_pay_usd": 10800,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 10.0,
+      "description": "Drive light vehicles to deliver packages, food, groceries, and documents to customers. The boom in e-commerce and food delivery apps has made this one of the fastest-growing occupations in the GCC.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE FCSA 2024",
+        "Talabat",
+        "Deliveroo"
+      ],
+      "gcc_context": "Massive growth with e-commerce and food delivery (Talabat, Noon, Deliveroo). Often self-employed/app-based. Diverse nationalities."
+    },
+    {
+      "id": "LOG-006",
+      "title": "Port Worker / Stevedore",
+      "category": "logistics",
+      "employment_gcc": 35000,
+      "median_pay_usd": 15600,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 4.0,
+      "description": "Load and unload cargo from ships at major GCC ports including Jebel Ali (Dubai), Khalifa (Abu Dhabi), Hamad (Qatar), Jeddah Islamic Port, and Salalah. Operate cranes, forklifts, and other port equipment.",
+      "primary_country": "UAE",
+      "sources": [
+        "DP World",
+        "Gulf Ports Report"
+      ],
+      "gcc_context": "DP World operates Jebel Ali, region's busiest port. Increasing automation but still significant manual workforce. Safety-critical role."
+    },
+    {
+      "id": "LOG-007",
+      "title": "Procurement Officer",
+      "category": "logistics",
+      "employment_gcc": 22000,
+      "median_pay_usd": 48000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 7.0,
+      "description": "Purchase goods and services for organizations, negotiate contracts, evaluate suppliers, and ensure timely delivery. Work across all sectors from energy to healthcare in the GCC's procurement-heavy economy.",
+      "primary_country": "UAE",
+      "sources": [
+        "CIPS Middle East",
+        "Hays Procurement"
+      ],
+      "gcc_context": "CIPS certification valued. Government procurement particularly large in Saudi Arabia and UAE. Growing emphasis on local content."
+    },
+    {
+      "id": "EDU-001",
+      "title": "School Teacher (K-12)",
+      "category": "education",
+      "employment_gcc": 385000,
+      "median_pay_usd": 42000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.0,
+      "description": "Instruct students in public and private schools across subjects including mathematics, science, languages, and social studies. Serve the GCC's large population of school-age children in diverse educational settings.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "UAE Ministry of Education",
+        "TEFL Report"
+      ],
+      "gcc_context": "Saudi has 35,000+ schools. Large expatriate teacher workforce from Egypt, Jordan, India, Philippines. English teachers in demand."
+    },
+    {
+      "id": "EDU-002",
+      "title": "University Professor / Lecturer",
+      "category": "education",
+      "employment_gcc": 32000,
+      "median_pay_usd": 78000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_percent": 7.5,
+      "description": "Teach courses at universities and colleges, conduct research, and publish scholarly work. The GCC is investing heavily in higher education with new institutions and research centers under Vision 2030 and similar plans.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Ministry of Education",
+        "QS Rankings"
+      ],
+      "gcc_context": "KAUST and Saudi new universities hiring. QR 8,700-21,800/month in Qatar. Research-focused roles at top institutions."
+    },
+    {
+      "id": "EDU-003",
+      "title": "Teaching Assistant",
+      "category": "education",
+      "employment_gcc": 25000,
+      "median_pay_usd": 22000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 6.0,
+      "description": "Assist teachers in classroom instruction, prepare materials, supervise students, and provide additional academic support. Common in both public and private schools across the GCC.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Entry point for teaching career. Many Saudi nationals starting in these roles as part of education reform."
+    },
+    {
+      "id": "EDU-004",
+      "title": "School Principal / Administrator",
+      "category": "education",
+      "employment_gcc": 8500,
+      "median_pay_usd": 85000,
+      "education_required": "Master's degree",
+      "job_outlook_percent": 8.0,
+      "description": "Oversee all school operations, set educational standards, manage budgets, hire and evaluate teachers, and ensure regulatory compliance. Lead the GCC's growing network of international and private schools.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE Ministry of Education"
+      ],
+      "gcc_context": "International schools (British, American, IB) expanding rapidly. Saudi school privatization creating new opportunities."
+    },
+    {
+      "id": "EDU-005",
+      "title": "English Language Teacher (EFL/ESL)",
+      "category": "education",
+      "employment_gcc": 45000,
+      "median_pay_usd": 38000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 7.0,
+      "description": "Teach English as a foreign language to non-native speakers in schools, universities, language centers, and corporate training programs. High demand across the GCC as English proficiency is prioritized.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "TEFL.com",
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Large workforce from UK, US, Canada, Ireland, South Africa. CELTA/DELTA preferred. Package often includes housing."
+    },
+    {
+      "id": "GOV-001",
+      "title": "Government Administrator",
+      "category": "government",
+      "employment_gcc": 320000,
+      "median_pay_usd": 65000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 5.0,
+      "description": "Manage administrative functions in government ministries and agencies including policy implementation, budgeting, human resources, and public service delivery. Public sector remains a top employment destination for GCC nationals.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "ILO Arab States 2024"
+      ],
+      "gcc_context": "Preferred by GCC nationals over private sector. Saudi public sector employs 1.2M+ Saudis. Generous benefits and job security."
+    },
+    {
+      "id": "GOV-002",
+      "title": "Police Officer",
+      "category": "government",
+      "employment_gcc": 185000,
+      "median_pay_usd": 48000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 5.5,
+      "description": "Maintain law and order, protect people and property, investigate crimes, and ensure public safety. Serve in national police forces across all six GCC countries with increasing emphasis on community policing.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "UAE Interior Ministry"
+      ],
+      "gcc_context": "Primarily reserved for nationals. Saudi, UAE, and Qatar investing in modern policing technology and training."
+    },
+    {
+      "id": "GOV-003",
+      "title": "Military Personnel",
+      "category": "government",
+      "employment_gcc": 280000,
+      "median_pay_usd": 52000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 4.0,
+      "description": "Serve in the armed forces of GCC countries in roles ranging from infantry and air defense to naval operations and cybersecurity. GCC states maintain significant defense forces with modern equipment.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "IISS Military Balance",
+        "Saudi Ministry of Defense"
+      ],
+      "gcc_context": "Reserved exclusively for nationals. Saudi Arabia has largest military in GCC. Significant ongoing recruitment and training."
+    },
+    {
+      "id": "GOV-004",
+      "title": "Immigration / Passport Control Officer",
+      "category": "government",
+      "employment_gcc": 22000,
+      "median_pay_usd": 38000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 5.0,
+      "description": "Process travelers at airports, seaports, and land border crossings across the GCC. Verify passports and visas, conduct security checks, and facilitate the smooth flow of the region's massive international traffic.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE GDRFA",
+        "Saudi Jawazat"
+      ],
+      "gcc_context": "Reserved for nationals. E-Gates and biometric systems modernizing the role. Dubai International among world's busiest airports."
+    },
+    {
+      "id": "GOV-005",
+      "title": "Policy Analyst",
+      "category": "government",
+      "employment_gcc": 8500,
+      "median_pay_usd": 82000,
+      "education_required": "Master's degree",
+      "job_outlook_percent": 7.0,
+      "description": "Research and analyze policy issues, prepare reports and recommendations, and assist in the development of government strategies. Support GCC's ambitious national transformation programs including Vision 2030.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Vision 2030"
+      ],
+      "gcc_context": "Key role in implementing Vision 2030, Qatar NDS, Oman 2040. McKinsey/BCG alums often recruited. Competitive for nationals."
+    },
+    {
+      "id": "RLE-001",
+      "title": "Real Estate Agent / Broker",
+      "category": "real-estate",
+      "employment_gcc": 42000,
+      "median_pay_usd": 52000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 8.0,
+      "description": "Facilitate property transactions including sales, purchases, and rentals of residential and commercial real estate. Navigate the GCC's dynamic property markets in Dubai, Riyadh, and Doha.",
+      "primary_country": "UAE",
+      "sources": [
+        "DLD Dubai",
+        "DLD Annual Report"
+      ],
+      "gcc_context": "Dubai's property market most active in GCC. RERA certification required in UAE. Commission-based income supplements base salary."
+    },
+    {
+      "id": "RLE-002",
+      "title": "Property Manager",
+      "category": "real-estate",
+      "employment_gcc": 15000,
+      "median_pay_usd": 58000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.5,
+      "description": "Oversee the operation and maintenance of residential, commercial, and industrial properties. Manage tenant relations, rent collection, maintenance contracts, and budgets for property portfolios.",
+      "primary_country": "UAE",
+      "sources": [
+        "IREM Middle East",
+        "Dubai Land Department"
+      ],
+      "gcc_context": "Growing with build-to-rent and REIT sectors. CPM designation valued. Riyadh and Dubai property markets expanding."
+    },
+    {
+      "id": "RLE-003",
+      "title": "Facilities Manager",
+      "category": "real-estate",
+      "employment_gcc": 22000,
+      "median_pay_usd": 62000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.0,
+      "description": "Coordinate the maintenance and operation of buildings, grounds, and equipment. Ensure facilities run efficiently and safely, managing everything from HVAC systems to cleaning contracts and security.",
+      "primary_country": "UAE",
+      "sources": [
+        "IFMA Middle East",
+        "Hays FM Guide"
+      ],
+      "gcc_context": "Critical for GCC's massive commercial and residential building stock. IFMA FMP/SMA credentials valued. Increasingly technical."
+    },
+    {
+      "id": "MFG-001",
+      "title": "Production Worker / Machine Operator",
+      "category": "manufacturing",
+      "employment_gcc": 165000,
+      "median_pay_usd": 12000,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 4.5,
+      "description": "Operate machinery and equipment on factory floors producing goods ranging from petrochemicals and aluminum to food products and construction materials. Work in industrial zones across the GCC.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "Saudi Industrial Development Fund"
+      ],
+      "gcc_context": "Jubail, Yanbu, Ras Al-Khair industrial cities major employers. Predominantly expatriate workforce from South Asia."
+    },
+    {
+      "id": "MFG-002",
+      "title": "Quality Control Inspector",
+      "category": "manufacturing",
+      "employment_gcc": 18000,
+      "median_pay_usd": 32000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 6.0,
+      "description": "Inspect products and materials for defects or deviations from specifications. Ensure manufactured goods meet quality standards in GCC's growing industrial and food production sectors.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "SASO",
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Saudi Standards, Metrology and Quality Organization (SASO) sets national standards. ISO certifications increasingly required."
+    },
+    {
+      "id": "MFG-003",
+      "title": "Industrial Engineer",
+      "category": "manufacturing",
+      "employment_gcc": 15000,
+      "median_pay_usd": 72000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 7.5,
+      "description": "Design efficient systems that integrate workers, machines, materials, information, and energy to make a product or provide a service. Optimize manufacturing processes in GCC's industrial sector.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Industrial Development Fund"
+      ],
+      "gcc_context": "Key role in Saudi industrialization under Vision 2030. Demand in Jubail, Yanbu, and new special economic zones."
+    },
+    {
+      "id": "MFG-004",
+      "title": "Welder / Fabricator",
+      "category": "manufacturing",
+      "employment_gcc": 65000,
+      "median_pay_usd": 15000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 5.0,
+      "description": "Join metal parts using welding techniques including MIG, TIG, and arc welding. Fabricate and repair structures, pipelines, and equipment for the GCC's construction, oil and gas, and shipbuilding sectors.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Critical for pipeline construction and industrial fabrication. Large Indian and Filipino workforce. AWS certification valued."
+    },
+    {
+      "id": "DOM-001",
+      "title": "Domestic Worker / Housemaid",
+      "category": "domestic",
+      "employment_gcc": 2800000,
+      "median_pay_usd": 4200,
+      "education_required": "No formal educational credential",
+      "job_outlook_percent": 3.0,
+      "description": "Perform household duties including cleaning, cooking, laundry, and childcare in private homes. One of the largest occupational categories in the GCC, predominantly employing women from the Philippines, Indonesia, India, and Ethiopia.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "ILO Domestic Workers Convention",
+        "GASTAT 2024",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Saudi Arabia alone has 2.5M+ domestic workers. Philippines, Indonesia main source countries. Reforms improving protections."
+    },
+    {
+      "id": "DOM-002",
+      "title": "Private Driver / Chauffeur",
+      "category": "domestic",
+      "employment_gcc": 850000,
+      "median_pay_usd": 7200,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 3.5,
+      "description": "Drive family members to work, school, appointments, and social engagements. Maintain vehicles and ensure passenger safety. Very common occupation in GCC households.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Extremely common in Saudi Arabia due to driving restrictions (now eased) and cultural norms. Predominantly South Asian."
+    },
+    {
+      "id": "DOM-003",
+      "title": "Nanny / Child Care Provider",
+      "category": "domestic",
+      "employment_gcc": 350000,
+      "median_pay_usd": 5400,
+      "education_required": "No formal educational credential",
+      "description": "Care for children in private homes, supervising activities, preparing meals, and assisting with homework. An important occupation supporting dual-income expatriate and local families across the GCC.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Common in expatriate households. Many from Philippines, Indonesia, Sri Lanka. Some families hire live-in nannies.",
+      "job_outlook_percent": 5.0
+    },
+    {
+      "id": "HR-001",
+      "title": "HR Manager",
+      "category": "human-resources",
+      "employment_gcc": 25000,
+      "median_pay_usd": 85000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.0,
+      "description": "Plan, direct, and coordinate human resource management activities including recruitment, compensation, employee relations, and compliance. Navigate complex labor laws and nationalization requirements across GCC countries.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Hays HR Guide",
+        "Saudi HRSD"
+      ],
+      "gcc_context": "Critical with Saudization/Emiratization requirements. HR roles 100% Saudized in Saudi. CIPD and SHRM certifications valued."
+    },
+    {
+      "id": "HR-002",
+      "title": "Recruitment Specialist",
+      "category": "human-resources",
+      "employment_gcc": 18000,
+      "median_pay_usd": 48000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 10.0,
+      "description": "Source, screen, and recruit candidates for job openings across GCC organizations. Manage relationships with hiring managers and candidates, and coordinate the end-to-end recruitment process.",
+      "primary_country": "UAE",
+      "sources": [
+        "LinkedIn Talent Insights",
+        "Hays Recruitment"
+      ],
+      "gcc_context": "High-volume recruiting for expatriate workforce is unique GCC challenge. LinkedIn, Bayt, Naukrigulf major platforms."
+    },
+    {
+      "id": "HR-003",
+      "title": "Training and Development Officer",
+      "category": "human-resources",
+      "employment_gcc": 10000,
+      "median_pay_usd": 52000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 11.0,
+      "description": "Design and conduct training programs to enhance employee skills, support nationalization goals, and improve organizational performance. Critical for GCC's workforce development agendas.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "HRDF Hadaf Saudi",
+        "Saudi Tuwaiq Academy"
+      ],
+      "gcc_context": "Hadaf (HRDF) funds extensive training. Tuwaiq Academy for tech. Tamheer program for graduate placement. Vision 2030 priority."
+    },
+    {
+      "id": "LEG-001",
+      "title": "Lawyer / Legal Counsel",
+      "category": "legal",
+      "employment_gcc": 22000,
+      "median_pay_usd": 98000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_percent": 8.0,
+      "description": "Advise and represent clients in legal matters, draft contracts, ensure regulatory compliance, and handle disputes. Specialize in corporate, construction, energy, or Islamic law across the GCC.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Legal Guide",
+        "DIFC Courts"
+      ],
+      "gcc_context": "DIFC and ADGM common law courts attract international lawyers. Local advocacy rights often restricted to nationals."
+    },
+    {
+      "id": "LEG-002",
+      "title": "Legal Secretary / Paralegal",
+      "category": "legal",
+      "employment_gcc": 15000,
+      "median_pay_usd": 32000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 5.0,
+      "description": "Assist lawyers by conducting legal research, drafting documents, organizing case files, and managing schedules. Support the growing legal services sector across GCC's international financial centers.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Legal 2024"
+      ],
+      "gcc_context": "Growing demand in DIFC and ADGM law firms. English-Arabic bilingual skills highly valued."
+    },
+    {
+      "id": "MED-001",
+      "title": "Marketing Manager",
+      "category": "media",
+      "employment_gcc": 22000,
+      "median_pay_usd": 78000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 10.0,
+      "description": "Plan and execute marketing strategies to promote products, services, and brands across the GCC's competitive consumer market. Manage digital marketing, advertising campaigns, and brand positioning.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Marketing Guide",
+        "LinkedIn Talent Insights"
+      ],
+      "gcc_context": "Digital marketing expertise in high demand. Arabic content creation increasingly important. Social media marketing booming."
+    },
+    {
+      "id": "MED-002",
+      "title": "Journalist / Reporter",
+      "category": "media",
+      "employment_gcc": 5500,
+      "median_pay_usd": 45000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 3.0,
+      "description": "Research, write, and report news stories for television, newspapers, radio, and online media outlets. Cover the GCC's dynamic political, economic, and social developments for regional and international audiences.",
+      "primary_country": "UAE",
+      "sources": [
+        "Arab News",
+        "Gulf News",
+        "Al Jazeera"
+      ],
+      "gcc_context": "Al Jazeera (Qatar), Al Arabiya (Saudi), Gulf News (UAE) are major outlets. Arabic and English skills essential."
+    },
+    {
+      "id": "MED-003",
+      "title": "Social Media Manager",
+      "category": "media",
+      "employment_gcc": 12000,
+      "median_pay_usd": 42000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 18.0,
+      "description": "Create and manage content across social media platforms, develop engagement strategies, and analyze performance metrics. Essential for GCC brands targeting young, digitally-savvy populations.",
+      "primary_country": "UAE",
+      "sources": [
+        "LinkedIn Talent Insights",
+        "Hays Digital"
+      ],
+      "gcc_context": "One of GCC's fastest-growing roles. Arabic content creation critical. Influencer marketing is a major GCC industry."
+    },
+    {
+      "id": "MED-004",
+      "title": "Graphic Designer",
+      "category": "media",
+      "employment_gcc": 22000,
+      "median_pay_usd": 32000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.0,
+      "description": "Create visual concepts for advertisements, branding, publications, and digital media. Combine art and technology to communicate ideas in the GCC's vibrant advertising and design market.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Demand across advertising, events, real estate, and e-commerce. Arabic typography skills are a differentiator."
+    },
+    {
+      "id": "ENG-001",
+      "title": "Electrical Engineer",
+      "category": "engineering",
+      "employment_gcc": 45000,
+      "median_pay_usd": 82000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.0,
+      "description": "Design, develop, and supervise electrical systems for power generation, transmission, and distribution. Work on conventional and renewable energy projects across the GCC's rapidly growing power sector.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Electricity Company",
+        "Masdar"
+      ],
+      "gcc_context": "SEC employs 30,000+. Renewable energy transition (Al Fanar, Sakaka solar) creating new opportunities."
+    },
+    {
+      "id": "ENG-002",
+      "title": "Renewable Energy Engineer",
+      "category": "engineering",
+      "employment_gcc": 8500,
+      "median_pay_usd": 92000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 28.0,
+      "description": "Design and implement solar, wind, and other renewable energy systems. Lead the GCC's clean energy transition with projects like Al Dhafra Solar (UAE), Sakaka Solar (Saudi), and Doha Solar.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Masdar",
+        "ACWA Power",
+        "IRENA"
+      ],
+      "gcc_context": "Fastest-growing engineering field in GCC. Saudi targeting 50% renewable by 2030. ACWA Power, Masdar major employers."
+    },
+    {
+      "id": "ENG-003",
+      "title": "Environmental Engineer",
+      "category": "engineering",
+      "employment_gcc": 8000,
+      "median_pay_usd": 78000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 15.0,
+      "description": "Apply engineering principles to protect and improve the environment. Work on waste management, water treatment, air quality, and sustainability projects across the GCC's growing green economy.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Green Initiative",
+        "Environment Agency Abu Dhabi"
+      ],
+      "gcc_context": "Saudi Green Initiative and UAE Net Zero 2050 driving demand. Water scarcity makes desalination expertise critical."
+    },
+    {
+      "id": "AGR-001",
+      "title": "Agricultural Worker / Farm Laborer",
+      "category": "agriculture",
+      "employment_gcc": 120000,
+      "median_pay_usd": 7200,
+      "education_required": "No formal educational credential",
+      "job_outlook_percent": 4.0,
+      "description": "Plant, cultivate, and harvest crops, and care for livestock on farms across the GCC. Work in greenhouse operations, date palm farms, and livestock facilities, primarily in Oman and Saudi Arabia.",
+      "primary_country": "Oman",
+      "sources": [
+        "Oman NCSI",
+        "Saudi Ministry of Environment, Water & Agriculture"
+      ],
+      "gcc_context": "Oman expanding agriculture for food security. Saudi investing in desert agriculture and hydroponics. Large Bangladeshi workforce."
+    },
+    {
+      "id": "SEC-001",
+      "title": "Security Guard",
+      "category": "security",
+      "employment_gcc": 250000,
+      "median_pay_usd": 9600,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 4.0,
+      "description": "Patrol and protect property, enforce rules, and monitor for unauthorized activity. Guard residential compounds, office buildings, malls, and industrial facilities across the GCC.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Saudi requires 100% Saudization for security guards. Large workforce transition underway. SIRA certification required in UAE."
+    },
+    {
+      "id": "FIN-009",
+      "title": "Insurance Underwriter",
+      "category": "finance",
+      "employment_gcc": 8500,
+      "median_pay_usd": 58000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 6.0,
+      "description": "Evaluate insurance applications, determine coverage terms and premiums, and assess risk for insurance policies. Work in the GCC's regulated insurance market including Takaful (Islamic insurance) providers.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE Central Bank Insurance"
+      ],
+      "gcc_context": "Takaful sector growing rapidly. UAE and Saudi largest GCC insurance markets. Actuarial qualifications command premium."
+    },
+    {
+      "id": "FIN-010",
+      "title": "Tax Advisor / VAT Consultant",
+      "category": "finance",
+      "employment_gcc": 8000,
+      "median_pay_usd": 72000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.0,
+      "description": "Advise businesses on tax compliance, VAT registration, and tax-efficient structures. Since GCC VAT introduction (UAE 2018, Saudi 2018, Bahrain 2019, Oman 2021), demand has grown significantly.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE FTA",
+        "Saudi ZATCA"
+      ],
+      "gcc_context": "VAT introduced across GCC created new profession. Transfer pricing and international tax expertise highly valued."
+    },
+    {
+      "id": "TEC-011",
+      "title": "Database Administrator",
+      "category": "technology",
+      "employment_gcc": 8500,
+      "median_pay_usd": 82000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 10.0,
+      "description": "Use specialized software to store, organize, and protect data including financial records and customer information. Ensure databases operate efficiently and securely for GCC organizations.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Oracle Middle East",
+        "Microsoft Saudi"
+      ],
+      "gcc_context": "Growing demand with digital transformation. Oracle, SAP, and SQL Server skills valued. Data sovereignty rules important."
+    },
+    {
+      "id": "TEC-012",
+      "title": "Mobile App Developer",
+      "category": "technology",
+      "employment_gcc": 9000,
+      "median_pay_usd": 72000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 20.0,
+      "description": "Design and build applications for iOS and Android platforms. Develop mobile solutions for GCC's booming e-commerce, fintech, food delivery, and government digital services sectors.",
+      "primary_country": "UAE",
+      "sources": [
+        "Google Play MENA",
+        "App Store GCC"
+      ],
+      "gcc_context": "Mobile-first market in GCC. App downloads among highest globally. Swift, Kotlin, Flutter, and React Native skills in demand."
+    },
+    {
+      "id": "CON-011",
+      "title": "Plumber",
+      "category": "construction",
+      "employment_gcc": 55000,
+      "median_pay_usd": 12000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 6.0,
+      "description": "Install and repair pipes and fixtures that carry water, gas, and waste in residential, commercial, and industrial buildings. Essential trade for the GCC's massive building program.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Essential construction trade. Large South Asian workforce. GCC plumbing code varies by emirate/state."
+    },
+    {
+      "id": "OIL-009",
+      "title": "Geoscientist",
+      "category": "oil-and-gas",
+      "employment_gcc": 6000,
+      "median_pay_usd": 132000,
+      "education_required": "Master's degree",
+      "job_outlook_percent": 5.0,
+      "description": "Study the Earth's physical aspects including composition, structure, and processes to locate oil and gas reserves. Use seismic data, well logs, and geological mapping to support exploration decisions.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Aramco EXPEC",
+        "AAPG Middle East"
+      ],
+      "gcc_context": "Critical for exploration at Aramco, ADNOC, QatarEnergy. Advanced degrees (MS/PhD) typical. Highly specialized role."
+    },
+    {
+      "id": "HLT-011",
+      "title": "Radiologist",
+      "category": "healthcare",
+      "employment_gcc": 5500,
+      "median_pay_usd": 285000,
+      "education_required": "Doctoral or professional degree",
+      "job_outlook_percent": 9.0,
+      "description": "Diagnose and treat diseases and injuries using medical imaging techniques including X-rays, CT, MRI, ultrasound, and nuclear medicine. Among the highest-paid medical specialists in the GCC.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Commission for Health Specialties"
+      ],
+      "gcc_context": "Severe shortage in some GCC states. Teleradiology emerging. Subspecialization (interventional, neuroradiology) commands premium."
+    },
+    {
+      "id": "HLT-012",
+      "title": "Dietitian / Nutritionist",
+      "category": "healthcare",
+      "employment_gcc": 6000,
+      "median_pay_usd": 38000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 11.0,
+      "description": "Assess nutritional needs, develop meal plans, and counsel patients on healthy eating habits. Increasingly in demand due to rising diabetes and obesity rates in GCC populations.",
+      "primary_country": "UAE",
+      "sources": [
+        "UAE MOHAP"
+      ],
+      "gcc_context": "Diabetes prevalence among highest globally in GCC. Hospital, sports, and wellness sectors all hiring."
+    },
+    {
+      "id": "HSP-009",
+      "title": "Pastry Chef / Baker",
+      "category": "hospitality",
+      "employment_gcc": 22000,
+      "median_pay_usd": 22000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 9.0,
+      "description": "Prepare baked goods, pastries, and desserts for hotels, restaurants, bakeries, and catering companies. Combine traditional Arabic sweets expertise with international patisserie skills.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Hospitality"
+      ],
+      "gcc_context": "Growing demand with luxury hotel openings. Arabic pastry skills (baklava, kunafa) are highly valued in the GCC market."
+    },
+    {
+      "id": "HSP-010",
+      "title": "Spa Therapist",
+      "category": "hospitality",
+      "employment_gcc": 15000,
+      "median_pay_usd": 18000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 12.0,
+      "description": "Provide massage, beauty treatments, and wellness therapies in hotel spas, day spas, and wellness centers. Serve the GCC's growing wellness tourism and luxury hospitality sector.",
+      "primary_country": "UAE",
+      "sources": [
+        "SpaFinder",
+        "Hays Hospitality"
+      ],
+      "gcc_context": "Luxury hotel spas ubiquitous in GCC. International certifications (CIBTAC, CIDESCO) preferred. Therapist visas from Philippines, Thailand, Indonesia."
+    },
+    {
+      "id": "RTL-006",
+      "title": "Merchandise Buyer / Purchasing Agent",
+      "category": "retail",
+      "employment_gcc": 8000,
+      "median_pay_usd": 58000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 7.0,
+      "description": "Buy merchandise for resale to consumers, select suppliers, negotiate contracts, and determine inventory levels. Source products globally for the GCC's diverse and demanding retail market.",
+      "primary_country": "UAE",
+      "sources": [
+        "Majid Al Futtaim"
+      ],
+      "gcc_context": "Critical for luxury and fashion retail. International sourcing expertise required. Dubai as regional distribution hub."
+    },
+    {
+      "id": "LOG-008",
+      "title": "Logistics Coordinator",
+      "category": "logistics",
+      "employment_gcc": 22000,
+      "median_pay_usd": 38000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 9.0,
+      "description": "Coordinate and monitor supply chain operations including transportation, warehousing, inventory management, and order processing. Ensure timely delivery of goods across the GCC's logistics network.",
+      "primary_country": "UAE",
+      "sources": [
+        "Hays Logistics"
+      ],
+      "gcc_context": "Key operational role in Dubai's logistics sector. Multitasking and IT skills essential. Arabic/English bilingual advantage."
+    },
+    {
+      "id": "EDU-006",
+      "title": "Vocational Trainer",
+      "category": "education",
+      "employment_gcc": 12000,
+      "median_pay_usd": 45000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 10.0,
+      "description": "Teach practical skills in technical and vocational fields including automotive, electrical, plumbing, welding, and IT. Support GCC nationalization efforts by training local workers in in-demand trades.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "TVTC Saudi",
+        "Abu Dhabi TVET"
+      ],
+      "gcc_context": "TVTC Saudi Arabia and Abu Dhabi TVET investing heavily. Critical for Saudization and Emiratization goals."
+    },
+    {
+      "id": "GOV-006",
+      "title": "Customs Officer",
+      "category": "government",
+      "employment_gcc": 18000,
+      "median_pay_usd": 42000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 5.0,
+      "description": "Inspect goods and baggage entering and leaving the country, enforce customs regulations, collect duties, and prevent smuggling. Manage the flow of goods through GCC customs points.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "Saudi Customs",
+        "Dubai Customs"
+      ],
+      "gcc_context": "Reserved for nationals. Digital customs systems (Fasah) modernizing the role. GCC customs union facilitates intra-regional trade."
+    },
+    {
+      "id": "UTL-001",
+      "title": "Water Treatment Plant Operator",
+      "category": "utilities",
+      "employment_gcc": 12000,
+      "median_pay_usd": 35000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 7.0,
+      "description": "Operate and maintain desalination plants and water treatment facilities that provide fresh water in the GCC's arid climate. Monitor equipment, test water quality, and ensure continuous supply.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "SWCC Saudi",
+        "DEWA Dubai"
+      ],
+      "gcc_context": "Saudi SWCC is world's largest desalination operator. Water security critical priority for all GCC states. Specialized training required."
+    },
+    {
+      "id": "TEL-001",
+      "title": "Telecommunications Engineer",
+      "category": "telecommunications",
+      "employment_gcc": 18000,
+      "median_pay_usd": 75000,
+      "education_required": "Bachelor's degree",
+      "job_outlook_percent": 8.0,
+      "description": "Design and oversee telecommunications systems including 5G networks, fiber optics, satellite communications, and data centers. Support the GCC's ambition to be among the world's most connected regions.",
+      "primary_country": "UAE",
+      "sources": [
+        "Etisalat",
+        "STC",
+        "Ooredoo"
+      ],
+      "gcc_context": "5G rollout, smart city infrastructure driving demand. Etisalat, STC, Zain, Ooredoo major employers. CCIE certification valued."
+    },
+    {
+      "id": "TEL-002",
+      "title": "Telecom Tower Technician",
+      "category": "telecommunications",
+      "employment_gcc": 15000,
+      "median_pay_usd": 22000,
+      "education_required": "Postsecondary/Associate",
+      "job_outlook_percent": 7.0,
+      "description": "Install, maintain, and repair telecommunications equipment on cell towers and rooftops. Ensure continuous operation of mobile networks across the GCC's expanding 5G infrastructure.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "STC",
+        "Mobily"
+      ],
+      "gcc_context": "Physically demanding, height work. Large South Asian workforce. Safety training mandatory for tower climbing."
+    },
+    {
+      "id": "FDB-001",
+      "title": "Food Processing Worker",
+      "category": "food-processing",
+      "employment_gcc": 45000,
+      "median_pay_usd": 10800,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 5.0,
+      "description": "Operate equipment to process, package, and preserve food products including dairy, meat, baked goods, and beverages. Work in the GCC's growing food manufacturing sector focused on import substitution.",
+      "primary_country": "Saudi Arabia",
+      "sources": [
+        "SFDA Saudi",
+        "GASTAT 2024"
+      ],
+      "gcc_context": "Food security priority driving investment in local food production. Almarai, Al Safi, and others major employers."
+    },
+    {
+      "id": "BPO-001",
+      "title": "Call Center Agent",
+      "category": "bpo",
+      "employment_gcc": 85000,
+      "median_pay_usd": 16800,
+      "education_required": "High school diploma or equivalent",
+      "job_outlook_percent": 4.0,
+      "description": "Handle customer inquiries, complaints, and service requests via telephone, email, or chat for banks, telecom companies, airlines, and government agencies. Work in the GCC's large customer service sector.",
+      "primary_country": "UAE",
+      "sources": [
+        "GulfTalent",
+        "UAE FCSA 2024"
+      ],
+      "gcc_context": "Major operations in Dubai Internet City and DSO. Arabic + English bilingual agents earn premium. Some roles being offshored."
+    }
+  ]
+}

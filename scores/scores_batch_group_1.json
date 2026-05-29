@@ -1,0 +1,627 @@
+[
+  {
+    "slug": "uk_registered_nurse",
+    "exposure": 4,
+    "rationale": "Nursing requires significant hands-on patient care, physical presence, and real-time clinical judgment that AI cannot replicate. However, AI can assist with documentation, medication monitoring, and diagnostics, potentially streamlining some information-processing aspects. The core work remains deeply physical and interpersonal."
+  },
+  {
+    "slug": "uk_care_worker",
+    "exposure": 2,
+    "rationale": "Care work is overwhelmingly physical and interpersonal, involving personal care, feeding, bathing, and emotional support for vulnerable individuals. AI has virtually no ability to perform these hands-on tasks, though it may help with scheduling and care plan documentation."
+  },
+  {
+    "slug": "uk_gp_doctor",
+    "exposure": 6,
+    "rationale": "GPs combine significant face-to-face patient interaction with substantial diagnostic reasoning and documentation. AI is already being used for symptom checking, initial triage, and documentation, but the core of GP work involves physical examination, patient trust, and nuanced clinical judgment that resists full automation."
+  },
+  {
+    "slug": "uk_hospital_doctor",
+    "exposure": 5,
+    "rationale": "Hospital consultants lead clinical teams and perform complex diagnoses and procedures requiring physical presence and hands-on skill. AI can assist with diagnostic imaging analysis, research, and documentation, but the core clinical work involves irreplaceable human judgment and physical intervention."
+  },
+  {
+    "slug": "uk_pharmacist",
+    "exposure": 6,
+    "rationale": "Pharmacy work involves dispensing medications and patient consultations that require a physical presence, but a growing portion involves digital prescription processing, drug interaction checking, and medication reviews that AI can handle increasingly well. Automated dispensing systems are also reducing manual tasks."
+  },
+  {
+    "slug": "uk_physiotherapist",
+    "exposure": 4,
+    "rationale": "Physiotherapy is primarily physical, involving hands-on treatment, exercise guidance, and rehabilitation programmes delivered in person. AI can help with treatment planning, progress tracking, and home exercise apps, but the core therapeutic relationship and physical intervention remain human-dependent."
+  },
+  {
+    "slug": "uk_healthcare_assistant",
+    "exposure": 2,
+    "rationale": "HCAs perform essential hands-on patient care including washing, dressing, feeding, and vital sign monitoring. This work is almost entirely physical and requires human presence and empathy. AI cannot meaningfully replace any core HCA tasks."
+  },
+  {
+    "slug": "uk_social_worker",
+    "exposure": 4,
+    "rationale": "Social work is deeply interpersonal, involving face-to-face assessments, building trust with vulnerable families, and making nuanced judgments about child and adult safety. AI can assist with documentation, case note summarisation, and resource matching, but the core relational and observational work requires human presence."
+  },
+  {
+    "slug": "uk_paramedic",
+    "exposure": 3,
+    "rationale": "Paramedics work in high-pressure emergency environments requiring rapid physical intervention, clinical assessment, and patient stabilisation at unpredictable locations. AI may assist with triage protocols and documentation, but the core emergency care work is fundamentally physical and real-time."
+  },
+  {
+    "slug": "uk_occupational_therapist",
+    "exposure": 4,
+    "rationale": "Occupational therapy involves hands-on assessment and guidance to help people perform daily activities, requiring physical presence and personalised interaction. AI can help with assessment tools and home modification planning, but cannot deliver the core therapeutic intervention."
+  },
+  {
+    "slug": "uk_midwife",
+    "exposure": 3,
+    "rationale": "Midwifery is intensely physical and personal, requiring presence during labour and childbirth, hands-on clinical skills, and emotional support. AI may assist with foetal monitoring and record-keeping, but the core of midwifery care is irreducibly human and physical."
+  },
+  {
+    "slug": "uk_dental_practitioner",
+    "exposure": 4,
+    "rationale": "Dental work involves precise physical procedures performed directly in patients' mouths, requiring manual dexterity and clinical judgment. AI can assist with imaging analysis and treatment planning, but cannot perform hands-on dental procedures. Administrative tasks may be partially automated."
+  },
+  {
+    "slug": "uk_psychologist",
+    "exposure": 5,
+    "rationale": "Clinical psychology involves therapeutic relationships, psychological assessments, and therapy delivery that depend on human empathy, trust-building, and nuanced interpretation. AI chatbots and assessment tools are emerging, but therapeutic alliance and complex case formulation remain deeply human skills."
+  },
+  {
+    "slug": "uk_software_developer",
+    "exposure": 9,
+    "rationale": "Software development is almost entirely digital work done on computers. AI coding assistants like GitHub Copilot are already dramatically accelerating development and handling routine coding tasks. While complex architectural decisions and creative problem-solving remain human strengths, a large portion of coding work is being reshaped by AI."
+  },
+  {
+    "slug": "uk_it_project_manager",
+    "exposure": 7,
+    "rationale": "IT project management involves planning, stakeholder communication, risk management, and team coordination. Much of this work is digital and communication-based. AI can assist with scheduling, status reporting, risk analysis, and documentation, though human leadership, negotiation, and team dynamics management remain critical."
+  },
+  {
+    "slug": "uk_cybersecurity_specialist",
+    "exposure": 8,
+    "rationale": "Cybersecurity work is highly technical and digital, involving threat monitoring, vulnerability assessment, incident response, and security architecture design. AI is already being deployed for threat detection and automated response, and is rapidly improving at security analysis. Human judgment remains important for strategic security decisions."
+  },
+  {
+    "slug": "uk_data_scientist",
+    "exposure": 9,
+    "rationale": "Data science is fundamentally a knowledge-work discipline performed entirely on computers. AI is increasingly capable of data analysis, pattern recognition, model building, and insight generation. While domain expertise and problem framing remain valuable, the core technical work of data science is being rapidly reshaped by AI tools."
+  },
+  {
+    "slug": "uk_it_support_technician",
+    "exposure": 7,
+    "rationale": "IT support involves troubleshooting technical issues through helpdesks and remote or on-site assistance. A growing portion is handled through chatbots, self-service portals, and remote diagnostic tools. However, hardware repairs and complex on-site troubleshooting still require physical presence."
+  },
+  {
+    "slug": "uk_it_director",
+    "exposure": 7,
+    "rationale": "IT leadership involves strategic planning, stakeholder management, budgeting, and organisational decision-making. Much of this is communication and analysis work done digitally. AI can assist with reporting, trend analysis, and strategic planning tools, but executive decision-making and relationship management remain human skills."
+  },
+  {
+    "slug": "uk_web_designer",
+    "exposure": 8,
+    "rationale": "Web design is creative digital work that AI is increasingly capable of performing. AI tools can now generate complete website designs, layouts, and visual elements from text prompts. While top-tier creative direction and user experience nuance remain human strengths, much of the production work is being automated."
+  },
+  {
+    "slug": "uk_network_engineer",
+    "exposure": 7,
+    "rationale": "Network engineering involves designing, implementing, and maintaining computer networks. Much of this work is highly technical and digital, with AI increasingly capable of network monitoring, automated configuration, and troubleshooting. Physical installation work provides some barrier, but the knowledge component is highly exposed."
+  },
+  {
+    "slug": "uk_business_analyst",
+    "exposure": 8,
+    "rationale": "Business analysis involves requirements gathering, process analysis, documentation, and stakeholder communication that is almost entirely digital and knowledge-based. AI can already generate requirements documents, analyse business processes, and produce detailed reports, making this work highly exposed."
+  },
+  {
+    "slug": "uk_database_admin",
+    "exposure": 8,
+    "rationale": "Database administration involves managing, optimising, and maintaining database systems. Cloud-based managed databases and AI-powered monitoring tools are increasingly automating routine DBA tasks like performance tuning, backup management, and query optimisation. Strategic architecture work remains, but operational tasks are highly exposed."
+  },
+  {
+    "slug": "uk_accountant",
+    "exposure": 7,
+    "rationale": "Accounting involves substantial data processing, reconciliation, and report preparation that is highly digital and increasingly automated by AI. Cloud accounting software and AI tools are already handling bookkeeping, tax calculations, and financial analysis. Client relationships and complex advisory work remain human domains, but routine compliance work is being reshaped."
+  },
+  {
+    "slug": "uk_financial_manager",
+    "exposure": 7,
+    "rationale": "Financial management involves analysis, forecasting, reporting, and strategic decision support. Much of this is digital analytical work that AI can increasingly perform, from financial modelling to risk assessment. However, leadership, stakeholder influence, and high-stakes judgment remain critical human contributions."
+  },
+  {
+    "slug": "uk_solicitor",
+    "exposure": 7,
+    "rationale": "Legal work involves document drafting, case research, contract analysis, and client advisory that are increasingly being automated by AI. Legal AI tools can now review contracts, conduct legal research, and draft documents at scale. However, court advocacy, complex negotiation, and client relationships require human skills."
+  },
+  {
+    "slug": "uk_investment_analyst",
+    "exposure": 8,
+    "rationale": "Investment analysis is highly quantitative, involving financial modelling, market research, and report writing that AI can perform increasingly well. Algorithmic trading and AI-powered research tools are already reshaping the industry. Human judgment on strategic decisions and client relationships retains value, but core analytical work is exposed."
+  },
+  {
+    "slug": "uk_management_consultant",
+    "exposure": 7,
+    "rationale": "Management consulting involves research, analysis, strategy development, and presentation creation that are predominantly digital knowledge work. AI can assist with market research, data analysis, and report generation. However, client relationship management, organisational influence, and nuanced problem diagnosis remain human strengths."
+  },
+  {
+    "slug": "uk_tax_expert",
+    "exposure": 7,
+    "rationale": "Tax advisory involves navigating complex regulations, preparing returns, and advising clients on tax strategy. AI is increasingly capable of tax computation, form completion, and regulatory research. However, complex cross-border planning and client negotiation require human expertise and trust."
+  },
+  {
+    "slug": "uk_auditor",
+    "exposure": 7,
+    "rationale": "Auditing involves examining financial records, assessing controls, and verifying compliance. Much of this is systematic review of digital records that AI can increasingly automate through continuous auditing and anomaly detection. However, professional skepticism, client interviews, and judgment on complex matters remain human skills."
+  },
+  {
+    "slug": "uk_bookkeeper",
+    "exposure": 9,
+    "rationale": "Bookkeeping involves recording transactions, reconciling accounts, and producing routine financial reports. This is highly structured, repetitive digital work that AI-powered accounting software is rapidly automating end-to-end. Cloud-based tools can already categorise transactions, match invoices, and generate reports with minimal human input."
+  },
+  {
+    "slug": "uk_actuary",
+    "exposure": 8,
+    "rationale": "Actuarial work involves complex statistical modelling, risk assessment, and financial forecasting using specialised mathematical techniques. This is highly analytical digital work where AI and machine learning can increasingly perform sophisticated modelling. Domain expertise and regulatory communication retain value, but computational work is exposed."
+  },
+  {
+    "slug": "uk_secondary_teacher",
+    "exposure": 5,
+    "rationale": "Secondary teaching involves lesson planning, instruction, assessment, and classroom management. AI can assist with lesson planning, resource creation, marking, and administrative tasks. However, the core work of inspiring students, managing classroom dynamics, and providing personalised guidance requires human presence and relationship-building."
+  },
+  {
+    "slug": "uk_primary_teacher",
+    "exposure": 5,
+    "rationale": "Primary teaching involves delivering a broad curriculum while managing young children's behaviour, development, and wellbeing. AI can help with planning and resource creation, but the core of primary teaching requires physical presence, emotional intelligence, and the ability to manage a classroom of young children in real time."
+  },
+  {
+    "slug": "uk_teaching_assistant",
+    "exposure": 4,
+    "rationale": "Teaching assistants support classroom teachers by working directly with students, providing one-on-one help, and managing behaviour. This is primarily interpersonal work requiring physical presence in schools. AI may help with preparation, but cannot provide the hands-on student support that defines the role."
+  },
+  {
+    "slug": "uk_head_teacher",
+    "exposure": 5,
+    "rationale": "Head teachers lead schools, managing staff, budgets, strategy, and stakeholder relationships. Much of this work involves leadership, communication, and organisational management that requires human judgment. AI can assist with data analysis, reporting, and administrative tasks, but school leadership remains fundamentally human."
+  },
+  {
+    "slug": "uk_university_lecturer",
+    "exposure": 6,
+    "rationale": "University lecturing involves teaching, research, and academic administration. AI is already impacting research assistance, content creation, and assessment marking. However, high-level research supervision, mentoring, and advanced critical thinking guidance remain human domains. Online delivery faces higher AI exposure than in-person."
+  },
+  {
+    "slug": "uk_early_years_educator",
+    "exposure": 3,
+    "rationale": "Early years education involves caring for and developing very young children through play, activities, and personal care. This is deeply physical and interpersonal work requiring constant human presence, supervision, and emotional responsiveness. AI has virtually no capacity to replace these functions."
+  },
+  {
+    "slug": "uk_further_education_teacher",
+    "exposure": 5,
+    "rationale": "FE teaching involves instructing older students and adults in vocational and academic subjects. AI can assist with content creation, assessment, and administrative tasks. However, practical skill demonstration, workplace readiness coaching, and adult learner motivation require human teachers."
+  },
+  {
+    "slug": "uk_special_educational_needs_coordinator",
+    "exposure": 4,
+    "rationale": "SEN coordination involves assessing individual needs, designing personalised learning plans, and supporting students with diverse disabilities. This requires deep human observation, empathy, and adaptive interaction tailored to each child's unique needs. AI may assist with documentation but cannot replace the specialist human judgment."
+  },
+  {
+    "slug": "uk_higher_level_teaching_assistant",
+    "exposure": 4,
+    "rationale": "HLTAs deliver teaching sessions, assess student progress, and support curriculum delivery under teacher supervision. While they help with planning and small group teaching, their core work involves direct student interaction requiring presence, adaptability, and relational skills that AI cannot replicate."
+  },
+  {
+    "slug": "uk_childminder",
+    "exposure": 2,
+    "rationale": "Childminding involves caring for children in a home setting, including supervision, meals, activities, and personal care. This is entirely physical and interpersonal work requiring constant human presence and attention to young children's safety and needs. AI cannot substitute for any core childminding function."
+  },
+  {
+    "slug": "uk_builder_construction",
+    "exposure": 2,
+    "rationale": "Construction building is physically demanding manual labour involving building structures on-site with tools and materials. AI-powered equipment may assist, but the core work of physical construction requires human labour, skill, and on-site adaptability in unpredictable environments."
+  },
+  {
+    "slug": "uk_electrician",
+    "exposure": 3,
+    "rationale": "Electrical work involves installing, maintaining, and repairing electrical systems in buildings. It requires physical presence, manual dexterity, troubleshooting skills, and adherence to safety regulations. AI may help with diagnostics and planning, but the hands-on work in varied physical environments remains irreplaceable."
+  },
+  {
+    "slug": "uk_plumber",
+    "exposure": 3,
+    "rationale": "Plumbing involves installing and repairing water, heating, and drainage systems in homes and buildings. It requires physical presence in varied environments, problem-solving in real-time, and manual skills. AI has minimal impact on the core physical work, though it may help with scheduling and parts ordering."
+  },
+  {
+    "slug": "uk_carpenter_joiner",
+    "exposure": 2,
+    "rationale": "Carpentry and joinery involve cutting, shaping, and installing wood structures and fittings. This is skilled manual work requiring precision, physical strength, and on-site problem-solving. AI may assist with design software, but the core craft is entirely physical and resistant to automation."
+  },
+  {
+    "slug": "uk_quantity_surveyor",
+    "exposure": 6,
+    "rationale": "Quantity surveying involves cost estimation, project budgeting, and contract management. Much of this is analytical and digital work involving spreadsheets, measurements, and documentation. AI can increasingly assist with cost estimation, take-off measurements, and reporting, though site visits and client negotiation retain physical and interpersonal elements."
+  },
+  {
+    "slug": "uk_civil_engineer",
+    "exposure": 6,
+    "rationale": "Civil engineering combines site work with substantial digital design, analysis, and planning. AI is increasingly used in structural analysis, design optimisation, and project simulation. However, site supervision, physical inspections, and stakeholder management retain a significant non-digital component."
+  },
+  {
+    "slug": "uk_bricklayer",
+    "exposure": 2,
+    "rationale": "Bricklaying is skilled manual labour involving physically placing and mortar-setting bricks to build walls and structures. While robotic bricklayers exist experimentally, the vast majority of this work remains entirely physical, requiring human skill, adaptability, and on-site presence."
+  },
+  {
+    "slug": "uk_construction_project_manager",
+    "exposure": 5,
+    "rationale": "Construction project management involves planning, coordinating trades, managing budgets, and overseeing on-site progress. A significant portion involves digital tools for scheduling and reporting, but regular site presence, resolving on-site issues, and managing diverse teams of workers remains deeply physical and interpersonal."
+  },
+  {
+    "slug": "uk_architect",
+    "exposure": 7,
+    "rationale": "Architecture involves design, technical drawing, planning applications, and client consultation. AI is increasingly capable of generating building designs, optimising layouts, and producing technical drawings. However, client relationships, site analysis, navigating planning regulations, and construction oversight retain important human elements."
+  },
+  {
+    "slug": "uk_painter_decorator",
+    "exposure": 2,
+    "rationale": "Painting and decorating involves preparing surfaces and applying paint, wallpaper, and finishes in homes and buildings. This is entirely physical manual work requiring human skill, attention to detail, and on-site presence. AI has virtually no relevance to the core work."
+  },
+  {
+    "slug": "uk_retail_manager",
+    "exposure": 5,
+    "rationale": "Retail management involves staff management, stock control, customer service oversight, and sales targets. AI can assist with inventory management, scheduling, sales analytics, and reporting, but staff leadership, handling customer complaints, and managing a physical store environment require human presence."
+  },
+  {
+    "slug": "uk_retail_assistant",
+    "exposure": 4,
+    "rationale": "Retail assistants serve customers, handle transactions, stock shelves, and maintain store appearance in physical shops. While self-checkout and online retail are reducing demand, in-store customer service requires human presence. AI-powered checkout and inventory systems may reduce headcount needs."
+  },
+  {
+    "slug": "uk_chef",
+    "exposure": 3,
+    "rationale": "Chefs prepare food in professional kitchens, requiring culinary skill, creativity, physical coordination, and the ability to work under pressure. AI may assist with recipe development and kitchen management systems, but the core work of cooking is physical, sensory, and deeply human."
+  },
+  {
+    "slug": "uk_hotel_manager",
+    "exposure": 5,
+    "rationale": "Hotel management involves overseeing operations, staff, guest relations, and business performance. AI can assist with booking systems, revenue management, and analytics, but guest relations, staff management, and resolving complex on-site issues require human presence and interpersonal skills."
+  },
+  {
+    "slug": "uk_restaurant_manager",
+    "exposure": 5,
+    "rationale": "Restaurant management involves coordinating kitchen and front-of-house staff, managing inventory, and ensuring customer satisfaction. AI can help with scheduling, stock management, and reservation systems, but the fast-paced physical environment and direct customer interaction require human oversight."
+  },
+  {
+    "slug": "uk_bar_staff",
+    "exposure": 3,
+    "rationale": "Bar work involves preparing and serving drinks, handling payments, and creating a welcoming atmosphere for customers. This is physical, social work requiring presence and interpersonal skills. Automated drink dispensers exist but the social experience keeps bars human-dominated."
+  },
+  {
+    "slug": "uk_kitchen_assistant",
+    "exposure": 2,
+    "rationale": "Kitchen assistants perform food preparation, cleaning, and basic cooking tasks in commercial kitchens. This is physical work requiring presence in a kitchen environment. AI has no relevance to the core tasks of chopping, cleaning, and preparing food."
+  },
+  {
+    "slug": "uk_waiter_waitress",
+    "exposure": 3,
+    "rationale": "Waiting tables involves taking orders, serving food, and providing customer service in restaurants. This is physical, social work requiring presence and adaptability. While some restaurants use ordering apps, the personal service element remains central to the dining experience."
+  },
+  {
+    "slug": "uk_shopkeeper",
+    "exposure": 4,
+    "rationale": "Shopkeepers manage independent retail businesses, serving customers, managing stock, and overseeing operations. AI can assist with inventory systems and online presence, but customer relationships and the day-to-day running of a physical shop require human presence."
+  },
+  {
+    "slug": "uk_customer_service",
+    "exposure": 7,
+    "rationale": "Customer service involves handling enquiries, complaints, and requests via phone, email, and chat. Much of this is digital communication work that AI chatbots and automated systems are increasingly handling. While complex escalations remain human, a large portion of routine customer service is being automated."
+  },
+  {
+    "slug": "uk_mechanical_engineer",
+    "exposure": 6,
+    "rationale": "Mechanical engineering involves design, analysis, testing, and manufacturing oversight. A large portion is digital CAD work, simulations, and analysis that AI can increasingly assist with. However, prototyping, physical testing, and factory floor supervision retain significant non-digital components."
+  },
+  {
+    "slug": "uk_production_operative",
+    "exposure": 4,
+    "rationale": "Production operatives work on factory assembly lines performing repetitive physical tasks. Industrial automation and robotics have long affected this work. AI-driven quality inspection and adaptive manufacturing are accelerating change, but many tasks still require human dexterity and adaptability on the factory floor."
+  },
+  {
+    "slug": "uk_electrical_engineer",
+    "exposure": 6,
+    "rationale": "Electrical engineering involves circuit design, system analysis, and project management, much of which is digital work using specialised software. AI can assist with design optimisation, testing, and documentation. However, hardware prototyping, installation supervision, and site work retain physical elements."
+  },
+  {
+    "slug": "uk_ welder",
+    "exposure": 3,
+    "rationale": "Welding involves joining metal parts using heat and specialised equipment. It is skilled manual work requiring physical presence, dexterity, and safety awareness. Robotic welding exists in manufacturing but much construction and repair welding remains human-dependent due to varied conditions."
+  },
+  {
+    "slug": "uk_hgv_driver",
+    "exposure": 4,
+    "rationale": "HGV driving involves physically operating heavy goods vehicles to transport freight over long distances. Autonomous truck technology is advancing but regulatory, safety, and infrastructure barriers mean human drivers will remain essential for years. However, the threat of automation is real and the timeline may be shorter than many physical jobs."
+  },
+  {
+    "slug": "uk_warehouse_operative",
+    "exposure": 4,
+    "rationale": "Warehouse work involves picking, packing, and moving goods in distribution centres. Robotics and AI-driven warehouse automation are rapidly advancing, with companies like Amazon deploying extensive robotic systems. However, handling varied products and irregular situations still requires human adaptability."
+  },
+  {
+    "slug": "uk_delivery_driver",
+    "exposure": 4,
+    "rationale": "Delivery driving involves transporting goods to homes and businesses, requiring navigation, parking, and hand-delivery. Autonomous delivery vehicles are being tested but last-mile delivery in complex urban environments remains highly dependent on human drivers for the foreseeable future."
+  },
+  {
+    "slug": "uk_bus_driver",
+    "exposure": 3,
+    "rationale": "Bus driving involves operating passenger vehicles on fixed routes, requiring concentration, safety awareness, and customer interaction. Autonomous buses are being trialled but widespread deployment faces regulatory, safety, and public acceptance barriers. The physical operation and passenger management remain human tasks."
+  },
+  {
+    "slug": "uk_taxi_driver",
+    "exposure": 4,
+    "rationale": "Taxi and private hire driving involves transporting passengers to destinations, requiring navigation skills and customer service. Ride-hailing apps have already disrupted the industry, and autonomous taxis are being tested in several cities. However, human drivers remain dominant for now due to regulatory and trust issues."
+  },
+  {
+    "slug": "uk_logistics_manager",
+    "exposure": 6,
+    "rationale": "Logistics management involves planning and coordinating the movement of goods, managing supply chains, and optimising transportation routes. Much of this is analytical work using digital systems that AI can increasingly enhance through route optimisation, demand forecasting, and inventory management."
+  },
+  {
+    "slug": "uk_police_officer",
+    "exposure": 3,
+    "rationale": "Policing involves patrolling, investigating crimes, enforcing laws, and maintaining public order. It requires physical presence, interpersonal skills, and the ability to handle unpredictable and potentially dangerous situations. AI can assist with crime analysis and administrative tasks but cannot replace officers on the street."
+  },
+  {
+    "slug": "uk_firefighter",
+    "exposure": 1,
+    "rationale": "Firefighting is among the most physical and dangerous occupations, requiring rapid response to emergencies, operating equipment in hazardous environments, and rescuing people. AI may assist with incident command planning and equipment management, but the core work of entering burning buildings and physical rescue is irreplaceably human."
+  },
+  {
+    "slug": "uk_local_government_officer",
+    "exposure": 6,
+    "rationale": "Local government officers handle administrative functions, service delivery, policy implementation, and community engagement. Much of this is information processing, form handling, and communication work that AI can increasingly assist with or automate. However, community-facing roles and complex case management retain human elements."
+  },
+  {
+    "slug": "uk_prison_officer",
+    "exposure": 2,
+    "rationale": "Prison officers maintain security and order in correctional facilities, supervise inmates, and support rehabilitation. This is physically and psychologically demanding work requiring direct human presence, conflict management, and interpersonal skills in challenging environments. AI cannot substitute for any core function."
+  },
+  {
+    "slug": "uk_armed_forces",
+    "exposure": 2,
+    "rationale": "Armed forces personnel perform physically demanding roles including combat, logistics, engineering, and support services in varied and often dangerous environments. AI and autonomous systems are increasingly used in surveillance and weaponry, but the core of military operations remains physical and requires human judgment in unpredictable situations."
+  },
+  {
+    "slug": "uk_graphic_designer",
+    "exposure": 8,
+    "rationale": "Graphic design is creative digital work that AI image generation and design tools are rapidly transforming. Tools like Midjourney, DALL-E, and Canva's AI features can now produce professional-quality designs from text prompts. While top-tier creative direction remains valuable, much production-level design work is being reshaped."
+  },
+  {
+    "slug": "uk_marketing_manager",
+    "exposure": 7,
+    "rationale": "Marketing management involves campaign planning, market analysis, brand strategy, and team leadership. AI is increasingly handling data analysis, content generation, audience targeting, and performance measurement. Human creativity and strategic judgment remain important, but the operational aspects are highly exposed."
+  },
+  {
+    "slug": "uk_journalist",
+    "exposure": 8,
+    "rationale": "Journalism involves researching, writing, and editing news content. AI can already generate news articles, summaries, and reports, particularly for routine topics like earnings, sports, and weather. Investigative journalism and original reporting retain value, but much routine content production is being automated."
+  },
+  {
+    "slug": "uk_public_relations",
+    "exposure": 7,
+    "rationale": "PR work involves media relations, strategy development, content creation, and stakeholder communication. AI can assist with press release drafting, media monitoring, content creation, and analytics. However, relationship-building with journalists and clients, and crisis management judgment remain deeply human skills."
+  },
+  {
+    "slug": "uk_digital_marketer",
+    "exposure": 8,
+    "rationale": "Digital marketing involves content creation, social media management, SEO, paid advertising, and analytics. AI tools are already automating ad optimisation, content generation, A/B testing, and audience segmentation. The digital nature of the work and the rapid advancement of AI marketing tools make this highly exposed."
+  },
+  {
+    "slug": "uk_ UX_designer",
+    "exposure": 8,
+    "rationale": "UX/UI design involves creating user interfaces and experiences for digital products. This is entirely screen-based creative work that AI tools are increasingly capable of performing through automated layout generation, design systems, and user testing analysis. Complex problem-solving retains value but production work is exposed."
+  },
+  {
+    "slug": "uk_office_manager",
+    "exposure": 6,
+    "rationale": "Office management involves overseeing administrative functions, facilities, and office operations. AI can increasingly handle scheduling, document management, inventory ordering, and reporting. However, staff supervision, facilities coordination, and handling unexpected issues retain a significant human element."
+  },
+  {
+    "slug": "uk_personal_assistant",
+    "exposure": 6,
+    "rationale": "Personal assistants manage schedules, correspondence, travel arrangements, and administrative support. AI assistants are increasingly capable of scheduling, email management, travel booking, and document preparation. However, gatekeeping, relationship management, and handling sensitive or nuanced situations remain human strengths."
+  },
+  {
+    "slug": "uk_human_resources_manager",
+    "exposure": 6,
+    "rationale": "HR management involves recruitment, employee relations, policy development, and strategic workforce planning. AI is increasingly used in candidate screening, performance analytics, and HR administration. However, handling sensitive employee issues, disciplinary processes, and strategic culture-building require human judgment and interpersonal skills."
+  },
+  {
+    "slug": "uk_receptionist",
+    "exposure": 5,
+    "rationale": "Receptionists greet visitors, handle phone calls, manage appointments, and perform administrative tasks. AI-powered phone systems and visitor management technology are automating many functions. However, welcoming visitors, handling complex enquiries, and providing a human touch remain important in many settings."
+  },
+  {
+    "slug": "uk_call_centre_operator",
+    "exposure": 8,
+    "rationale": "Call centre work involves handling customer enquiries, complaints, and transactions over the phone. AI voice assistants and chatbots are rapidly replacing human agents for routine enquiries. While complex escalations remain human, the majority of volume-based call centre work is highly exposed to automation."
+  },
+  {
+    "slug": "uk_cleaner",
+    "exposure": 1,
+    "rationale": "Cleaning involves physically cleaning buildings, homes, and workplaces using equipment and cleaning products. This is entirely physical manual labour requiring human presence. Robotic vacuums exist for limited contexts, but general commercial and domestic cleaning remains deeply physical work."
+  },
+  {
+    "slug": "uk_chief_executive",
+    "exposure": 5,
+    "rationale": "Chief executives provide strategic leadership, make high-stakes decisions, manage stakeholder relationships, and set organisational direction. AI can assist with data analysis, reporting, and strategic modelling, but leadership, influence, negotiation, and judgment in ambiguous situations remain fundamentally human capabilities."
+  },
+  {
+    "slug": "uk_finance_director",
+    "exposure": 6,
+    "rationale": "Finance directors oversee financial strategy, reporting, compliance, and capital allocation. AI can increasingly handle financial analysis, forecasting, reporting, and risk modelling. However, board-level communication, strategic decision-making under uncertainty, and stakeholder management require human judgment and credibility."
+  },
+  {
+    "slug": "uk_marketing_director",
+    "exposure": 6,
+    "rationale": "Marketing directors set brand strategy, oversee campaigns, and drive business growth. AI is transforming marketing analytics, content generation, and customer targeting at the operational level. However, strategic brand judgment, creative vision, and executive leadership remain human domains."
+  },
+  {
+    "slug": "uk_scientist_researcher",
+    "exposure": 7,
+    "rationale": "Research scientists design experiments, analyse data, and develop new knowledge in their fields. AI is increasingly capable of literature review, data analysis, hypothesis generation, and even experimental design. However, laboratory work, originality, and the interpretive judgment to recognise novel findings remain human strengths."
+  },
+  {
+    "slug": "uk_estate_agent",
+    "exposure": 5,
+    "rationale": "Estate agents market properties, conduct viewings, negotiate sales, and manage transactions. Property portals have already digitised much of the marketing, and AI can assist with valuations and customer matching. However, viewings, negotiation, and guiding clients through complex transactions retain interpersonal elements."
+  },
+  {
+    "slug": "uk_lab_technician",
+    "exposure": 5,
+    "rationale": "Laboratory technicians conduct experiments, operate equipment, and analyse samples in research and clinical settings. Automated lab equipment and AI analysis tools are reducing manual work. However, equipment maintenance, sample handling, and troubleshooting in physical lab environments retain a significant non-digital component."
+  },
+  {
+    "slug": "uk_hr_advisor",
+    "exposure": 6,
+    "rationale": "HR advisors handle employee relations, policy guidance, recruitment support, and casework. AI can assist with policy queries, documentation, and candidate screening. However, handling sensitive employee issues, conflict resolution, and providing nuanced advice require human judgment and interpersonal skills."
+  },
+  {
+    "slug": "uk_town_planner",
+    "exposure": 6,
+    "rationale": "Town planning involves developing land use plans, assessing planning applications, and shaping urban development. AI can assist with data analysis, scenario modelling, and GIS mapping. However, stakeholder consultation, site visits, negotiation with developers, and navigating political considerations retain significant human elements."
+  },
+  {
+    "slug": "uk_farmer",
+    "exposure": 3,
+    "rationale": "Farming involves managing agricultural operations, caring for livestock, and cultivating crops. Precision agriculture technology and AI-driven monitoring are transforming the industry. However, the work remains predominantly outdoors and physical, requiring hands-on animal care, machinery operation, and adaptability to weather and conditions."
+  },
+  {
+    "slug": "uk_farm_worker",
+    "exposure": 2,
+    "rationale": "Farm workers perform manual tasks in agriculture including planting, harvesting, animal care, and machinery operation. This is outdoor physical labour in varied conditions. While farm technology advances, the core work remains deeply physical and human-dependent."
+  },
+  {
+    "slug": "uk_landscape_gardener",
+    "exposure": 2,
+    "rationale": "Gardening and landscape design involves physical outdoor work planting, maintaining, and designing gardens and green spaces. While AI tools can assist with design planning, the vast majority of the work involves hands-on physical labour that requires human presence and skill."
+  },
+  {
+    "slug": "uk_environmental_professional",
+    "exposure": 6,
+    "rationale": "Environmental professionals conduct assessments, analyse data, develop policies, and advise on sustainability. Much of this involves research, report writing, and data analysis that AI can assist with. However, fieldwork, site assessments, and stakeholder engagement retain significant non-digital components."
+  },
+  {
+    "slug": "uk_veterinarian",
+    "exposure": 4,
+    "rationale": "Veterinary surgeons diagnose and treat sick animals, perform surgery, and provide preventive care. This requires physical examination, surgical skill, and hands-on treatment of animals. AI can assist with imaging analysis and diagnostic tools, but the core clinical work remains physical and requires human-animal interaction."
+  },
+  {
+    "slug": "uk_veterinary_nurse",
+    "exposure": 3,
+    "rationale": "Veterinary nurses assist with animal care, surgery preparation, and clinical procedures. This is hands-on physical work requiring direct interaction with animals and veterinary teams. AI may help with administrative tasks but cannot replace the hands-on nursing care of animals."
+  },
+  {
+    "slug": "uk_fitness_instructor",
+    "exposure": 3,
+    "rationale": "Fitness instructors lead exercise classes and provide personal training, requiring physical demonstration, motivation, and real-time correction of form. AI fitness apps exist but cannot replicate the in-person motivation, personalised feedback, and human connection of live training."
+  },
+  {
+    "slug": "uk_sports_coach",
+    "exposure": 3,
+    "rationale": "Sports coaching involves training athletes, developing tactics, and providing motivation and feedback. This requires physical presence, observation, and interpersonal skills. AI can assist with performance analytics and video analysis, but the core coaching relationship is deeply human and physical."
+  },
+  {
+    "slug": "uk_hairdresser",
+    "exposure": 1,
+    "rationale": "Hairdressing involves cutting, styling, and treating hair. This is skilled manual work requiring physical dexterity, creativity, and direct personal interaction. AI has no capacity to perform hairdressing, and the social experience is central to the service."
+  },
+  {
+    "slug": "uk_beautician",
+    "exposure": 2,
+    "rationale": "Beauty therapy involves providing facial and body treatments, requiring physical touch, manual skill, and personal interaction. This is a service industry where the human element and physical treatment delivery are inseparable from the work itself."
+  },
+  {
+    "slug": "uk_dental_nurse",
+    "exposure": 3,
+    "rationale": "Dental nurses assist dentists during procedures, prepare instruments, and support patient care. This is hands-on clinical work requiring physical presence, instrument handling, and direct patient interaction. AI has no relevance to the core clinical assistance function."
+  },
+  {
+    "slug": "uk_radiographer",
+    "exposure": 5,
+    "rationale": "Radiographers operate imaging equipment and produce diagnostic images. AI is increasingly capable of analysing medical images and may eventually assist with image acquisition. However, patient positioning, equipment operation, and ensuring patient comfort and safety during scans remain physical and interpersonal tasks."
+  },
+  {
+    "slug": "uk_speech_therapist",
+    "exposure": 4,
+    "rationale": "Speech therapists assess and treat people with communication and swallowing difficulties. This involves direct one-on-one therapeutic interaction, observation, and personalised exercises. AI apps can supplement practice, but the core assessment and therapeutic relationship require human presence and expertise."
+  },
+  {
+    "slug": "gcc_OIL-001",
+    "exposure": 5,
+    "rationale": "Petroleum engineering involves reservoir analysis, drilling design, and production optimisation. Much of this is technical analysis using specialised software that AI can increasingly assist with. However, field supervision, wellsite operations, and decision-making under uncertainty in harsh physical environments retain a significant non-digital component. GCC Vision 2030 initiatives may accelerate AI adoption."
+  },
+  {
+    "slug": "gcc_OIL-002",
+    "exposure": 5,
+    "rationale": "Drilling engineering involves planning and overseeing well drilling operations, requiring technical analysis and on-site supervision. AI and digital twin technology are increasingly used in drilling optimisation and real-time monitoring. However, the physical oversight of drilling operations and emergency response remain human-dependent."
+  },
+  {
+    "slug": "gcc_OIL-003",
+    "exposure": 3,
+    "rationale": "Oil and gas field operators monitor and operate production equipment in oilfields and processing facilities. This is shift-based physical work requiring presence at remote facilities, equipment inspection, and hands-on operation. While SCADA and AI monitoring systems assist, the core operational work remains physical."
+  },
+  {
+    "slug": "gcc_OIL-004",
+    "exposure": 4,
+    "rationale": "Refinery process operators monitor and control refinery processes and equipment. Modern refineries use extensive automation and AI-driven process control, reducing manual intervention. However, equipment inspection, maintenance coordination, and emergency response require physical presence and human judgment."
+  },
+  {
+    "slug": "gcc_OIL-005",
+    "exposure": 6,
+    "rationale": "Reservoir engineering involves analysing subsurface data, modelling reservoir behaviour, and optimising extraction strategies. This is highly technical analytical work performed primarily on computers using specialised simulation software. AI is increasingly capable of reservoir modelling and production forecasting, making this role more digitally exposed."
+  },
+  {
+    "slug": "gcc_OIL-006",
+    "exposure": 5,
+    "rationale": "Petrochemical engineering involves designing and optimising chemical processes for converting raw materials into chemical products. Much of this involves process simulation and design work on computers that AI can assist with. However, plant operations support, troubleshooting, and safety management retain physical and human elements."
+  },
+  {
+    "slug": "gcc_OIL-007",
+    "exposure": 5,
+    "rationale": "HSE officers in oil and gas develop and monitor health, safety, and environmental policies and procedures. AI can assist with incident analysis, compliance tracking, and risk assessment. However, site inspections, safety audits, and emergency response in hazardous physical environments require human presence and judgment."
+  },
+  {
+    "slug": "gcc_OIL-008",
+    "exposure": 2,
+    "rationale": "Offshore platform workers perform physically demanding roles on offshore oil and gas installations, including equipment operation, maintenance, and logistics. These are remote, harsh environments where AI has minimal direct impact on the core physical work, though monitoring systems may improve safety and efficiency."
+  },
+  {
+    "slug": "gcc_CON-001",
+    "exposure": 6,
+    "rationale": "Civil engineering in the GCC involves infrastructure design and project management, much of which is digital analytical work using CAD and simulation tools. AI is increasingly used in design optimisation and project planning. However, construction supervision in the GCC's large-scale projects retains significant physical and coordination demands."
+  },
+  {
+    "slug": "gcc_CON-002",
+    "exposure": 2,
+    "rationale": "Construction labourers perform manual physical tasks on building sites including moving materials, site preparation, and assisting skilled trades. This is entirely physical work requiring human strength and presence. AI and automation have minimal direct impact on general construction labour."
+  },
+  {
+    "slug": "gcc_CON-003",
+    "exposure": 6,
+    "rationale": "Construction project management in the GCC involves coordinating large-scale developments, managing subcontractors, and overseeing complex timelines and budgets. AI can assist with scheduling, cost control, and reporting. However, the scale and complexity of GCC megaprojects require extensive on-site presence and human coordination."
+  },
+  {
+    "slug": "gcc_CON-004",
+    "exposure": 7,
+    "rationale": "Architecture in the GCC involves designing ambitious buildings and masterplans. AI design tools and generative design are rapidly advancing the field. However, GCC projects often involve culturally specific design requirements and complex client relationships that retain human elements alongside digital creation."
+  },
+  {
+    "slug": "gcc_CON-005",
+    "exposure": 6,
+    "rationale": "Quantity surveying in the GCC involves cost management on large-scale construction projects. Much of this is digital analytical work involving cost databases, BIM, and project management software that AI can increasingly assist with. However, the scale and contractual complexity of GCC projects retain human oversight needs."
+  },
+  {
+    "slug": "gcc_CON-006",
+    "exposure": 6,
+    "rationale": "Structural engineering involves analysing and designing building structures using specialised software. This is highly technical digital work where AI and advanced simulation tools are increasingly capable. However, site inspections, construction oversight, and coordination with other disciplines retain physical elements."
+  },
+  {
+    "slug": "gcc_CON-007",
+    "exposure": 3,
+    "rationale": "Construction electricians in the GCC install and maintain electrical systems in buildings under construction. This is skilled manual work requiring physical presence on construction sites, installation of wiring and equipment, and troubleshooting in varied and evolving environments. AI has minimal direct impact on the core work."
+  }
+]
